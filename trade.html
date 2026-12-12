@@ -235,17 +235,31 @@ document.querySelectorAll(".pw").forEach(b => b.onclick = () => {
   document.querySelectorAll(".pw").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
   draw("a"); draw("b"); calc();
 });
+// "2027 1st: GSW" -> "Warriors' 2027 1st"; "2032 2nd: GSW 31-50" -> "Warriors' 2032 2nd (if 31–50)";
+// anything else keeps its description, with team names: "2027 1st (worst of Bucks, Pelicans)"
+const tnm = a => (D.teams[a] ? D.teams[a].name : a);
+const poss = a => tnm(a) + (tnm(a).endsWith("s") ? "’" : "’s");
+function nicePick(raw) {
+  const m = raw.match(/^(\d{4}) (1st|2nd): (.*)$/);
+  if (!m) return raw;
+  const [, yr, rd, desc] = m;
+  let r;
+  if ((r = desc.match(/^([A-Z]{3})$/))) return `${poss(r[1])} ${yr} ${rd}`;
+  if ((r = desc.match(/^([A-Z]{3}) (\d+)-(\d+)$/))) return `${poss(r[1])} ${yr} ${rd} (if ${r[2]}–${r[3]})`;
+  return `${yr} ${rd} (${desc.replace(/\b[A-Z]{3}\b/g, tnm).replace(/[()]/g, "")})`;
+}
 function pickName(key) {
-  const k = pick(key), o = PR[key];
-  if (!o || (!o.n && !o.f[0] && !o.f[1])) return k[0];
-  const {c} = conveys(key), fb = o.f.filter(Boolean).map(f => pick(f)[0]);
-  return k[0] + (o.n ? ` (top-${o.n} protected, conveys ${Math.round(c * 100)}%` : " (") + (fb.length ? `${o.n ? "; " : ""}else ${fb.join(" + ")}` : "") + ")";
+  const k = pick(key), o = PR[key], base = nicePick(k[0]);
+  if (!o || (!o.n && !o.f[0] && !o.f[1])) return base;
+  const {c} = conveys(key), fb = o.f.filter(Boolean).map(f => nicePick(pick(f)[0]).replace(/ \(if [^)]*\)/, ""));
+  const other = fb.length ? `otherwise ${fb.length === 2 && fb.every(x => x.includes(" 2nd")) && fb[0].split(" ")[0] === fb[1].split(" ")[0] ? `two ${fb[0].split(" ")[0]} 2nds` : fb.join(" and ")}` : "otherwise nothing";
+  return o.n ? `${base}, top-${o.n} protected (${Math.round(c * 100)}% it conveys; ${other})` : `${base} (${other})`;
 }
 function protectRow(key, t) {
   const o = PR[key] || {n: 0, f: ["", ""]}, k = pick(key);
   const nOpts = [0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 14, 16, 18, 20, 25, 30].map(n => `<option value="${n}"${n === o.n ? " selected" : ""}>${n ? "top-" + n : "none"}</option>`).join("");
   const others = (D.picks[t] || []).map((q, j) => [`k${t}|${j}`, q]).filter(([kk]) => kk !== key);
-  const fOpts = w => `<option value="">nothing</option>` + others.map(([kk, q]) => `<option value="${kk}"${o.f[w] === kk ? " selected" : ""}>${q[0]}</option>`).join("");
+  const fOpts = w => `<option value="">nothing</option>` + others.map(([kk, q]) => `<option value="${kk}"${o.f[w] === kk ? " selected" : ""}>${nicePick(q[0])}</option>`).join("");
   return `<div class="prot"><label>Protected <select data-p="${key}" data-w="n">${nOpts}</select></label>
 <label>If it doesn't convey, then <select data-p="${key}" data-w="0">${fOpts(0)}</select></label>
 <label>and <select data-p="${key}" data-w="1">${fOpts(1)}</select></label></div>`;
@@ -253,7 +267,7 @@ function protectRow(key, t) {
 function asset(key) {
   if (key[0] === "p") { const p = P[+key.slice(1)]; return {name: p.name, val: p.val, sal: p.sal, p}; }
   const t = key.slice(1).split("|")[0];
-  return {name: pickName(key).replace(":", ` (${D.teams[t].name}):`), val: pickVal(key), sal: 0};
+  return {name: pickName(key), val: pickVal(key), sal: 0};
 }
 function delta(team, moves) {
   let s = 0;
