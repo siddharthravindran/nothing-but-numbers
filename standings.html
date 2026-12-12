@@ -108,6 +108,7 @@ h1{font-size:40px}
 .tbl .trow{gap:6px;font-size:13px}
 .tbl .who{white-space:normal;overflow:visible}
 .tbl .thead{font-size:9.5px;letter-spacing:.02em}
+.tbl .thead .arrow{display:none}
 .t3 .trow{grid-template-columns:minmax(0,1fr) 48px 48px 64px !important}
 .t4 .trow{grid-template-columns:minmax(0,1fr) 42px 44px 58px 64px !important}
 .tan .trow{grid-template-columns:20px minmax(0,1fr) 54px 54px 40px !important}
@@ -142,7 +143,7 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
   document.addEventListener("click", function (ev) { if (!ev.target.closest(".navs")) box.style.display = "none"; });
 })();</script></div></nav>
 <header class="hero" style="display: flex; flex-direction: column; gap: 14px">
-<div style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #7C828D">Standings projection · 2026-27 · updated Dec 11</div>
+<div style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #7C828D">Standings projection · 2026-27 · games through Dec 11</div>
 <h1>The Spurs are headed for the best record</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 720px; color: #A3A8B2">Projected 61–21, 25 games in. They&#x27;re the title favorite too, at 22%.</p>
 <div><label class="sub" style="display: inline-flex; gap: 8px; align-items: center">Team page <select onchange="if(this.value)location.href=this.value" style="background:#15171C;color:#EEF0F3;border:1px solid #23262D;border-radius:6px;padding:6px 10px;font:inherit;font-size:13px"><option value="">Pick a team</option><option value="76ers.html">76ers</option><option value="bucks.html">Bucks</option><option value="bulls.html">Bulls</option><option value="cavaliers.html">Cavaliers</option><option value="celtics.html">Celtics</option><option value="clippers.html">Clippers</option><option value="grizzlies.html">Grizzlies</option><option value="hawks.html">Hawks</option><option value="heat.html">Heat</option><option value="hornets.html">Hornets</option><option value="jazz.html">Jazz</option><option value="kings.html">Kings</option><option value="knicks.html">Knicks</option><option value="lakers.html">Lakers</option><option value="magic.html">Magic</option><option value="mavericks.html">Mavericks</option><option value="nets.html">Nets</option><option value="nuggets.html">Nuggets</option><option value="pacers.html">Pacers</option><option value="pelicans.html">Pelicans</option><option value="pistons.html">Pistons</option><option value="raptors.html">Raptors</option><option value="rockets.html">Rockets</option><option value="spurs.html">Spurs</option><option value="suns.html">Suns</option><option value="thunder.html">Thunder</option><option value="timberwolves.html">Timberwolves</option><option value="trail-blazers.html">Trail Blazers</option><option value="warriors.html">Warriors</option><option value="wizards.html">Wizards</option></select></label></div>
@@ -158,8 +159,9 @@ Projected is the average finish, wins rounded and the losses to 82; Range is the
 Playoffs counts the top six and the play-in winners. Click a team for its own page: roster, contracts, picks and award candidates.</p>
 <p><span style="color: #EEF0F3">How good is it.</span> Frozen at this point of past seasons, it missed teams' final win totals by 5.0 on average, against 6.3 for going by the current pace and 8.2 for last season's record, over 10 seasons; 80% of teams finished inside their 80% range. The playoff rounds are simulated the same way but haven't been tested against past playoffs.</p>
 </section>
+
 <footer style="font-size: 12px; color: #7C828D; line-height: 1.6; border-top: 1px solid #23262D; padding-top: 20px">
-Games from NBA.com; injuries from Basketball-Reference's injury report. Updated Dec 11. <a href="method.html" style="color: #A3A8B2; text-decoration: underline">How it works</a>.</footer>
+Games from NBA.com; injuries from Basketball-Reference's injury report. Games through Dec 11. <a href="method.html" style="color: #A3A8B2; text-decoration: underline">How it works</a>.</footer>
 </div></div>
 </body>
 </html>
