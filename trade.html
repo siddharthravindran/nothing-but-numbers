@@ -167,7 +167,19 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
 <h1>Build a trade</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 720px; color: #A3A8B2">Pick two teams and what each sends. Every contract and pick is valued the way the contracts page values it, and the wins move with the players.</p>
 </header>
-<section class="grid2" style="border-top: 0; padding-top: 0"><div class="card tside" style="gap: 12px">
+<section id="top-verdict" style="display: flex; flex-direction: column; gap: 12px; border-top: 0; padding-top: 0">
+<div style="display: flex; flex-direction: column; gap: 3px"><h2>The verdict</h2><div class="sub">Value is surplus over the contract: worth minus what he&#x27;s owed</div></div>
+<div class="seg" role="group" aria-label="How picks are valued" style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center">
+<span class="sub">Value picks</span>
+<button class="pill pw" data-w="market" aria-pressed="true">as teams trade them</button>
+<button class="pill pw" data-w="model" aria-pressed="false">as the model does</button></div>
+<p id="verdict" style="margin: 0; font-size: 22px; line-height: 1.4; max-width: 760px">Check players or picks on either side below.</p>
+<div><button id="share" class="pill" style="display: none">Copy link to this trade</button></div>
+<div id="sticky" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #1A1D24; border-top: 2px solid #EEF0F3;
+box-shadow: 0 -8px 24px rgba(0,0,0,.5); padding: 16px 24px; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 500">
+<span id="sticky-text"></span><a href="#verdict" style="font-size: 14px; color: #EEF0F3; background: #2A2E37; border-radius: 6px; padding: 8px 12px; text-decoration: none; white-space: nowrap">See the full verdict ↑</a></div>
+</section>
+<section class="grid2"><div class="card tside" style="gap: 12px">
 <label class="sub" style="display: flex; gap: 8px; align-items: center">Team A <select id="ta"><option value="PHI">76ers</option><option value="MIL">Bucks</option><option value="CHI">Bulls</option><option value="CLE">Cavaliers</option><option value="BOS">Celtics</option><option value="LAC">Clippers</option><option value="MEM">Grizzlies</option><option value="ATL">Hawks</option><option value="MIA">Heat</option><option value="CHA">Hornets</option><option value="UTA">Jazz</option><option value="SAC">Kings</option><option value="NYK">Knicks</option><option value="LAL">Lakers</option><option value="ORL">Magic</option><option value="DAL">Mavericks</option><option value="BKN">Nets</option><option value="DEN">Nuggets</option><option value="IND">Pacers</option><option value="NOP">Pelicans</option><option value="DET">Pistons</option><option value="TOR">Raptors</option><option value="HOU">Rockets</option><option value="SAS">Spurs</option><option value="PHX">Suns</option><option value="OKC">Thunder</option><option value="MIN">Timberwolves</option><option value="POR">Trail Blazers</option><option value="GSW">Warriors</option><option value="WAS">Wizards</option></select></label>
 <p class="foot" id="reca" style="margin: 0"></p>
 <div class="pick" id="lista"></div></div><div class="card tside" style="gap: 12px">
@@ -175,16 +187,7 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
 <p class="foot" id="recb" style="margin: 0"></p>
 <div class="pick" id="listb"></div></div></section>
 <section style="display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 3px"><h2>The verdict</h2><div class="sub">Value is surplus over the contract: worth minus what he&#x27;s owed</div></div>
-<div class="seg" role="group" aria-label="How picks are valued" style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center">
-<span class="sub">Value picks</span>
-<button class="pill pw" data-w="market" aria-pressed="true">as teams trade them</button>
-<button class="pill pw" data-w="model" aria-pressed="false">as the model does</button></div>
-<p id="verdict" style="margin: 0; font-size: 22px; line-height: 1.4; max-width: 760px">Check a player or pick on either side.</p>
-<div><button id="share" class="pill" style="display: none">Copy link to this trade</button></div>
-<div id="sticky" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #1A1D24; border-top: 2px solid #EEF0F3;
-box-shadow: 0 -8px 24px rgba(0,0,0,.5); padding: 16px 24px; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 500">
-<span id="sticky-text"></span><a href="#verdict" style="font-size: 14px; color: #EEF0F3; background: #2A2E37; border-radius: 6px; padding: 8px 12px; text-decoration: none; white-space: nowrap">See the full verdict ↑</a></div>
+<div style="display: flex; flex-direction: column; gap: 3px"><h2>Side by side</h2><div class="sub">What each team gives and gets</div></div>
 <div class="res" id="res"></div>
 </section>
 <section class="side" style="max-width: 760px">
@@ -348,7 +351,7 @@ function calc() {
   const ta = $("ta").value, tb = $("tb").value, res = $("res");
   if (ta === tb) { $("verdict").textContent = "Pick two different teams."; res.innerHTML = ""; return; }
   const A = [...sel.a].map(asset), B = [...sel.b].map(asset);
-  if (!A.length && !B.length) { $("verdict").textContent = "Check a player or pick on either side."; res.innerHTML = ""; saveLink(); return; }
+  if (!A.length && !B.length) { $("verdict").textContent = "Check players or picks on either side below."; res.innerHTML = ""; saveLink(); return; }
   if (!A.length || !B.length) { $("verdict").textContent = "Now add what the " + D.teams[A.length ? tb : ta].name + " send back: a trade needs something going each way.";
     res.innerHTML = ""; saveLink(); return; }
   const moves = [...A.filter(x => x.p).map(x => [x.p, ta, tb]), ...B.filter(x => x.p).map(x => [x.p, tb, ta])];
