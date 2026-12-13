@@ -1,7 +1,7 @@
 {
 "76ers": {
 "day": "2026-12-11",
-"hash": "4347062c28",
+"hash": "461da5bb0e",
 "head": "The 76ers are projected 49\u201333"
 },
 "about": {
@@ -41,7 +41,7 @@
 },
 "grizzlies": {
 "day": "2026-12-11",
-"hash": "e7e6c092ab",
+"hash": "ba2858c3e5",
 "head": "The Grizzlies are projected 46\u201336"
 },
 "hawks": {
@@ -51,13 +51,13 @@
 },
 "heat": {
 "day": "2026-12-11",
-"hash": "e06e61f659",
+"hash": "478ee47e66",
 "head": "The Heat are projected 45\u201337"
 },
 "hornets": {
 "day": "2026-12-11",
-"hash": "85c2c06e55",
-"head": "The Hornets are projected 29\u201353"
+"hash": "7f58914043",
+"head": "The Hornets are projected 30\u201352"
 },
 "index": {
 "day": "2026-12-11",
@@ -81,18 +81,18 @@
 },
 "lakers": {
 "day": "2026-12-11",
-"hash": "ce199c96c1",
+"hash": "c05eff38a1",
 "head": "The Lakers are projected 51\u201331"
 },
 "magic": {
 "day": "2026-12-11",
-"hash": "6746b6462d",
+"hash": "befefbc8d5",
 "head": "The Magic are projected 42\u201340"
 },
 "mavericks": {
 "day": "2026-12-11",
-"hash": "f15ebc6f44",
-"head": "The Mavericks are projected 40\u201342"
+"hash": "b527206926",
+"head": "The Mavericks are projected 41\u201341"
 },
 "method": {
 "day": "2026-12-11",
@@ -2296,7 +2296,7 @@
 },
 "spurs": {
 "day": "2026-12-11",
-"hash": "8c5f923333",
+"hash": "0b59f13f2e",
 "head": "The Spurs are projected 60\u201322"
 },
 "standings": {
@@ -2311,12 +2311,12 @@
 },
 "thunder": {
 "day": "2026-12-11",
-"hash": "720f5cdf8b",
+"hash": "ed2d9e3701",
 "head": "The Thunder are projected 47\u201335"
 },
 "timberwolves": {
 "day": "2026-12-11",
-"hash": "881f840c77",
+"hash": "ca3615c4b4",
 "head": "The Timberwolves are projected 52\u201330"
 },
 "trade": {
@@ -2326,17 +2326,17 @@
 },
 "trail-blazers": {
 "day": "2026-12-11",
-"hash": "101b2a8b55",
+"hash": "1507d29461",
 "head": "The Trail Blazers are projected 50\u201332"
 },
 "warriors": {
 "day": "2026-12-11",
-"hash": "a26b32af9c",
+"hash": "6aad599d99",
 "head": "The Warriors are projected 43\u201339"
 },
 "wizards": {
 "day": "2026-12-11",
-"hash": "4f85d4ef2f",
-"head": "The Wizards are projected 31\u201351"
+"hash": "ce8f39b95b",
+"head": "The Wizards are projected 30\u201352"
 }
 }
