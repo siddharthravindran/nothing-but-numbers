@@ -124,6 +124,7 @@ h1{font-size:40px}
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script data-goatcounter="https://nothingbutnumbers.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="page"><div class="wrap" style="max-width: 880px">
@@ -297,5 +298,25 @@ calls as close. It values picks above what teams pay for them, by about $9M in a
 <footer style="font-size: 12px; color: #7C828D; line-height: 1.6; border-top: 1px solid #23262D; padding-top: 20px">
 Votes since 2015-16 from Basketball-Reference (Coach of the Year since 2005-06). Games through Dec 13.<div class="foot-links" style="display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 14px; padding-top: 12px; border-top: 1px solid #23262D; font-size: 13px"><a href="method.html" style="color: #A3A8B2; text-decoration: underline">How it works</a><a href="about.html" style="color: #A3A8B2; text-decoration: underline">About this site</a></div></footer>
 </div></div>
+<script>
+(function () {
+  var page = (location.pathname.split("/").pop() || "index.html").replace(".html", "");
+  function ev(path) { if (window.goatcounter && goatcounter.count) goatcounter.count({path: path, title: path, event: true}); }
+  document.addEventListener("click", function (x) {
+    var t = x.target.closest && x.target.closest("[role=tab][data-race]");
+    if (t) ev("tab/" + t.dataset.race);
+  });
+  var seen = 0, since = Date.now(), sent = false;
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") { seen += Date.now() - since; send(); } else since = Date.now();
+  });
+  function send() {
+    if (sent) return; sent = true;
+    var s = seen / 1000, b = s < 10 ? "0-10s" : s < 30 ? "10-30s" : s < 60 ? "30-60s" : s < 180 ? "1-3m" : s < 600 ? "3-10m" : "10m+";
+    ev("time/" + page + "/" + b);
+  }
+  window.trackVerdict = function () { if (!window._tv) { window._tv = 1; ev("trade/verdict"); } };
+})();
+</script>
 </body>
 </html>

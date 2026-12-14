@@ -129,6 +129,7 @@ h1{font-size:40px}
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script data-goatcounter="https://nothingbutnumbers.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="page"><div style="height: 6px; margin: -40px -24px 0; background: #E03A3E"></div><div style="height: 6px; margin: 0 -24px 30px; background: #E5E5E5"></div><div class="wrap">
@@ -197,6 +198,26 @@ document.querySelectorAll('.share-btn').forEach(b => {
     setTimeout(() => b.textContent = label, 2000);
   };
 });
+</script>
+<script>
+(function () {
+  var page = (location.pathname.split("/").pop() || "index.html").replace(".html", "");
+  function ev(path) { if (window.goatcounter && goatcounter.count) goatcounter.count({path: path, title: path, event: true}); }
+  document.addEventListener("click", function (x) {
+    var t = x.target.closest && x.target.closest("[role=tab][data-race]");
+    if (t) ev("tab/" + t.dataset.race);
+  });
+  var seen = 0, since = Date.now(), sent = false;
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") { seen += Date.now() - since; send(); } else since = Date.now();
+  });
+  function send() {
+    if (sent) return; sent = true;
+    var s = seen / 1000, b = s < 10 ? "0-10s" : s < 30 ? "10-30s" : s < 60 ? "30-60s" : s < 180 ? "1-3m" : s < 600 ? "3-10m" : "10m+";
+    ev("time/" + page + "/" + b);
+  }
+  window.trackVerdict = function () { if (!window._tv) { window._tv = 1; ev("trade/verdict"); } };
+})();
 </script>
 </body>
 </html>
