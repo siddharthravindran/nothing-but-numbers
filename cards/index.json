@@ -10,14 +10,14 @@
 "head": "The NBA season, in numbers"
 },
 "bucks": {
-"day": "2026-12-12",
-"hash": "5ccad3e2c2",
+"day": "2026-12-13",
+"hash": "19ea972d46",
 "head": "The Bucks are projected 23\u201359"
 },
 "bulls": {
-"day": "2026-12-11",
-"hash": "cd4673541b",
-"head": "The Bulls are projected 30\u201352"
+"day": "2026-12-13",
+"hash": "aaf5573bd1",
+"head": "The Bulls are projected 31\u201351"
 },
 "cavaliers": {
 "day": "2026-12-12",
@@ -25,13 +25,13 @@
 "head": "The Cavaliers are projected 39\u201343"
 },
 "celtics": {
-"day": "2026-12-12",
-"hash": "371e216402",
+"day": "2026-12-13",
+"hash": "99d75d18e4",
 "head": "The Celtics are projected 57\u201325"
 },
 "clippers": {
-"day": "2026-12-11",
-"hash": "5ee2ce4019",
+"day": "2026-12-13",
+"hash": "cd54fc3c89",
 "head": "The Clippers are projected 27\u201355"
 },
 "contracts": {
@@ -50,8 +50,8 @@
 "head": "The Hawks are projected 46\u201336"
 },
 "heat": {
-"day": "2026-12-12",
-"hash": "af56aca02e",
+"day": "2026-12-13",
+"hash": "5b846f7a87",
 "head": "The Heat are projected 46\u201336"
 },
 "hornets": {
@@ -60,9 +60,9 @@
 "head": "The Hornets are projected 30\u201352"
 },
 "index": {
-"day": "2026-12-12",
-"hash": "bc2d24e36f",
-"head": "It's Wembanyama's MVP race to lose"
+"day": "2026-12-13",
+"hash": "fdc6a97dce",
+"head": "Wembanyama is running away with MVP"
 },
 "jazz": {
 "day": "2026-12-12",
@@ -70,9 +70,9 @@
 "head": "The Jazz are projected 30\u201352"
 },
 "kings": {
-"day": "2026-12-11",
-"hash": "350f5ea2e8",
-"head": "The Kings are projected 20\u201362"
+"day": "2026-12-13",
+"hash": "514ef9310c",
+"head": "The Kings are projected 19\u201363"
 },
 "knicks": {
 "day": "2026-12-12",
@@ -80,18 +80,18 @@
 "head": "The Knicks are projected 46\u201336"
 },
 "lakers": {
-"day": "2026-12-12",
-"hash": "ce199c96c1",
+"day": "2026-12-13",
+"hash": "c05eff38a1",
 "head": "The Lakers are projected 51\u201331"
 },
 "magic": {
-"day": "2026-12-12",
-"hash": "db15a46e90",
+"day": "2026-12-13",
+"hash": "6cdc157652",
 "head": "The Magic are projected 43\u201339"
 },
 "mavericks": {
-"day": "2026-12-12",
-"hash": "fcbec7dc17",
+"day": "2026-12-13",
+"hash": "89312a0b97",
 "head": "The Mavericks are projected 40\u201342"
 },
 "method": {
@@ -100,29 +100,29 @@
 "head": "How the numbers work, and how often they've been right"
 },
 "nets": {
-"day": "2026-12-12",
-"hash": "aa866d917f",
+"day": "2026-12-13",
+"hash": "b62c27d0a5",
 "head": "The Nets are projected 28\u201354"
 },
 "nuggets": {
-"day": "2026-12-12",
-"hash": "853a88f367",
+"day": "2026-12-13",
+"hash": "1e703e3c64",
 "head": "The Nuggets are projected 43\u201339"
 },
 "pacers": {
-"day": "2026-12-12",
-"hash": "2eed330fd6",
-"head": "The Pacers are projected 36\u201346"
+"day": "2026-12-13",
+"hash": "935e978129",
+"head": "The Pacers are projected 37\u201345"
 },
 "pelicans": {
-"day": "2026-12-11",
-"hash": "e288a8977e",
+"day": "2026-12-13",
+"hash": "d3b2319fcd",
 "head": "The Pelicans are projected 27\u201355"
 },
 "pistons": {
-"day": "2026-12-11",
-"hash": "4540af230e",
-"head": "The Pistons are projected 55\u201327"
+"day": "2026-12-13",
+"hash": "aaacc1dc38",
+"head": "The Pistons are projected 54\u201328"
 },
 "players": {
 "day": "2026-12-11",
@@ -2285,19 +2285,19 @@
 "head": "Zuby Ejiofor rates +1.1, 60th of 325 rotation players"
 },
 "raptors": {
-"day": "2026-12-12",
-"hash": "0c389fc841",
+"day": "2026-12-13",
+"hash": "9f0797adfb",
 "head": "The Raptors are projected 44\u201338"
 },
 "rockets": {
-"day": "2026-12-11",
-"hash": "091d0b8ecb",
-"head": "The Rockets are projected 57\u201325"
+"day": "2026-12-13",
+"hash": "382e1245bb",
+"head": "The Rockets are projected 55\u201327"
 },
 "spurs": {
-"day": "2026-12-11",
-"hash": "0b59f13f2e",
-"head": "The Spurs are projected 60\u201322"
+"day": "2026-12-13",
+"hash": "67e26ace73",
+"head": "The Spurs are projected 61\u201321"
 },
 "standings": {
 "day": "2026-12-11",
@@ -2305,18 +2305,18 @@
 "head": "The Spurs are headed for the best record"
 },
 "suns": {
-"day": "2026-12-12",
-"hash": "3ff2614b5d",
+"day": "2026-12-13",
+"hash": "147ef78a73",
 "head": "The Suns are projected 36\u201346"
 },
 "thunder": {
-"day": "2026-12-12",
-"hash": "330a1b03e2",
+"day": "2026-12-13",
+"hash": "397178b2ac",
 "head": "The Thunder are projected 47\u201335"
 },
 "timberwolves": {
-"day": "2026-12-12",
-"hash": "2ece4ba8df",
+"day": "2026-12-13",
+"hash": "c5cadc6c00",
 "head": "The Timberwolves are projected 53\u201329"
 },
 "trade": {
