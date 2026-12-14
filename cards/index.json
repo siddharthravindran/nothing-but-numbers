@@ -1,193 +1,231 @@
 {
 "76ers": {
-"day": "2026-12-12",
-"hash": "700eff3d6f",
-"head": "The 76ers are projected 48\u201334"
+"day": "2026-12-13",
+"hash": "a4b18ac25a",
+"head": "The 76ers are projected 48\u201334",
+"layout": 2
 },
 "about": {
-"day": "2026-12-11",
-"hash": "a5b71ec3bc",
-"head": "The NBA season, in numbers"
+"day": "2026-12-13",
+"hash": "7dcaf6758e",
+"head": "The NBA season, in numbers",
+"layout": 2
 },
 "bucks": {
 "day": "2026-12-13",
-"hash": "19ea972d46",
-"head": "The Bucks are projected 23\u201359"
+"hash": "1e94c54255",
+"head": "The Bucks are projected 23\u201359",
+"layout": 2
 },
 "bulls": {
 "day": "2026-12-13",
-"hash": "aaf5573bd1",
-"head": "The Bulls are projected 31\u201351"
+"hash": "c799a34add",
+"head": "The Bulls are projected 31\u201351",
+"layout": 2
 },
 "cavaliers": {
-"day": "2026-12-12",
-"hash": "e4903f6a35",
-"head": "The Cavaliers are projected 39\u201343"
+"day": "2026-12-13",
+"hash": "fc286008a9",
+"head": "The Cavaliers are projected 39\u201343",
+"layout": 2
 },
 "celtics": {
 "day": "2026-12-13",
-"hash": "8a61eea94a",
-"head": "The Celtics are projected 57\u201325"
+"hash": "f810e5e6e6",
+"head": "The Celtics are projected 57\u201325",
+"layout": 2
 },
 "clippers": {
 "day": "2026-12-13",
-"hash": "cd54fc3c89",
-"head": "The Clippers are projected 27\u201355"
+"hash": "d7aff54bc7",
+"head": "The Clippers are projected 27\u201355",
+"layout": 2
 },
 "contracts": {
-"day": "2026-12-11",
-"hash": "3ee088f163",
-"head": "Wembanyama has the best contract in the league"
+"day": "2026-12-13",
+"hash": "8926a386f8",
+"head": "Wembanyama has the best contract in the league",
+"layout": 2
 },
 "grizzlies": {
-"day": "2026-12-11",
-"hash": "ba2858c3e5",
-"head": "The Grizzlies are projected 46\u201336"
+"day": "2026-12-13",
+"hash": "8c52f3c780",
+"head": "The Grizzlies are projected 46\u201336",
+"layout": 2
 },
 "hawks": {
-"day": "2026-12-12",
-"hash": "c3c4354341",
-"head": "The Hawks are projected 46\u201336"
+"day": "2026-12-13",
+"hash": "6d39c9070a",
+"head": "The Hawks are projected 46\u201336",
+"layout": 2
 },
 "heat": {
 "day": "2026-12-13",
-"hash": "5b846f7a87",
-"head": "The Heat are projected 46\u201336"
+"hash": "a42259f829",
+"head": "The Heat are projected 46\u201336",
+"layout": 2
 },
 "hornets": {
-"day": "2026-12-12",
-"hash": "1113f3ee3f",
-"head": "The Hornets are projected 30\u201352"
+"day": "2026-12-13",
+"hash": "feb089de9b",
+"head": "The Hornets are projected 30\u201352",
+"layout": 2
 },
 "index": {
 "day": "2026-12-13",
-"hash": "fdc6a97dce",
-"head": "Wembanyama is running away with MVP"
+"hash": "d1c69ae210",
+"head": "Wembanyama is running away with MVP",
+"layout": 2
 },
 "jazz": {
-"day": "2026-12-12",
-"hash": "e295a932a4",
-"head": "The Jazz are projected 30\u201352"
+"day": "2026-12-13",
+"hash": "4c72458fa7",
+"head": "The Jazz are projected 30\u201352",
+"layout": 2
 },
 "kings": {
 "day": "2026-12-13",
-"hash": "514ef9310c",
-"head": "The Kings are projected 19\u201363"
+"hash": "d09a8ae52d",
+"head": "The Kings are projected 19\u201363",
+"layout": 2
 },
 "knicks": {
-"day": "2026-12-12",
-"hash": "c22c35f868",
-"head": "The Knicks are projected 46\u201336"
+"day": "2026-12-13",
+"hash": "56644ebe3b",
+"head": "The Knicks are projected 46\u201336",
+"layout": 2
 },
 "lakers": {
 "day": "2026-12-13",
-"hash": "c05eff38a1",
-"head": "The Lakers are projected 51\u201331"
+"hash": "6248673260",
+"head": "The Lakers are projected 51\u201331",
+"layout": 2
 },
 "magic": {
 "day": "2026-12-13",
-"hash": "6cdc157652",
-"head": "The Magic are projected 43\u201339"
+"hash": "1d2e7cbe44",
+"head": "The Magic are projected 43\u201339",
+"layout": 2
 },
 "mavericks": {
 "day": "2026-12-13",
-"hash": "89312a0b97",
-"head": "The Mavericks are projected 40\u201342"
+"hash": "53fe38d9ff",
+"head": "The Mavericks are projected 40\u201342",
+"layout": 2
 },
 "method": {
-"day": "2026-12-11",
-"hash": "d5205aba1c",
-"head": "How the numbers work, and how often they've been right"
+"day": "2026-12-13",
+"hash": "fd41a81a46",
+"head": "How the numbers work, and how often they've been right",
+"layout": 2
 },
 "nets": {
 "day": "2026-12-13",
-"hash": "b62c27d0a5",
-"head": "The Nets are projected 28\u201354"
+"hash": "479c6a01f1",
+"head": "The Nets are projected 28\u201354",
+"layout": 2
 },
 "nuggets": {
 "day": "2026-12-13",
-"hash": "1e703e3c64",
-"head": "The Nuggets are projected 43\u201339"
+"hash": "b44e66b588",
+"head": "The Nuggets are projected 43\u201339",
+"layout": 2
 },
 "pacers": {
 "day": "2026-12-13",
-"hash": "935e978129",
-"head": "The Pacers are projected 37\u201345"
+"hash": "0cb96fe6c5",
+"head": "The Pacers are projected 37\u201345",
+"layout": 2
 },
 "pelicans": {
 "day": "2026-12-13",
-"hash": "d3b2319fcd",
-"head": "The Pelicans are projected 27\u201355"
+"hash": "8a774b134c",
+"head": "The Pelicans are projected 27\u201355",
+"layout": 2
 },
 "pistons": {
 "day": "2026-12-13",
-"hash": "aaacc1dc38",
-"head": "The Pistons are projected 54\u201328"
+"hash": "510d12e5e6",
+"head": "The Pistons are projected 54\u201328",
+"layout": 2
 },
 "players": {
-"day": "2026-12-11",
-"hash": "21baa60aba",
-"head": "Wembanyama has added the most wins this season"
+"day": "2026-12-13",
+"hash": "6ef126fd94",
+"head": "Wembanyama rates as the best player this season",
+"layout": 2
 },
 "players-aaron-gordon": {
-"day": "2026-12-11",
-"hash": "e4a75c137b",
-"head": "Aaron Gordon has the 19th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "96c7b06be7",
+"head": "Aaron Gordon has the 21st costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-aaron-nesmith": {
-"day": "2026-12-11",
-"hash": "69396de11b",
-"head": "Aaron Nesmith rates -1.5, 249th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9070f581b0",
+"head": "Aaron Nesmith rates -1.1, 228th of 325 rotation players",
+"layout": 2
 },
 "players-aaron-wiggins": {
-"day": "2026-12-11",
-"hash": "250ece0ede",
-"head": "Aaron Wiggins rates -0.5, 162nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8081b6fdc1",
+"head": "Aaron Wiggins rates -0.7, 184th of 325 rotation players",
+"layout": 2
 },
 "players-ace-bailey": {
-"day": "2026-12-11",
-"hash": "898b09f211",
-"head": "Ace Bailey rates -1.2, 236th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1e39079878",
+"head": "Ace Bailey rates -1.3, 237th of 325 rotation players",
+"layout": 2
 },
 "players-aday-mara": {
-"day": "2026-12-11",
-"hash": "0898e0e39d",
-"head": "Aday Mara is on track for All-Rookie (87%)"
+"day": "2026-12-13",
+"hash": "185df11f4e",
+"head": "Aday Mara is on track for All-Rookie (95%)",
+"layout": 2
 },
 "players-adem-bona": {
-"day": "2026-12-11",
-"hash": "278be97df2",
-"head": "Adem Bona rates -1.1, 223rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "eb7ae17fc1",
+"head": "Adem Bona rates -0.9, 205th of 325 rotation players",
+"layout": 2
 },
 "players-aj-dybantsa": {
-"day": "2026-12-11",
-"hash": "dcbc316e02",
-"head": "AJ Dybantsa is on track for All-Rookie (100%)"
+"day": "2026-12-13",
+"hash": "400d1c91e6",
+"head": "AJ Dybantsa is on track for All-Rookie (99%)",
+"layout": 2
 },
 "players-aj-green": {
-"day": "2026-12-11",
-"hash": "b1b2657d54",
-"head": "AJ Green rates -2.5, 302nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "400ad5d08c",
+"head": "AJ Green rates -2.5, 307th of 325 rotation players",
+"layout": 2
 },
 "players-aj-johnson": {
-"day": "2026-12-11",
-"hash": "db3c5182c9",
-"head": "AJ Johnson is under contract with the Pelicans through 2026-27"
+"day": "2026-12-13",
+"hash": "3d1a5e66bc",
+"head": "AJ Johnson is under contract with the Pelicans through 2026-27",
+"layout": 2
 },
 "players-ajay-mitchell": {
-"day": "2026-12-11",
-"hash": "3f24822832",
-"head": "Ajay Mitchell has the 18th most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "4215ebb5a6",
+"head": "Ajay Mitchell has the 20th most valuable contract in the league",
+"layout": 2
 },
 "players-al-horford": {
-"day": "2026-12-11",
-"hash": "8ba295e68b",
-"head": "Al Horford rates +0.6, 93rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9591c47974",
+"head": "Al Horford rates +0.3, 115th of 325 rotation players",
+"layout": 2
 },
 "players-alex-caruso": {
-"day": "2026-12-11",
-"hash": "821761e6f3",
-"head": "Alex Caruso rates +2.4, 19th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "72fb8d66d6",
+"head": "Alex Caruso rates +2.4, 20th of 325 rotation players",
+"layout": 2
 },
 "players-alex-morales": {
 "day": "2026-12-11",
@@ -195,2148 +233,2577 @@
 "head": "Alex Morales rates -1.0, 222nd of 325 rotation players"
 },
 "players-alex-sarr": {
-"day": "2026-12-11",
-"hash": "2e143bcf7e",
-"head": "Alex Sarr rates -1.0, 217th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "28e9c0c200",
+"head": "Alex Sarr rates -0.9, 207th of 325 rotation players",
+"layout": 2
 },
 "players-alijah-martin": {
-"day": "2026-12-11",
-"hash": "fb1e3f0066",
-"head": "Alijah Martin rates -1.3, 241st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "a5c1ddc303",
+"head": "Alijah Martin rates -1.3, 238th of 325 rotation players",
+"layout": 2
 },
 "players-allen-graves": {
-"day": "2026-12-11",
-"hash": "9c22cbc2d2",
-"head": "Allen Graves is in the mix for All-Rookie (32%)"
+"day": "2026-12-13",
+"hash": "a1967fab90",
+"head": "Allen Graves has the 17th most valuable contract in the league",
+"layout": 2
 },
 "players-alperen-sengun": {
-"day": "2026-12-11",
-"hash": "044b03f31e",
-"head": "Alperen \u015eeng\u00fcn is on track for All-NBA (78%)"
+"day": "2026-12-13",
+"hash": "eca7cf9396",
+"head": "Alperen \u015eeng\u00fcn is on track for All-NBA (78%)",
+"layout": 2
 },
 "players-amen-thompson": {
-"day": "2026-12-11",
-"hash": "045472c7a7",
-"head": "Amen Thompson is on track for All-Defensive (53%)"
+"day": "2026-12-13",
+"hash": "c0d05c269c",
+"head": "Amen Thompson is on track for All-Defensive (53%)",
+"layout": 2
 },
 "players-andre-drummond": {
-"day": "2026-12-11",
-"hash": "128ed20bd9",
-"head": "Andre Drummond rates 0.0, 130th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "7e80d9536d",
+"head": "Andre Drummond rates -0.6, 178th of 325 rotation players",
+"layout": 2
 },
 "players-andrew-nembhard": {
-"day": "2026-12-11",
-"hash": "92324c59ab",
-"head": "Andrew Nembhard rates -0.9, 205th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "742c10405e",
+"head": "Andrew Nembhard rates -0.8, 201st of 325 rotation players",
+"layout": 2
 },
 "players-andrew-wiggins": {
-"day": "2026-12-11",
-"hash": "4861d200e6",
-"head": "Andrew Wiggins rates -0.9, 210th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4f57a1aa0d",
+"head": "Andrew Wiggins rates -1.0, 218th of 325 rotation players",
+"layout": 2
 },
 "players-anfernee-simons": {
-"day": "2026-12-11",
-"hash": "ab9211c64a",
-"head": "Anfernee Simons rates -2.1, 291st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e14192c325",
+"head": "Anfernee Simons rates -2.3, 299th of 325 rotation players",
+"layout": 2
 },
 "players-anthony-black": {
-"day": "2026-12-11",
-"hash": "85817151ff",
-"head": "Anthony Black rates +0.6, 89th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "23ab6d08bd",
+"head": "Anthony Black rates +0.6, 90th of 325 rotation players",
+"layout": 2
 },
 "players-anthony-davis": {
-"day": "2026-12-11",
-"hash": "1b225c0872",
-"head": "Anthony Davis is on track for All-Star (77%)"
+"day": "2026-12-13",
+"hash": "471f388006",
+"head": "Anthony Davis is on track for All-Star (74%)",
+"layout": 2
 },
 "players-anthony-edwards": {
-"day": "2026-12-11",
-"hash": "2f717ec906",
-"head": "Anthony Edwards has the 21st costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "0bfdf181f6",
+"head": "Anthony Edwards has the 20th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-anthony-gill": {
-"day": "2026-12-11",
-"hash": "98785bfea5",
-"head": "Anthony Gill is under contract with the Wizards through 2026-27"
+"day": "2026-12-13",
+"hash": "c100531f7b",
+"head": "Anthony Gill is under contract with the Wizards through 2026-27",
+"layout": 2
 },
 "players-asa-newell": {
-"day": "2026-12-11",
-"hash": "b2c992575a",
-"head": "Asa Newell is under contract with the Hawks through 2028-29"
+"day": "2026-12-13",
+"hash": "b76ec82b6b",
+"head": "Asa Newell is under contract with the Hawks through 2028-29",
+"layout": 2
 },
 "players-ausar-thompson": {
-"day": "2026-12-11",
-"hash": "daa37a08c6",
-"head": "Ausar Thompson is on track for All-Defensive (81%)"
+"day": "2026-12-13",
+"hash": "7810e96c84",
+"head": "Ausar Thompson is on track for All-Defensive (81%)",
+"layout": 2
 },
 "players-austin-reaves": {
-"day": "2026-12-11",
-"hash": "a6675e96c1",
-"head": "Austin Reaves is in the mix for All-Star (31%)"
+"day": "2026-12-13",
+"hash": "02aff09060",
+"head": "Austin Reaves is in the mix for All-Star (32%)",
+"layout": 2
 },
 "players-ayo-dosunmu": {
-"day": "2026-12-11",
-"hash": "87185ee2be",
-"head": "Ayo Dosunmu rates -0.3, 146th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "baa6235230",
+"head": "Ayo Dosunmu rates -0.1, 141st of 325 rotation players",
+"layout": 2
 },
 "players-bam-adebayo": {
-"day": "2026-12-11",
-"hash": "50e953c935",
-"head": "Bam Adebayo is on track for All-NBA (62%)"
+"day": "2026-12-13",
+"hash": "1bf4a38427",
+"head": "Bam Adebayo is on track for All-NBA (60%)",
+"layout": 2
 },
 "players-baylor-scheierman": {
-"day": "2026-12-11",
-"hash": "ae855f97fe",
-"head": "Baylor Scheierman rates -0.8, 198th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "c34e716581",
+"head": "Baylor Scheierman rates -0.9, 210th of 325 rotation players",
+"layout": 2
 },
 "players-ben-saraf": {
-"day": "2026-12-11",
-"hash": "935809013d",
-"head": "Ben Saraf is under contract with the Nets through 2027-28"
+"day": "2026-12-13",
+"hash": "feb23f82fc",
+"head": "Ben Saraf is under contract with the Nets through 2027-28",
+"layout": 2
 },
 "players-ben-sheppard": {
-"day": "2026-12-11",
-"hash": "276b6d578a",
-"head": "Ben Sheppard is under contract with the Pacers through 2026-27"
+"day": "2026-12-13",
+"hash": "e51a9fca14",
+"head": "Ben Sheppard is under contract with the Pacers through 2026-27",
+"layout": 2
 },
 "players-ben-simmons": {
-"day": "2026-12-11",
-"hash": "ab7e255bff",
-"head": "Ben Simmons is under contract with the Kings through 2026-27"
+"day": "2026-12-13",
+"hash": "c278f901e5",
+"head": "Ben Simmons is under contract with the Kings through 2026-27",
+"layout": 2
 },
 "players-bennedict-mathurin": {
-"day": "2026-12-11",
-"hash": "775768261e",
-"head": "Bennedict Mathurin rates -4.1, 325th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "fccff23052",
+"head": "Bennedict Mathurin rates -4.1, 325th of 325 rotation players",
+"layout": 2
 },
 "players-bennett-stirtz": {
-"day": "2026-12-11",
-"hash": "cd1cc8e9b5",
-"head": "Bennett Stirtz is in the mix for All-Rookie (45%)"
+"day": "2026-12-13",
+"hash": "f9e4a158db",
+"head": "Bennett Stirtz is in the mix for All-Rookie (44%)",
+"layout": 2
 },
 "players-bilal-coulibaly": {
-"day": "2026-12-11",
-"hash": "d9ad45d029",
-"head": "Bilal Coulibaly rates -1.7, 263rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ddfb762e00",
+"head": "Bilal Coulibaly rates -1.8, 276th of 325 rotation players",
+"layout": 2
 },
 "players-bobby-portis-jr": {
-"day": "2026-12-11",
-"hash": "b3291a9cca",
-"head": "Bobby Portis Jr. rates +0.3, 114th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "2c10722862",
+"head": "Bobby Portis Jr. rates +0.2, 118th of 325 rotation players",
+"layout": 2
 },
 "players-bogdan-bogdanovic": {
-"day": "2026-12-11",
-"hash": "e5bc1340ac",
-"head": "Bogdan Bogdanovi\u0107 rates -1.8, 270th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "56f62e89fe",
+"head": "Bogdan Bogdanovi\u0107 rates -1.8, 273rd of 325 rotation players",
+"layout": 2
 },
 "players-bones-hyland": {
-"day": "2026-12-11",
-"hash": "73a4222e87",
-"head": "Bones Hyland rates +1.4, 41st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "34f0968f15",
+"head": "Bones Hyland rates +1.4, 41st of 325 rotation players",
+"layout": 2
 },
 "players-braden-smith": {
-"day": "2026-12-11",
-"hash": "35f8a7ad87",
-"head": "Braden Smith rates -1.1, 224th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "6aed8d043f",
+"head": "Braden Smith rates -0.9, 208th of 325 rotation players",
+"layout": 2
 },
 "players-bradley-beal": {
-"day": "2026-12-11",
-"hash": "3e85038c7a",
-"head": "Bradley Beal has the 12th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "464c7428a8",
+"head": "Bradley Beal has the 13th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-branden-carlson": {
-"day": "2026-12-11",
-"hash": "c0cdcd3bb8",
-"head": "Branden Carlson is under contract with the Trail Blazers through 2026-27"
+"day": "2026-12-13",
+"hash": "c49c8acb30",
+"head": "Branden Carlson is under contract with the Trail Blazers through 2026-27",
+"layout": 2
 },
 "players-brandin-podziemski": {
-"day": "2026-12-11",
-"hash": "b6f6f098b9",
-"head": "Brandin Podziemski has the 15th most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "eac01685cf",
+"head": "Brandin Podziemski has the 15th most valuable contract in the league",
+"layout": 2
 },
 "players-brandon-ingram": {
-"day": "2026-12-11",
-"hash": "be26656305",
-"head": "Brandon Ingram is under contract with the Clippers through 2027-28"
+"day": "2026-12-13",
+"hash": "f491db54e3",
+"head": "Brandon Ingram is under contract with the Clippers through 2027-28",
+"layout": 2
 },
 "players-brandon-miller": {
-"day": "2026-12-11",
-"hash": "0982062a03",
-"head": "Brandon Miller rates -0.5, 165th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "600ed35ef7",
+"head": "Brandon Miller rates -0.3, 145th of 325 rotation players",
+"layout": 2
 },
 "players-brandon-williams": {
-"day": "2026-12-11",
-"hash": "d0aa5a8228",
-"head": "Brandon Williams rates +1.0, 72nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "7cfff8285f",
+"head": "Brandon Williams rates +0.4, 103rd of 325 rotation players",
+"layout": 2
 },
 "players-brayden-burries": {
-"day": "2026-12-11",
-"hash": "07e07409f7",
-"head": "Brayden Burries is on track for All-Rookie (66%)"
+"day": "2026-12-13",
+"hash": "ea0f37c788",
+"head": "Brayden Burries is on track for All-Rookie (65%)",
+"layout": 2
 },
 "players-brice-sensabaugh": {
-"day": "2026-12-11",
-"hash": "24e0e558ea",
-"head": "Brice Sensabaugh rates -2.3, 298th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "6f8dca0139",
+"head": "Brice Sensabaugh rates -2.1, 293rd of 325 rotation players",
+"layout": 2
 },
 "players-brook-lopez": {
-"day": "2026-12-11",
-"hash": "5390a7b24d",
-"head": "Brook Lopez rates -0.5, 159th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "200c18bdf5",
+"head": "Brook Lopez rates -0.6, 182nd of 325 rotation players",
+"layout": 2
 },
 "players-bryce-mcgowens": {
-"day": "2026-12-11",
-"hash": "253e9325e0",
-"head": "Bryce McGowens is under contract with the Pelicans through 2027-28"
+"day": "2026-12-13",
+"hash": "034760b7e3",
+"head": "Bryce McGowens rates +1.0, 62nd of 325 rotation players",
+"layout": 2
 },
 "players-bub-carrington": {
-"day": "2026-12-11",
-"hash": "c68e5c5e4c",
-"head": "Bub Carrington rates -2.6, 306th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8d42ea872e",
+"head": "Bub Carrington rates -2.6, 310th of 325 rotation players",
+"layout": 2
 },
 "players-buddy-hield": {
-"day": "2026-12-11",
-"hash": "2687ce71b8",
-"head": "Buddy Hield rates -0.6, 179th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "976021f50f",
+"head": "Buddy Hield rates -0.5, 168th of 325 rotation players",
+"layout": 2
 },
 "players-cade-cunningham": {
-"day": "2026-12-11",
-"hash": "4dbdaf249c",
-"head": "Cade Cunningham rates +2.2, 24th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "fb1c4fa4da",
+"head": "Cade Cunningham rates +2.2, 22nd of 325 rotation players",
+"layout": 2
 },
 "players-caleb-martin": {
-"day": "2026-12-11",
-"hash": "b04910bb4a",
-"head": "Caleb Martin rates -0.4, 152nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "20c881db0c",
+"head": "Caleb Martin rates -0.4, 156th of 325 rotation players",
+"layout": 2
 },
 "players-caleb-wilson": {
-"day": "2026-12-11",
-"hash": "386bd5fa51",
-"head": "Caleb Wilson is in the mix for All-Rookie (48%)"
+"day": "2026-12-13",
+"hash": "1cb2255859",
+"head": "Caleb Wilson is in the mix for All-Rookie (48%)",
+"layout": 2
 },
 "players-cam-spencer": {
-"day": "2026-12-11",
-"hash": "4ce4dcdf0e",
-"head": "Cam Spencer has the 25th most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "2efbb65a5a",
+"head": "Cam Spencer has the 24th most valuable contract in the league",
+"layout": 2
 },
 "players-cam-thomas": {
-"day": "2026-12-11",
-"hash": "ad9190238b",
-"head": "Cam Thomas is under contract with the Jazz through 2027-28"
+"day": "2026-12-13",
+"hash": "055d66ffeb",
+"head": "Cam Thomas is under contract with the Jazz through 2027-28",
+"layout": 2
 },
 "players-cam-whitmore": {
-"day": "2026-12-11",
-"hash": "5363caf3ce",
-"head": "Cam Whitmore is under contract with the Nuggets through 2028-29"
+"day": "2026-12-13",
+"hash": "956b5d8060",
+"head": "Cam Whitmore is under contract with the Nuggets through 2028-29",
+"layout": 2
 },
 "players-cameron-boozer": {
-"day": "2026-12-11",
-"hash": "2aaefe689f",
-"head": "Cameron Boozer has a 19% chance at Rookie of the Year, 3rd in the race"
+"day": "2026-12-13",
+"hash": "bc172bbffa",
+"head": "Cameron Boozer has a 17% chance at Rookie of the Year, 3rd in the race",
+"layout": 2
 },
 "players-cameron-johnson": {
-"day": "2026-12-11",
-"hash": "b92d3c28de",
-"head": "Cameron Johnson rates -0.4, 155th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "12eb01305d",
+"head": "Cameron Johnson rates +0.1, 127th of 325 rotation players",
+"layout": 2
 },
 "players-caris-levert": {
-"day": "2026-12-11",
-"hash": "b715d81bbe",
-"head": "Caris LeVert is under contract with the Bucks through 2026-27"
+"day": "2026-12-13",
+"hash": "5c6f2c57c8",
+"head": "Caris LeVert is under contract with the Bucks through 2026-27",
+"layout": 2
 },
 "players-carter-bryant": {
-"day": "2026-12-11",
-"hash": "3fe8b768b2",
-"head": "Carter Bryant rates -1.8, 269th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "20cf5d3f53",
+"head": "Carter Bryant rates -1.4, 245th of 325 rotation players",
+"layout": 2
 },
 "players-cason-wallace": {
-"day": "2026-12-11",
-"hash": "bdccb97b44",
-"head": "Cason Wallace is under contract with the Thunder through 2031-32"
+"day": "2026-12-13",
+"hash": "8463ce8ec5",
+"head": "Cason Wallace is under contract with the Thunder through 2031-32",
+"layout": 2
 },
 "players-cedric-coward": {
-"day": "2026-12-11",
-"hash": "f84b386a7a",
-"head": "Cedric Coward has the 21st most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "425e860c89",
+"head": "Cedric Coward has the 18th most valuable contract in the league",
+"layout": 2
 },
 "players-chaney-johnson": {
-"day": "2026-12-11",
-"hash": "6af9250a8e",
-"head": "Chaney Johnson rates -3.4, 320th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "68bb0af57d",
+"head": "Chaney Johnson rates -3.6, 324th of 325 rotation players",
+"layout": 2
 },
 "players-charles-bassey": {
-"day": "2026-12-11",
-"hash": "1385b924f4",
-"head": "Charles Bassey rates +1.1, 55th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b01c37ba69",
+"head": "Charles Bassey rates +1.4, 45th of 325 rotation players",
+"layout": 2
 },
 "players-chet-holmgren": {
-"day": "2026-12-11",
-"hash": "b39e1b8cc3",
-"head": "Chet Holmgren is under contract with the Thunder through 2030-31"
+"day": "2026-12-13",
+"hash": "aaa00bc3cc",
+"head": "Chet Holmgren is under contract with the Thunder through 2030-31",
+"layout": 2
 },
 "players-christian-anderson": {
-"day": "2026-12-11",
-"hash": "dc5c9ba980",
-"head": "Christian Anderson rates -0.6, 176th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "538eafb509",
+"head": "Christian Anderson rates -0.8, 196th of 325 rotation players",
+"layout": 2
 },
 "players-christian-braun": {
-"day": "2026-12-11",
-"hash": "75192f7e12",
-"head": "Christian Braun rates +0.4, 102nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1f6b40529b",
+"head": "Christian Braun rates +0.4, 109th of 325 rotation players",
+"layout": 2
 },
 "players-cj-mccollum": {
-"day": "2026-12-11",
-"hash": "9e80e5e7cd",
-"head": "CJ McCollum rates +0.2, 119th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "be4b668616",
+"head": "CJ McCollum rates +0.1, 124th of 325 rotation players",
+"layout": 2
 },
 "players-clint-capela": {
-"day": "2026-12-11",
-"hash": "f390065954",
-"head": "Clint Capela is under contract with the Rockets through 2027-28"
+"day": "2026-12-13",
+"hash": "572b0ebb26",
+"head": "Clint Capela is under contract with the Rockets through 2027-28",
+"layout": 2
 },
 "players-coby-white": {
-"day": "2026-12-11",
-"hash": "9efdaaf972",
-"head": "Coby White rates +0.3, 109th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "c266092a4f",
+"head": "Coby White rates +0.5, 98th of 325 rotation players",
+"layout": 2
 },
 "players-cody-williams": {
-"day": "2026-12-11",
-"hash": "e68bc5d40b",
-"head": "Cody Williams is under contract with the Timberwolves through 2026-27"
+"day": "2026-12-13",
+"hash": "4523ea5d4a",
+"head": "Cody Williams is under contract with the Timberwolves through 2026-27",
+"layout": 2
 },
 "players-cole-anthony": {
-"day": "2026-12-11",
-"hash": "3412a2f1f5",
-"head": "Cole Anthony is under contract with the Grizzlies through 2027-28"
+"day": "2026-12-13",
+"hash": "cb8ba158e3",
+"head": "Cole Anthony is under contract with the Grizzlies through 2027-28",
+"layout": 2
 },
 "players-collin-gillespie": {
-"day": "2026-12-11",
-"hash": "b60e924f4b",
-"head": "Collin Gillespie rates -0.1, 138th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "0f5a8baa9f",
+"head": "Collin Gillespie rates -0.1, 140th of 325 rotation players",
+"layout": 2
 },
 "players-collin-murray-boyles": {
-"day": "2026-12-11",
-"hash": "14cbdcfb6d",
-"head": "Collin Murray-Boyles has the 22nd most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "8ccb1f20fc",
+"head": "Collin Murray-Boyles has the 23rd most valuable contract in the league",
+"layout": 2
 },
 "players-collin-sexton": {
-"day": "2026-12-11",
-"hash": "0170242ec5",
-"head": "Collin Sexton rates -0.6, 172nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4a1daefb16",
+"head": "Collin Sexton rates -0.6, 180th of 325 rotation players",
+"layout": 2
 },
 "players-cooper-flagg": {
-"day": "2026-12-11",
-"hash": "2f463c02f8",
-"head": "Cooper Flagg is on track for All-NBA (82%)"
+"day": "2026-12-13",
+"hash": "c081005751",
+"head": "Cooper Flagg is on track for All-NBA (83%)",
+"layout": 2
 },
 "players-corey-kispert": {
-"day": "2026-12-11",
-"hash": "4074588904",
-"head": "Corey Kispert rates +1.7, 36th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8b14cae1f7",
+"head": "Corey Kispert rates +1.7, 33rd of 325 rotation players",
+"layout": 2
 },
 "players-craig-porter-jr": {
-"day": "2026-12-11",
-"hash": "460ed2b587",
-"head": "Craig Porter Jr. rates -1.8, 272nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4aedbb7ce9",
+"head": "Craig Porter Jr. rates -1.9, 278th of 325 rotation players",
+"layout": 2
 },
 "players-d-angelo-russell": {
-"day": "2026-12-11",
-"hash": "0f209a2d82",
-"head": "D'Angelo Russell is under contract with the Grizzlies through 2026-27"
+"day": "2026-12-13",
+"hash": "1d098a3140",
+"head": "D'Angelo Russell is under contract with the Grizzlies through 2026-27",
+"layout": 2
 },
 "players-daeqwon-plowden": {
-"day": "2026-12-11",
-"hash": "374c7af476",
-"head": "Daeqwon Plowden rates -3.7, 322nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "c642a5e00c",
+"head": "Daeqwon Plowden rates -3.4, 320th of 325 rotation players",
+"layout": 2
 },
 "players-dalton-knecht": {
-"day": "2026-12-11",
-"hash": "5251021d06",
-"head": "Dalton Knecht is under contract with the Knicks through 2026-27"
+"day": "2026-12-13",
+"hash": "97c927f3c3",
+"head": "Dalton Knecht is under contract with the Knicks through 2026-27",
+"layout": 2
 },
 "players-damian-lillard": {
-"day": "2026-12-11",
-"hash": "a81ec88130",
-"head": "Damian Lillard rates +2.1, 26th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f7ab29e4ca",
+"head": "Damian Lillard rates +2.1, 25th of 325 rotation players",
+"layout": 2
 },
 "players-daniel-gafford": {
-"day": "2026-12-11",
-"hash": "0d26c23519",
-"head": "Daniel Gafford rates +1.8, 33rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "c83e4a2be5",
+"head": "Daniel Gafford rates +1.7, 32nd of 325 rotation players",
+"layout": 2
 },
 "players-daniss-jenkins": {
-"day": "2026-12-11",
-"hash": "a16e493406",
-"head": "Daniss Jenkins rates -0.7, 188th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "7022863d7b",
+"head": "Daniss Jenkins rates -0.8, 191st of 325 rotation players",
+"layout": 2
 },
 "players-danny-wolf": {
-"day": "2026-12-11",
-"hash": "7b6cfbef52",
-"head": "Danny Wolf rates -0.4, 157th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "6170feb912",
+"head": "Danny Wolf rates -0.4, 161st of 325 rotation players",
+"layout": 2
 },
 "players-darius-acuff-jr": {
-"day": "2026-12-11",
-"hash": "cb2c9baf0d",
-"head": "Darius Acuff Jr. is the Rookie of the Year favorite at 28%"
+"day": "2026-12-13",
+"hash": "456eb4167c",
+"head": "Darius Acuff Jr. is the Rookie of the Year favorite at 28%",
+"layout": 2
 },
 "players-darius-garland": {
-"day": "2026-12-11",
-"hash": "a13ae17bad",
-"head": "Darius Garland has the 16th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "ce80c89714",
+"head": "Darius Garland has the 16th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-darryn-peterson": {
-"day": "2026-12-11",
-"hash": "9558eb9886",
-"head": "Darryn Peterson is on track for All-Rookie (98%)"
+"day": "2026-12-13",
+"hash": "8eef303be4",
+"head": "Darryn Peterson is on track for All-Rookie (97%)",
+"layout": 2
 },
 "players-davion-mitchell": {
-"day": "2026-12-11",
-"hash": "04c018467b",
-"head": "Davion Mitchell is the Most Improved Player favorite at 13%"
+"day": "2026-12-13",
+"hash": "5206f2722f",
+"head": "Davion Mitchell is the Most Improved Player favorite at 14%",
+"layout": 2
 },
 "players-day-ron-sharpe": {
-"day": "2026-12-11",
-"hash": "842b333925",
-"head": "Day'Ron Sharpe rates +1.0, 67th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "166ab16097",
+"head": "Day'Ron Sharpe rates +1.0, 64th of 325 rotation players",
+"layout": 2
 },
 "players-de-aaron-fox": {
-"day": "2026-12-11",
-"hash": "4924d96aa9",
-"head": "De'Aaron Fox has the 5th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "c26e495f0d",
+"head": "De'Aaron Fox has the 4th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-de-andre-hunter": {
-"day": "2026-12-11",
-"hash": "91550461aa",
-"head": "De'Andre Hunter rates -2.0, 285th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "92c3319b3f",
+"head": "De'Andre Hunter rates -2.0, 284th of 325 rotation players",
+"layout": 2
 },
 "players-de-anthony-melton": {
-"day": "2026-12-11",
-"hash": "c04d3ae093",
-"head": "De'Anthony Melton rates -0.2, 139th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f133d3beee",
+"head": "De'Anthony Melton rates -0.2, 143rd of 325 rotation players",
+"layout": 2
 },
 "players-dean-wade": {
-"day": "2026-12-11",
-"hash": "0a2fb0a9e4",
-"head": "Dean Wade rates -0.8, 195th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1d55a0e90c",
+"head": "Dean Wade rates -0.8, 197th of 325 rotation players",
+"layout": 2
 },
 "players-deandre-ayton": {
-"day": "2026-12-11",
-"hash": "95b42b43a6",
-"head": "Deandre Ayton rates -2.7, 311th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "05ba18d3da",
+"head": "Deandre Ayton rates -2.7, 312th of 325 rotation players",
+"layout": 2
 },
 "players-deandre-jordan": {
-"day": "2026-12-11",
-"hash": "b012c37b68",
-"head": "DeAndre Jordan is under contract with the Pelicans through 2027-28"
+"day": "2026-12-13",
+"hash": "30bb53880a",
+"head": "DeAndre Jordan is under contract with the Pelicans through 2027-28",
+"layout": 2
 },
 "players-dejounte-murray": {
-"day": "2026-12-11",
-"hash": "42e5461802",
-"head": "Dejounte Murray is under contract with the Suns through 2027-28"
+"day": "2026-12-13",
+"hash": "88381a4951",
+"head": "Dejounte Murray is under contract with the Suns through 2027-28",
+"layout": 2
 },
 "players-demar-derozan": {
-"day": "2026-12-11",
-"hash": "d0a7c3fef0",
-"head": "DeMar DeRozan rates -2.0, 286th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "3362d1580b",
+"head": "DeMar DeRozan rates -2.0, 283rd of 325 rotation players",
+"layout": 2
 },
 "players-deni-avdija": {
-"day": "2026-12-11",
-"hash": "cd034bb3cd",
-"head": "Deni Avdija is on track for All-NBA (70%)"
+"day": "2026-12-13",
+"hash": "e66b35e15c",
+"head": "Deni Avdija is on track for All-NBA (71%)",
+"layout": 2
 },
 "players-dennis-schroder": {
-"day": "2026-12-11",
-"hash": "ee1fcb0c27",
-"head": "Dennis Schr\u00f6der rates -3.3, 318th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e4bfd49bce",
+"head": "Dennis Schr\u00f6der rates -2.9, 318th of 325 rotation players",
+"layout": 2
 },
 "players-dereck-lively-ii": {
-"day": "2026-12-11",
-"hash": "e494ef79d6",
-"head": "Dereck Lively II is under contract with the Mavericks through 2026-27"
+"day": "2026-12-13",
+"hash": "a3e5b9c9f9",
+"head": "Dereck Lively II is under contract with the Mavericks through 2026-27",
+"layout": 2
 },
 "players-derik-queen": {
-"day": "2026-12-11",
-"hash": "9f7c907c5c",
-"head": "Derik Queen rates -0.3, 150th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e72bed6d55",
+"head": "Derik Queen rates -0.1, 142nd of 325 rotation players",
+"layout": 2
 },
 "players-derrick-jones-jr": {
-"day": "2026-12-11",
-"hash": "300a337376",
-"head": "Derrick Jones Jr. rates -1.2, 234th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "0159fea0e3",
+"head": "Derrick Jones Jr. rates -1.3, 235th of 325 rotation players",
+"layout": 2
 },
 "players-derrick-white": {
-"day": "2026-12-11",
-"hash": "a4384323c6",
-"head": "Derrick White is on track for All-Defensive (77%)"
+"day": "2026-12-13",
+"hash": "3b0b53c329",
+"head": "Derrick White is on track for All-Defensive (78%)",
+"layout": 2
 },
 "players-desmond-bane": {
-"day": "2026-12-11",
-"hash": "995206fe4c",
-"head": "Desmond Bane rates 0.0, 127th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "7cb46d3234",
+"head": "Desmond Bane rates +0.2, 122nd of 325 rotation players",
+"layout": 2
 },
 "players-devin-booker": {
-"day": "2026-12-11",
-"hash": "07edee1596",
-"head": "Devin Booker is in the mix for All-Star (30%)"
+"day": "2026-12-13",
+"hash": "a93d5031ce",
+"head": "Devin Booker has the 2nd costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-devin-carter": {
-"day": "2026-12-11",
-"hash": "8a0a713781",
-"head": "Devin Carter is under contract with the Celtics through 2026-27"
+"day": "2026-12-13",
+"hash": "3930b4a364",
+"head": "Devin Carter is under contract with the Celtics through 2026-27",
+"layout": 2
 },
 "players-devin-vassell": {
-"day": "2026-12-11",
-"hash": "7fd7dfdf86",
-"head": "Devin Vassell rates +1.8, 34th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "90b4ffe8af",
+"head": "Devin Vassell rates +1.8, 31st of 325 rotation players",
+"layout": 2
 },
 "players-dillon-brooks": {
-"day": "2026-12-11",
-"hash": "a7451cee30",
-"head": "Dillon Brooks has the 13th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "143666d60d",
+"head": "Dillon Brooks has the 12th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-domantas-sabonis": {
-"day": "2026-12-11",
-"hash": "fe107c0fb0",
-"head": "Domantas Sabonis has the 22nd costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "635289a93a",
+"head": "Domantas Sabonis has the 18th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-dominick-barlow": {
-"day": "2026-12-11",
-"hash": "e6d2317f5a",
-"head": "Dominick Barlow is under contract with the 76ers through 2026-27"
+"day": "2026-12-13",
+"hash": "4b6a3c9b52",
+"head": "Dominick Barlow is under contract with the 76ers through 2026-27",
+"layout": 2
 },
 "players-donovan-clingan": {
-"day": "2026-12-11",
-"hash": "233c85d799",
-"head": "Donovan Clingan has the 12th most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "7dd322bdee",
+"head": "Donovan Clingan has the 11th most valuable contract in the league",
+"layout": 2
 },
 "players-donovan-mitchell": {
-"day": "2026-12-11",
-"hash": "b7413a6da3",
-"head": "Donovan Mitchell is on track for All-Star (54%)"
+"day": "2026-12-13",
+"hash": "ed5ae0117e",
+"head": "Donovan Mitchell is on track for All-Star (60%)",
+"layout": 2
 },
 "players-donte-divincenzo": {
-"day": "2026-12-11",
-"hash": "362f69b635",
-"head": "Donte DiVincenzo is under contract with the Timberwolves through 2026-27"
+"day": "2026-12-13",
+"hash": "779f09bdee",
+"head": "Donte DiVincenzo is under contract with the Timberwolves through 2026-27",
+"layout": 2
 },
 "players-dorian-finney-smith": {
-"day": "2026-12-11",
-"hash": "7fd9c115d1",
-"head": "Dorian Finney-Smith is under contract with the Hawks through 2028-29"
+"day": "2026-12-13",
+"hash": "382a51dd83",
+"head": "Dorian Finney-Smith is under contract with the Hawks through 2028-29",
+"layout": 2
 },
 "players-drake-powell": {
-"day": "2026-12-11",
-"hash": "48585585de",
-"head": "Drake Powell is under contract with the Nets through 2027-28"
+"day": "2026-12-13",
+"hash": "f3b209f9dc",
+"head": "Drake Powell is under contract with the Nets through 2027-28",
+"layout": 2
 },
 "players-draymond-green": {
-"day": "2026-12-11",
-"hash": "1d64640115",
-"head": "Draymond Green rates -1.9, 274th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "19e0a40430",
+"head": "Draymond Green rates -1.9, 280th of 325 rotation players",
+"layout": 2
 },
 "players-dru-smith": {
-"day": "2026-12-11",
-"hash": "50c28fdad1",
-"head": "Dru Smith is under contract with the Heat through 2027-28"
+"day": "2026-12-13",
+"hash": "52c00d842e",
+"head": "Dru Smith is under contract with the Heat through 2027-28",
+"layout": 2
 },
 "players-duncan-robinson": {
-"day": "2026-12-11",
-"hash": "9bbf696934",
-"head": "Duncan Robinson rates +0.5, 99th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "21adb224fc",
+"head": "Duncan Robinson rates +0.5, 99th of 325 rotation players",
+"layout": 2
 },
 "players-dylan-cardwell": {
-"day": "2026-12-11",
-"hash": "cf1ebf6771",
-"head": "Dylan Cardwell rates -1.3, 239th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "87396070e5",
+"head": "Dylan Cardwell rates -1.5, 248th of 325 rotation players",
+"layout": 2
 },
 "players-dylan-harper": {
-"day": "2026-12-11",
-"hash": "27eedf417d",
-"head": "Dylan Harper has the 9th most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "a7efa402ec",
+"head": "Dylan Harper has the 9th most valuable contract in the league",
+"layout": 2
 },
 "players-dyson-daniels": {
-"day": "2026-12-11",
-"hash": "7b359c8871",
-"head": "Dyson Daniels is on track for All-Defensive (83%)"
+"day": "2026-12-13",
+"hash": "0384ef7225",
+"head": "Dyson Daniels is on track for All-Defensive (84%)",
+"layout": 2
 },
 "players-e-j-liddell": {
-"day": "2026-12-11",
-"hash": "17e633b1d4",
-"head": "E.J. Liddell is under contract with the Suns through 2026-27"
+"day": "2026-12-13",
+"hash": "c181f9531c",
+"head": "E.J. Liddell is under contract with the Suns through 2026-27",
+"layout": 2
 },
 "players-egor-demin": {
-"day": "2026-12-11",
-"hash": "1332c389ff",
-"head": "Egor Demin rates -2.4, 301st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ce97eda5b3",
+"head": "Egor Demin rates -2.2, 296th of 325 rotation players",
+"layout": 2
 },
 "players-emanuel-sharp": {
-"day": "2026-12-11",
-"hash": "d524a125dd",
-"head": "Emanuel Sharp rates -2.6, 308th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "01d61ef801",
+"head": "Emanuel Sharp rates -2.9, 316th of 325 rotation players",
+"layout": 2
 },
 "players-evan-mobley": {
-"day": "2026-12-11",
-"hash": "760318b592",
-"head": "Evan Mobley has the 20th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "217bf852ee",
+"head": "Evan Mobley has the 24th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-franz-wagner": {
-"day": "2026-12-11",
-"hash": "6eba14793e",
-"head": "Franz Wagner is on track for All-NBA (77%)"
+"day": "2026-12-13",
+"hash": "6dcfb2172c",
+"head": "Franz Wagner is on track for All-NBA (71%)",
+"layout": 2
 },
 "players-fred-vanvleet": {
-"day": "2026-12-11",
-"hash": "41265ef56a",
-"head": "Fred VanVleet rates +1.9, 29th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "15e2379cae",
+"head": "Fred VanVleet rates +2.1, 23rd of 325 rotation players",
+"layout": 2
 },
 "players-gabe-vincent": {
-"day": "2026-12-11",
-"hash": "3e94387f80",
-"head": "Gabe Vincent is under contract with the Kings through 2026-27"
+"day": "2026-12-13",
+"hash": "b168c46518",
+"head": "Gabe Vincent is under contract with the Kings through 2026-27",
+"layout": 2
 },
 "players-gary-harris": {
-"day": "2026-12-11",
-"hash": "dcfb40fd48",
-"head": "Gary Harris is under contract with the Pistons through 2026-27"
+"day": "2026-12-13",
+"hash": "1c503fc17a",
+"head": "Gary Harris is under contract with the Pistons through 2026-27",
+"layout": 2
 },
 "players-gary-payton-ii": {
-"day": "2026-12-11",
-"hash": "c979d1df06",
-"head": "Gary Payton II rates -1.9, 276th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d8a28dcca2",
+"head": "Gary Payton II rates -2.1, 290th of 325 rotation players",
+"layout": 2
 },
 "players-gary-trent-jr": {
-"day": "2026-12-11",
-"hash": "70c0fb7189",
-"head": "Gary Trent Jr. has the 14th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "6549f7fab4",
+"head": "Gary Trent Jr. has the 14th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-georges-niang": {
-"day": "2026-12-11",
-"hash": "e904698715",
-"head": "Georges Niang rates -1.6, 257th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "52a74898cb",
+"head": "Georges Niang rates -1.6, 259th of 325 rotation players",
+"layout": 2
 },
 "players-gg-jackson": {
-"day": "2026-12-11",
-"hash": "8c40f6b114",
-"head": "GG Jackson is under contract with the Grizzlies through 2026-27"
+"day": "2026-12-13",
+"hash": "858b7ac303",
+"head": "GG Jackson is under contract with the Grizzlies through 2026-27",
+"layout": 2
 },
 "players-giannis-antetokounmpo": {
-"day": "2026-12-11",
-"hash": "fb59d762f6",
-"head": "Giannis Antetokounmpo is on track for All-NBA (80%)"
+"day": "2026-12-13",
+"hash": "269d258ac4",
+"head": "Giannis Antetokounmpo is on track for All-NBA (80%)",
+"layout": 2
 },
 "players-goga-bitadze": {
-"day": "2026-12-11",
-"hash": "ab7873dc71",
-"head": "Goga Bitadze rates +1.1, 59th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ac2e9d0d13",
+"head": "Goga Bitadze rates +1.0, 60th of 325 rotation players",
+"layout": 2
 },
 "players-gradey-dick": {
-"day": "2026-12-11",
-"hash": "6b5a2b90c1",
-"head": "Gradey Dick rates -2.0, 283rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4df7768b03",
+"head": "Gradey Dick rates -2.0, 286th of 325 rotation players",
+"layout": 2
 },
 "players-grant-williams": {
-"day": "2026-12-11",
-"hash": "5cffcac889",
-"head": "Grant Williams is under contract with the Hornets through 2026-27"
+"day": "2026-12-13",
+"hash": "249632b3b8",
+"head": "Grant Williams is under contract with the Hornets through 2026-27",
+"layout": 2
 },
 "players-grayson-allen": {
-"day": "2026-12-11",
-"hash": "40bc090ecf",
-"head": "Grayson Allen rates -0.3, 151st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "3283941424",
+"head": "Grayson Allen rates -0.4, 163rd of 325 rotation players",
+"layout": 2
 },
 "players-gui-santos": {
-"day": "2026-12-11",
-"hash": "359b6c8e1e",
-"head": "Gui Santos rates +0.6, 87th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "92bbcb566f",
+"head": "Gui Santos rates +0.4, 108th of 325 rotation players",
+"layout": 2
 },
 "players-hannes-steinbach": {
-"day": "2026-12-11",
-"hash": "dc32258be8",
-"head": "Hannes Steinbach is under contract with the Hornets through 2028-29"
+"day": "2026-12-13",
+"hash": "e2c95d1b26",
+"head": "Hannes Steinbach is under contract with the Hornets through 2028-29",
+"layout": 2
 },
 "players-harrison-barnes": {
-"day": "2026-12-11",
-"hash": "5ac13745f8",
-"head": "Harrison Barnes rates -1.8, 273rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d27e8eec06",
+"head": "Harrison Barnes rates -1.5, 254th of 325 rotation players",
+"layout": 2
 },
 "players-haywood-highsmith": {
-"day": "2026-12-11",
-"hash": "c1b4798e23",
-"head": "Haywood Highsmith is under contract with the Suns through 2026-27"
+"day": "2026-12-13",
+"hash": "885b3da05a",
+"head": "Haywood Highsmith is under contract with the Suns through 2026-27",
+"layout": 2
 },
 "players-herbert-jones": {
-"day": "2026-12-11",
-"hash": "318cd9fcf6",
-"head": "Herbert Jones has the 15th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "a2f8e3d1ac",
+"head": "Herbert Jones has the 17th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-hugo-gonzalez": {
-"day": "2026-12-11",
-"hash": "e3c9ca49d6",
-"head": "Hugo Gonzalez rates -1.5, 254th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "bd1d0c8cea",
+"head": "Hugo Gonzalez rates -1.4, 244th of 325 rotation players",
+"layout": 2
 },
 "players-immanuel-quickley": {
-"day": "2026-12-11",
-"hash": "59f61d2894",
-"head": "Immanuel Quickley rates +1.9, 30th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "68fe4ad991",
+"head": "Immanuel Quickley rates +1.8, 30th of 325 rotation players",
+"layout": 2
 },
 "players-isaac-okoro": {
-"day": "2026-12-11",
-"hash": "b5b6a8ee06",
-"head": "Isaac Okoro rates -2.3, 299th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "616bdec2c3",
+"head": "Isaac Okoro rates -2.2, 298th of 325 rotation players",
+"layout": 2
 },
 "players-isaiah-collier": {
-"day": "2026-12-11",
-"hash": "4ccf963788",
-"head": "Isaiah Collier rates -0.3, 143rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d5ce805464",
+"head": "Isaiah Collier rates -0.3, 150th of 325 rotation players",
+"layout": 2
 },
 "players-isaiah-hartenstein": {
-"day": "2026-12-11",
-"hash": "300d154487",
-"head": "Isaiah Hartenstein rates +1.0, 69th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b46d1ad054",
+"head": "Isaiah Hartenstein rates +0.9, 70th of 325 rotation players",
+"layout": 2
 },
 "players-isaiah-jackson": {
-"day": "2026-12-11",
-"hash": "e5d48b6d57",
-"head": "Isaiah Jackson rates +0.9, 78th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "add1203098",
+"head": "Isaiah Jackson rates +0.8, 79th of 325 rotation players",
+"layout": 2
 },
 "players-isaiah-joe": {
-"day": "2026-12-11",
-"hash": "20acd82fc5",
-"head": "Isaiah Joe rates +2.1, 25th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "60277a9f3a",
+"head": "Isaiah Joe rates +1.4, 38th of 325 rotation players",
+"layout": 2
 },
 "players-isaiah-stewart": {
-"day": "2026-12-11",
-"hash": "44fee184b0",
-"head": "Isaiah Stewart rates -0.5, 167th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9d0d990d21",
+"head": "Isaiah Stewart rates -0.3, 152nd of 325 rotation players",
+"layout": 2
 },
 "players-ivica-zubac": {
-"day": "2026-12-11",
-"hash": "8c473caaf2",
-"head": "Ivica Zubac rates -0.8, 194th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "86fb41c56b",
+"head": "Ivica Zubac rates -0.7, 185th of 325 rotation players",
+"layout": 2
 },
 "players-ja-kobe-walter": {
-"day": "2026-12-11",
-"hash": "d2b2984153",
-"head": "Ja'Kobe Walter rates -1.0, 218th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "0b599203af",
+"head": "Ja'Kobe Walter rates -0.8, 200th of 325 rotation players",
+"layout": 2
 },
 "players-ja-morant": {
-"day": "2026-12-11",
-"hash": "86ae9029b2",
-"head": "Ja Morant has the 17th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "1de1644545",
+"head": "Ja Morant has the 15th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-jabari-smith-jr": {
-"day": "2026-12-11",
-"hash": "00483f7ad3",
-"head": "Jabari Smith Jr. rates +1.0, 74th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d74ccfcfdd",
+"head": "Jabari Smith Jr. rates +1.0, 66th of 325 rotation players",
+"layout": 2
 },
 "players-jabari-walker": {
-"day": "2026-12-11",
-"hash": "884c0a0bc9",
-"head": "Jabari Walker rates -0.3, 145th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8462aaeeaf",
+"head": "Jabari Walker rates -0.4, 157th of 325 rotation players",
+"layout": 2
 },
 "players-jaden-hardy": {
-"day": "2026-12-11",
-"hash": "7240f3b31a",
-"head": "Jaden Hardy is under contract with the Lakers through 2026-27"
+"day": "2026-12-13",
+"hash": "3642a751b9",
+"head": "Jaden Hardy is under contract with the Lakers through 2026-27",
+"layout": 2
 },
 "players-jaden-mcdaniels": {
-"day": "2026-12-11",
-"hash": "2b775e2bc8",
-"head": "Jaden McDaniels is on track for All-Defensive (73%)"
+"day": "2026-12-13",
+"hash": "aa1f08e3a8",
+"head": "Jaden McDaniels is on track for All-Defensive (72%)",
+"layout": 2
 },
 "players-jae-sean-tate": {
-"day": "2026-12-11",
-"hash": "3e1452f6ae",
-"head": "Jae'Sean Tate is under contract with the Rockets through 2026-27"
+"day": "2026-12-13",
+"hash": "c8c332352c",
+"head": "Jae'Sean Tate is under contract with the Rockets through 2026-27",
+"layout": 2
 },
 "players-jahmai-mashack": {
-"day": "2026-12-11",
-"hash": "646574cc8a",
-"head": "Jahmai Mashack rates -0.6, 174th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ba95272613",
+"head": "Jahmai Mashack rates -0.5, 167th of 325 rotation players",
+"layout": 2
 },
 "players-jaime-jaquez-jr": {
-"day": "2026-12-11",
-"hash": "0d67bb0ca9",
-"head": "Jaime Jaquez Jr. rates -1.8, 271st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5210964cb5",
+"head": "Jaime Jaquez Jr. rates -1.9, 281st of 325 rotation players",
+"layout": 2
 },
 "players-jake-laravia": {
-"day": "2026-12-11",
-"hash": "aba1637d27",
-"head": "Jake LaRavia rates -1.1, 227th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "06030482d8",
+"head": "Jake LaRavia rates -1.1, 229th of 325 rotation players",
+"layout": 2
 },
 "players-jakob-poeltl": {
-"day": "2026-12-11",
-"hash": "494358e1e8",
-"head": "Jakob Poeltl rates +0.4, 106th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b4f89cb3a2",
+"head": "Jakob Poeltl rates +0.3, 112th of 325 rotation players",
+"layout": 2
 },
 "players-jalen-brunson": {
-"day": "2026-12-11",
-"hash": "719db66247",
-"head": "Jalen Brunson is on track for All-Star (60%)"
+"day": "2026-12-13",
+"hash": "20af66d67a",
+"head": "Jalen Brunson is on track for All-Star (54%)",
+"layout": 2
 },
 "players-jalen-duren": {
-"day": "2026-12-11",
-"hash": "d94b263843",
-"head": "Jalen Duren is under contract with the Pistons through 2030-31"
+"day": "2026-12-13",
+"hash": "e6e2213b09",
+"head": "Jalen Duren is under contract with the Pistons through 2030-31",
+"layout": 2
 },
 "players-jalen-green": {
-"day": "2026-12-11",
-"hash": "b6bf11a916",
-"head": "Jalen Green rates -1.5, 253rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "c0931a36cb",
+"head": "Jalen Green has the 23rd costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-jalen-johnson": {
-"day": "2026-12-11",
-"hash": "74c563f71b",
-"head": "Jalen Johnson is in the mix for All-Star (34%)"
+"day": "2026-12-13",
+"hash": "f9630bdf9f",
+"head": "Jalen Johnson rates +0.7, 83rd of 325 rotation players",
+"layout": 2
 },
 "players-jalen-slawson": {
-"day": "2026-12-11",
-"hash": "d14fa8fb89",
-"head": "Jalen Slawson rates +2.0, 28th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4f7dac8bba",
+"head": "Jalen Slawson rates +2.0, 27th of 325 rotation players",
+"layout": 2
 },
 "players-jalen-smith": {
-"day": "2026-12-11",
-"hash": "097c5d9253",
-"head": "Jalen Smith rates -0.6, 171st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "56517d7c76",
+"head": "Jalen Smith rates -0.4, 158th of 325 rotation players",
+"layout": 2
 },
 "players-jalen-suggs": {
-"day": "2026-12-11",
-"hash": "4b5f4019d3",
-"head": "Jalen Suggs rates -1.1, 228th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5d68952732",
+"head": "Jalen Suggs rates -0.7, 186th of 325 rotation players",
+"layout": 2
 },
 "players-jalen-williams": {
-"day": "2026-12-11",
-"hash": "b15a1d0562",
-"head": "Jalen Williams has the 4th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "f943fcb730",
+"head": "Jalen Williams has the 5th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-jamal-cain": {
-"day": "2026-12-11",
-"hash": "50b157066a",
-"head": "Jamal Cain rates -3.6, 321st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "37afa48535",
+"head": "Jamal Cain rates -3.5, 323rd of 325 rotation players",
+"layout": 2
 },
 "players-jamal-murray": {
-"day": "2026-12-11",
-"hash": "b487f194a6",
-"head": "Jamal Murray is on track for All-NBA (69%)"
+"day": "2026-12-13",
+"hash": "0f19a41e00",
+"head": "Jamal Murray is on track for All-NBA (78%)",
+"layout": 2
 },
 "players-jamal-shead": {
-"day": "2026-12-11",
-"hash": "2dee00f820",
-"head": "Jamal Shead rates -0.1, 137th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "eba98ac17c",
+"head": "Jamal Shead rates -0.2, 144th of 325 rotation players",
+"layout": 2
 },
 "players-jamaree-bouyea": {
-"day": "2026-12-11",
-"hash": "8c642eb3f1",
-"head": "Jamaree Bouyea is under contract with the Suns through 2026-27"
+"day": "2026-12-13",
+"hash": "4d9b5b8688",
+"head": "Jamaree Bouyea is under contract with the Suns through 2026-27",
+"layout": 2
 },
 "players-james-harden": {
-"day": "2026-12-11",
-"hash": "fa59f2f736",
-"head": "James Harden rates -0.1, 136th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "20cd80ec6c",
+"head": "James Harden rates 0.0, 134th of 325 rotation players",
+"layout": 2
 },
 "players-jamison-battle": {
-"day": "2026-12-11",
-"hash": "ad98c81717",
-"head": "Jamison Battle rates -2.0, 288th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "3f214e18df",
+"head": "Jamison Battle rates -1.9, 282nd of 325 rotation players",
+"layout": 2
 },
 "players-jarace-walker": {
-"day": "2026-12-11",
-"hash": "4172452300",
-"head": "Jarace Walker rates -1.7, 266th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5c52e07f78",
+"head": "Jarace Walker rates -1.8, 272nd of 325 rotation players",
+"layout": 2
 },
 "players-jared-mccain": {
-"day": "2026-12-11",
-"hash": "0a293f6696",
-"head": "Jared McCain rates -1.0, 216th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "724980538b",
+"head": "Jared McCain rates -1.1, 226th of 325 rotation players",
+"layout": 2
 },
 "players-jaren-jackson-jr": {
-"day": "2026-12-11",
-"hash": "555f65b528",
-"head": "Jaren Jackson Jr. has the costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "fe178bf10b",
+"head": "Jaren Jackson Jr. has the costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-jarred-vanderbilt": {
-"day": "2026-12-11",
-"hash": "e0fb2f7db8",
-"head": "Jarred Vanderbilt rates -1.4, 245th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "87593525c0",
+"head": "Jarred Vanderbilt rates -1.5, 249th of 325 rotation players",
+"layout": 2
 },
 "players-jarrett-allen": {
-"day": "2026-12-11",
-"hash": "e87ab1b0d6",
-"head": "Jarrett Allen rates +0.9, 75th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9451a87fcc",
+"head": "Jarrett Allen rates +0.6, 91st of 325 rotation players",
+"layout": 2
 },
 "players-jase-richardson": {
-"day": "2026-12-11",
-"hash": "d7e2eefa1f",
-"head": "Jase Richardson rates -1.8, 268th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "2f316307ab",
+"head": "Jase Richardson rates -1.6, 260th of 325 rotation players",
+"layout": 2
 },
 "players-javon-small": {
-"day": "2026-12-11",
-"hash": "d353e23f1e",
-"head": "Javon Small rates -0.5, 161st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "87566264d1",
+"head": "Javon Small rates +0.3, 111th of 325 rotation players",
+"layout": 2
 },
 "players-javonte-green": {
-"day": "2026-12-11",
-"hash": "fbfe79b71b",
-"head": "Javonte Green rates -0.3, 147th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b05433376a",
+"head": "Javonte Green rates -0.3, 149th of 325 rotation players",
+"layout": 2
 },
 "players-jaxson-hayes": {
-"day": "2026-12-11",
-"hash": "581baefebe",
-"head": "Jaxson Hayes rates +0.1, 123rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b9a4eff265",
+"head": "Jaxson Hayes rates +0.1, 126th of 325 rotation players",
+"layout": 2
 },
 "players-jay-huff": {
-"day": "2026-12-11",
-"hash": "36a74a1522",
-"head": "Jay Huff rates -0.7, 186th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "470e0952e0",
+"head": "Jay Huff rates -0.9, 206th of 325 rotation players",
+"layout": 2
 },
 "players-jaylen-brown": {
-"day": "2026-12-11",
-"hash": "ee4b619002",
-"head": "Jaylen Brown has the 10th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "3bc151cfd3",
+"head": "Jaylen Brown has the 10th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-jaylen-clark": {
-"day": "2026-12-11",
-"hash": "a5ae216c95",
-"head": "Jaylen Clark is under contract with the Timberwolves through 2028-29"
+"day": "2026-12-13",
+"hash": "ba7ba30ed9",
+"head": "Jaylen Clark is under contract with the Timberwolves through 2028-29",
+"layout": 2
 },
 "players-jaylen-wells": {
-"day": "2026-12-11",
-"hash": "97e6a5c631",
-"head": "Jaylen Wells rates -0.4, 158th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "cd5988470e",
+"head": "Jaylen Wells rates -0.4, 165th of 325 rotation players",
+"layout": 2
 },
 "players-jaylin-williams": {
-"day": "2026-12-11",
-"hash": "57c7ca2c73",
-"head": "Jaylin Williams is under contract with the Thunder through 2027-28"
+"day": "2026-12-13",
+"hash": "0a9d1f7b78",
+"head": "Jaylin Williams is under contract with the Thunder through 2027-28",
+"layout": 2
 },
 "players-jaylon-tyson": {
-"day": "2026-12-11",
-"hash": "140efb9a69",
-"head": "Jaylon Tyson rates -2.2, 296th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "bc20d78a65",
+"head": "Jaylon Tyson rates -2.3, 302nd of 325 rotation players",
+"layout": 2
 },
 "players-jayson-kent": {
-"day": "2026-12-11",
-"hash": "ecad4877ac",
-"head": "Jayson Kent rates -2.6, 307th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "55a8d4183c",
+"head": "Jayson Kent rates -2.7, 311th of 325 rotation players",
+"layout": 2
 },
 "players-jayson-tatum": {
-"day": "2026-12-11",
-"hash": "3465e48969",
-"head": "Jayson Tatum is on track for All-NBA (81%)"
+"day": "2026-12-13",
+"hash": "e0cdd6a5a8",
+"head": "Jayson Tatum is on track for All-NBA (82%)",
+"layout": 2
 },
 "players-jerami-grant": {
-"day": "2026-12-11",
-"hash": "ee65daa72a",
-"head": "Jerami Grant has the 18th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "2091cd79de",
+"head": "Jerami Grant has the 19th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-jeremiah-fears": {
-"day": "2026-12-11",
-"hash": "b046aa69fe",
-"head": "Jeremiah Fears rates -0.9, 207th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "89ffe621cb",
+"head": "Jeremiah Fears rates -0.8, 199th of 325 rotation players",
+"layout": 2
 },
 "players-jericho-sims": {
-"day": "2026-12-11",
-"hash": "ca1de760d7",
-"head": "Jericho Sims is under contract with the Bucks through 2026-27"
+"day": "2026-12-13",
+"hash": "05a2b3fda9",
+"head": "Jericho Sims is under contract with the Bucks through 2026-27",
+"layout": 2
 },
 "players-jevon-carter": {
-"day": "2026-12-11",
-"hash": "8dca754640",
-"head": "Jevon Carter rates +0.4, 107th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e269df253a",
+"head": "Jevon Carter rates +0.8, 77th of 325 rotation players",
+"layout": 2
 },
 "players-jimmy-butler-iii": {
-"day": "2026-12-11",
-"hash": "ff59c15101",
-"head": "Jimmy Butler III is under contract with the Warriors through 2026-27"
+"day": "2026-12-13",
+"hash": "7274c013b5",
+"head": "Jimmy Butler III is under contract with the Warriors through 2026-27",
+"layout": 2
 },
 "players-joan-beringer": {
-"day": "2026-12-11",
-"hash": "7c00801e48",
-"head": "Joan Beringer rates +1.7, 35th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "6d7d2c588d",
+"head": "Joan Beringer rates +1.6, 35th of 325 rotation players",
+"layout": 2
 },
 "players-jock-landale": {
-"day": "2026-12-11",
-"hash": "b354f2acc2",
-"head": "Jock Landale is under contract with the Hawks through 2026-27"
+"day": "2026-12-13",
+"hash": "7193104d97",
+"head": "Jock Landale is under contract with the Hawks through 2026-27",
+"layout": 2
 },
 "players-joel-embiid": {
-"day": "2026-12-11",
-"hash": "885dc80449",
-"head": "Joel Embiid is in the mix for All-Star (48%)"
+"day": "2026-12-13",
+"hash": "d1055ed54f",
+"head": "Joel Embiid is in the mix for All-Star (40%)",
+"layout": 2
 },
 "players-john-collins": {
-"day": "2026-12-11",
-"hash": "6803086a2a",
-"head": "John Collins rates -1.1, 230th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9c9b0db1ef",
+"head": "John Collins rates -1.1, 224th of 325 rotation players",
+"layout": 2
 },
 "players-john-konchar": {
-"day": "2026-12-11",
-"hash": "45ae049315",
-"head": "John Konchar is under contract with the Timberwolves through 2028-29"
+"day": "2026-12-13",
+"hash": "c31fe791e0",
+"head": "John Konchar is under contract with the Timberwolves through 2028-29",
+"layout": 2
 },
 "players-johnny-furphy": {
-"day": "2026-12-11",
-"hash": "b06e05249f",
-"head": "Johnny Furphy is under contract with the Pacers through 2027-28"
+"day": "2026-12-13",
+"hash": "edcfad9a04",
+"head": "Johnny Furphy is under contract with the Pacers through 2027-28",
+"layout": 2
 },
 "players-jonathan-isaac": {
-"day": "2026-12-11",
-"hash": "6af768a8de",
-"head": "Jonathan Isaac is under contract with the Magic through 2026-27"
+"day": "2026-12-13",
+"hash": "043131b3a6",
+"head": "Jonathan Isaac is under contract with the Magic through 2026-27",
+"layout": 2
 },
 "players-jonathan-kuminga": {
-"day": "2026-12-11",
-"hash": "80ee9429e4",
-"head": "Jonathan Kuminga rates -0.1, 135th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "bbe6ca9bf0",
+"head": "Jonathan Kuminga rates 0.0, 135th of 325 rotation players",
+"layout": 2
 },
 "players-jordan-clarkson": {
-"day": "2026-12-11",
-"hash": "83ed3e59cc",
-"head": "Jordan Clarkson is under contract with the Knicks through 2026-27"
+"day": "2026-12-13",
+"hash": "1e30ccfd69",
+"head": "Jordan Clarkson is under contract with the Knicks through 2026-27",
+"layout": 2
 },
 "players-jordan-goodwin": {
-"day": "2026-12-11",
-"hash": "0e3e5151ee",
-"head": "Jordan Goodwin rates +1.4, 43rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b7a646cc9a",
+"head": "Jordan Goodwin rates +1.0, 57th of 325 rotation players",
+"layout": 2
 },
 "players-jordan-hawkins": {
-"day": "2026-12-11",
-"hash": "61291d0214",
-"head": "Jordan Hawkins rates -0.7, 182nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "fc0d17cbc8",
+"head": "Jordan Hawkins rates -0.6, 181st of 325 rotation players",
+"layout": 2
 },
 "players-jordan-mclaughlin": {
-"day": "2026-12-11",
-"hash": "598939e79f",
-"head": "Jordan McLaughlin rates +1.3, 47th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "951cbd01c5",
+"head": "Jordan McLaughlin rates +1.1, 55th of 325 rotation players",
+"layout": 2
 },
 "players-jordan-miller": {
-"day": "2026-12-11",
-"hash": "0460f1b535",
-"head": "Jordan Miller is under contract with the Clippers through 2028-29"
+"day": "2026-12-13",
+"hash": "720bf1630c",
+"head": "Jordan Miller is under contract with the Clippers through 2028-29",
+"layout": 2
 },
 "players-jordan-poole": {
-"day": "2026-12-11",
-"hash": "0ba6584965",
-"head": "Jordan Poole rates -0.2, 141st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4c23f19645",
+"head": "Jordan Poole rates 0.0, 136th of 325 rotation players",
+"layout": 2
 },
 "players-jordan-walsh": {
-"day": "2026-12-11",
-"hash": "1cfaf281bc",
-"head": "Jordan Walsh rates -0.9, 209th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "480f259b03",
+"head": "Jordan Walsh rates -1.0, 216th of 325 rotation players",
+"layout": 2
 },
 "players-jose-alvarado": {
-"day": "2026-12-11",
-"hash": "250e97c546",
-"head": "Jose Alvarado rates -0.5, 164th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1b9e64f68a",
+"head": "Jose Alvarado rates -0.8, 195th of 325 rotation players",
+"layout": 2
 },
 "players-josh-giddey": {
-"day": "2026-12-11",
-"hash": "0e8d2fc805",
-"head": "Josh Giddey rates -1.0, 212th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "048cfedff9",
+"head": "Josh Giddey rates -1.0, 220th of 325 rotation players",
+"layout": 2
 },
 "players-josh-green": {
-"day": "2026-12-11",
-"hash": "72e66a6b8c",
-"head": "Josh Green rates -2.3, 297th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8bc04b98b0",
+"head": "Josh Green rates -2.3, 303rd of 325 rotation players",
+"layout": 2
 },
 "players-josh-hart": {
-"day": "2026-12-11",
-"hash": "a041fd6ad9",
-"head": "Josh Hart rates +0.5, 96th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ee73ba020d",
+"head": "Josh Hart rates +0.4, 107th of 325 rotation players",
+"layout": 2
 },
 "players-josh-minott": {
-"day": "2026-12-11",
-"hash": "219f0ec866",
-"head": "Josh Minott is under contract with the Nets through 2027-28"
+"day": "2026-12-13",
+"hash": "f29ecfd45d",
+"head": "Josh Minott is under contract with the Nets through 2027-28",
+"layout": 2
 },
 "players-josh-okogie": {
-"day": "2026-12-11",
-"hash": "986ebf4dba",
-"head": "Josh Okogie rates -2.3, 300th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8d71de377e",
+"head": "Josh Okogie rates -2.8, 315th of 325 rotation players",
+"layout": 2
 },
 "players-jrue-holiday": {
-"day": "2026-12-11",
-"hash": "a16c798260",
-"head": "Jrue Holiday rates +0.8, 81st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "c4e4a8cd94",
+"head": "Jrue Holiday rates +0.8, 81st of 325 rotation players",
+"layout": 2
 },
 "players-julian-champagnie": {
-"day": "2026-12-11",
-"hash": "9781d749f6",
-"head": "Julian Champagnie rates +0.6, 92nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "60a4046bdd",
+"head": "Julian Champagnie rates +0.4, 105th of 325 rotation players",
+"layout": 2
 },
 "players-julian-strawther": {
-"day": "2026-12-11",
-"hash": "5168c4fdfa",
-"head": "Julian Strawther is under contract with the Nuggets through 2026-27"
+"day": "2026-12-13",
+"hash": "08fac76eec",
+"head": "Julian Strawther is under contract with the Nuggets through 2026-27",
+"layout": 2
 },
 "players-julius-randle": {
-"day": "2026-12-11",
-"hash": "c86dc7ef7d",
-"head": "Julius Randle rates +0.2, 118th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "dfa7cb8a66",
+"head": "Julius Randle rates +0.2, 119th of 325 rotation players",
+"layout": 2
 },
 "players-justin-champagnie": {
-"day": "2026-12-11",
-"hash": "bedb312288",
-"head": "Justin Champagnie is under contract with the Wizards through 2027-28"
+"day": "2026-12-13",
+"hash": "10e3bb3daa",
+"head": "Justin Champagnie is under contract with the Wizards through 2027-28",
+"layout": 2
 },
 "players-justin-edwards": {
-"day": "2026-12-11",
-"hash": "c9193a1f58",
-"head": "Justin Edwards is under contract with the 76ers through 2027-28"
+"day": "2026-12-13",
+"hash": "46ffab04f4",
+"head": "Justin Edwards is under contract with the 76ers through 2027-28",
+"layout": 2
 },
 "players-jusuf-nurkic": {
-"day": "2026-12-11",
-"hash": "951766dfbf",
-"head": "Jusuf Nurkic is under contract with the Jazz through 2027-28"
+"day": "2026-12-13",
+"hash": "1cfd588f37",
+"head": "Jusuf Nurkic is under contract with the Jazz through 2027-28",
+"layout": 2
 },
 "players-karl-anthony-towns": {
-"day": "2026-12-11",
-"hash": "3f5d7c49ab",
-"head": "Karl-Anthony Towns is on track for All-NBA (78%)"
+"day": "2026-12-13",
+"hash": "7605483986",
+"head": "Karl-Anthony Towns is on track for All-NBA (76%)",
+"layout": 2
 },
 "players-karlo-matkovic": {
-"day": "2026-12-11",
-"hash": "5300a82b8a",
-"head": "Karlo Matkovic rates -1.4, 247th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5c6fa79550",
+"head": "Karlo Matkovic rates -1.5, 251st of 325 rotation players",
+"layout": 2
 },
 "players-kasparas-jakucionis": {
-"day": "2026-12-11",
-"hash": "9c522e21f8",
-"head": "Kasparas Jakucionis rates -0.5, 163rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "6f7d028cd0",
+"head": "Kasparas Jakucionis rates -0.5, 171st of 325 rotation players",
+"layout": 2
 },
 "players-kawhi-leonard": {
-"day": "2026-12-11",
-"hash": "f367d6ed63",
-"head": "Kawhi Leonard is under contract with the Raptors through 2028-29"
+"day": "2026-12-13",
+"hash": "701322b801",
+"head": "Kawhi Leonard is under contract with the Raptors through 2028-29",
+"layout": 2
 },
 "players-keaton-wagler": {
-"day": "2026-12-11",
-"hash": "0a9d96c0fd",
-"head": "Keaton Wagler is in the mix for All-Rookie (32%)"
+"day": "2026-12-13",
+"hash": "27f5ba3358",
+"head": "Keaton Wagler rates -1.1, 223rd of 325 rotation players",
+"layout": 2
 },
 "players-keegan-murray": {
-"day": "2026-12-11",
-"hash": "3fbe645e46",
-"head": "Keegan Murray has the 6th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "6c78cdeee1",
+"head": "Keegan Murray has the 6th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-kel-el-ware": {
-"day": "2026-12-11",
-"hash": "7fe453a523",
-"head": "Kel'el Ware rates +0.1, 124th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "411837313a",
+"head": "Kel'el Ware rates -0.1, 139th of 325 rotation players",
+"layout": 2
 },
 "players-keldon-johnson": {
-"day": "2026-12-11",
-"hash": "18cadac29c",
-"head": "Keldon Johnson rates -0.5, 169th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5c576bd241",
+"head": "Keldon Johnson rates -0.5, 170th of 325 rotation players",
+"layout": 2
 },
 "players-kelly-oubre-jr": {
-"day": "2026-12-11",
-"hash": "a7e06c9f8b",
-"head": "Kelly Oubre Jr. rates +0.1, 125th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "69be2f95c2",
+"head": "Kelly Oubre Jr. rates +0.2, 116th of 325 rotation players",
+"layout": 2
 },
 "players-kenrich-williams": {
-"day": "2026-12-11",
-"hash": "f8f62956e0",
-"head": "Kenrich Williams rates 0.0, 129th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "cf82f7b186",
+"head": "Kenrich Williams rates 0.0, 129th of 325 rotation players",
+"layout": 2
 },
 "players-kentavious-caldwell-pope": {
-"day": "2026-12-11",
-"hash": "b54b5311a6",
-"head": "Kentavious Caldwell-Pope rates -2.7, 310th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "0219b9a7a5",
+"head": "Kentavious Caldwell-Pope rates -2.6, 309th of 325 rotation players",
+"layout": 2
 },
 "players-keon-ellis": {
-"day": "2026-12-11",
-"hash": "61df542e9a",
-"head": "Keon Ellis rates -1.5, 251st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b2e4b27120",
+"head": "Keon Ellis rates -1.7, 263rd of 325 rotation players",
+"layout": 2
 },
 "players-kevin-durant": {
-"day": "2026-12-11",
-"hash": "afdab43f73",
-"head": "Kevin Durant is on track for All-NBA (50%)"
+"day": "2026-12-13",
+"hash": "b9698e742f",
+"head": "Kevin Durant is on track for All-NBA (52%)",
+"layout": 2
 },
 "players-kevin-huerter": {
-"day": "2026-12-11",
-"hash": "6fd6a04c9d",
-"head": "Kevin Huerter rates -1.4, 246th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "3186ddec4f",
+"head": "Kevin Huerter rates -1.7, 266th of 325 rotation players",
+"layout": 2
 },
 "players-kevin-porter-jr": {
-"day": "2026-12-11",
-"hash": "41517af665",
-"head": "Kevin Porter Jr. is under contract with the Magic through 2027-28"
+"day": "2026-12-13",
+"hash": "af720f68ea",
+"head": "Kevin Porter Jr. is under contract with the Magic through 2027-28",
+"layout": 2
 },
 "players-kevon-looney": {
-"day": "2026-12-11",
-"hash": "52b9165902",
-"head": "Kevon Looney is under contract with the Lakers through 2026-27"
+"day": "2026-12-13",
+"hash": "eec785faba",
+"head": "Kevon Looney is under contract with the Lakers through 2026-27",
+"layout": 2
 },
 "players-keyonte-george": {
-"day": "2026-12-11",
-"hash": "60cc594e28",
-"head": "Keyonte George rates -1.0, 213th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5fe2d115e0",
+"head": "Keyonte George rates -1.1, 227th of 325 rotation players",
+"layout": 2
 },
 "players-khaman-maluach": {
-"day": "2026-12-11",
-"hash": "315b99fd0e",
-"head": "Khaman Maluach rates +0.5, 95th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e6f6a90366",
+"head": "Khaman Maluach rates +0.4, 104th of 325 rotation players",
+"layout": 2
 },
 "players-khris-middleton": {
-"day": "2026-12-11",
-"hash": "24e4a1fa1c",
-"head": "Khris Middleton rates -3.9, 323rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "84daea6acb",
+"head": "Khris Middleton rates -3.4, 321st of 325 rotation players",
+"layout": 2
 },
 "players-kingston-flemings": {
-"day": "2026-12-11",
-"hash": "7137cf49b8",
-"head": "Kingston Flemings rates -2.8, 314th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9f69381a4e",
+"head": "Kingston Flemings rates -2.3, 301st of 325 rotation players",
+"layout": 2
 },
 "players-klay-thompson": {
-"day": "2026-12-11",
-"hash": "54b43342cf",
-"head": "Klay Thompson rates +0.4, 104th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "a7de8e5648",
+"head": "Klay Thompson rates +0.6, 95th of 325 rotation players",
+"layout": 2
 },
 "players-kobe-sanders": {
-"day": "2026-12-11",
-"hash": "dea821d186",
-"head": "Kobe Sanders rates -1.9, 277th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b27566302e",
+"head": "Kobe Sanders rates -1.8, 277th of 325 rotation players",
+"layout": 2
 },
 "players-kon-knueppel": {
-"day": "2026-12-11",
-"hash": "53c094de64",
-"head": "Kon Knueppel is under contract with the Hornets through 2028-29"
+"day": "2026-12-13",
+"hash": "78772cd57d",
+"head": "Kon Knueppel is under contract with the Hornets through 2028-29",
+"layout": 2
 },
 "players-kris-dunn": {
-"day": "2026-12-11",
-"hash": "9e1d5c2c55",
-"head": "Kris Dunn rates -0.6, 181st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "414df363a2",
+"head": "Kris Dunn rates -0.6, 174th of 325 rotation players",
+"layout": 2
 },
 "players-kris-murray": {
-"day": "2026-12-11",
-"hash": "a3d950b30f",
-"head": "Kris Murray rates +0.3, 111th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "2b1ec3f09d",
+"head": "Kris Murray rates +0.3, 113th of 325 rotation players",
+"layout": 2
 },
 "players-kristaps-porzingis": {
-"day": "2026-12-11",
-"hash": "20e30e424e",
-"head": "Kristaps Porzi\u0146\u0123is is under contract with the Warriors through 2027-28"
+"day": "2026-12-13",
+"hash": "371a4b9424",
+"head": "Kristaps Porzi\u0146\u0123is is under contract with the Warriors through 2027-28",
+"layout": 2
 },
 "players-kyle-anderson": {
-"day": "2026-12-11",
-"hash": "4b3bae5e04",
-"head": "Kyle Anderson is under contract with the Raptors through 2026-27"
+"day": "2026-12-13",
+"hash": "09e93b1ac0",
+"head": "Kyle Anderson is under contract with the Raptors through 2026-27",
+"layout": 2
 },
 "players-kyle-filipowski": {
-"day": "2026-12-11",
-"hash": "95b8f70c5a",
-"head": "Kyle Filipowski rates -1.0, 211th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "a8d2832c5d",
+"head": "Kyle Filipowski rates -0.6, 176th of 325 rotation players",
+"layout": 2
 },
 "players-kyle-kuzma": {
-"day": "2026-12-11",
-"hash": "cb431896c3",
-"head": "Kyle Kuzma rates -1.6, 256th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b74e007486",
+"head": "Kyle Kuzma rates -1.6, 257th of 325 rotation players",
+"layout": 2
 },
 "players-kyrie-irving": {
-"day": "2026-12-11",
-"hash": "6732da8249",
-"head": "Kyrie Irving rates +1.6, 37th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ce0e9f5885",
+"head": "Kyrie Irving rates +1.6, 36th of 325 rotation players",
+"layout": 2
 },
 "players-kyshawn-george": {
-"day": "2026-12-11",
-"hash": "bb54c762e1",
-"head": "Kyshawn George rates -0.4, 153rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d8822c2421",
+"head": "Kyshawn George rates -0.4, 162nd of 325 rotation players",
+"layout": 2
 },
 "players-lamelo-ball": {
-"day": "2026-12-11",
-"hash": "c4fce0b008",
-"head": "LaMelo Ball rates +1.1, 56th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "c51c84111e",
+"head": "LaMelo Ball rates +1.0, 56th of 325 rotation players",
+"layout": 2
 },
 "players-landry-shamet": {
-"day": "2026-12-11",
-"hash": "0b34490ab4",
-"head": "Landry Shamet rates -0.4, 154th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f830e38846",
+"head": "Landry Shamet rates -0.5, 172nd of 325 rotation players",
+"layout": 2
 },
 "players-larry-nance-jr": {
-"day": "2026-12-11",
-"hash": "4e2522e467",
-"head": "Larry Nance Jr. rates -1.2, 233rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1c9e51fe1f",
+"head": "Larry Nance Jr. rates -1.2, 231st of 325 rotation players",
+"layout": 2
 },
 "players-lauri-markkanen": {
-"day": "2026-12-11",
-"hash": "4e9a568d88",
-"head": "Lauri Markkanen has the 8th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "2bb2d66661",
+"head": "Lauri Markkanen has the 8th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-leaky-black": {
-"day": "2026-12-11",
-"hash": "0ecab387cb",
-"head": "Leaky Black rates -1.0, 214th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d271f2e73d",
+"head": "Leaky Black rates -0.7, 190th of 325 rotation players",
+"layout": 2
 },
 "players-lebron-james": {
-"day": "2026-12-11",
-"hash": "1472a7950e",
-"head": "LeBron James is in the mix for All-Star (35%)"
+"day": "2026-12-13",
+"hash": "b693e975e0",
+"head": "LeBron James is in the mix for All-Star (32%)",
+"layout": 2
 },
 "players-leonard-miller": {
-"day": "2026-12-11",
-"hash": "5afadb0aa3",
-"head": "Leonard Miller rates -1.7, 262nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b582894efc",
+"head": "Leonard Miller rates -1.8, 271st of 325 rotation players",
+"layout": 2
 },
 "players-liam-mcneeley": {
-"day": "2026-12-11",
-"hash": "f8d01f779c",
-"head": "Liam McNeeley is under contract with the Hornets through 2028-29"
+"day": "2026-12-13",
+"hash": "f90aaf9144",
+"head": "Liam McNeeley is under contract with the Hornets through 2028-29",
+"layout": 2
 },
 "players-lj-cryer": {
-"day": "2026-12-11",
-"hash": "6680f7ee98",
-"head": "LJ Cryer rates -0.2, 142nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "44ddf975b3",
+"head": "LJ Cryer rates -0.3, 146th of 325 rotation players",
+"layout": 2
 },
 "players-luguentz-dort": {
-"day": "2026-12-11",
-"hash": "36f5d3d6ee",
-"head": "Luguentz Dort rates -1.3, 240th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "08fb8fd231",
+"head": "Luguentz Dort rates -1.4, 240th of 325 rotation players",
+"layout": 2
 },
 "players-luka-doncic": {
-"day": "2026-12-11",
-"hash": "beb4f003dd",
-"head": "Luka Don\u010di\u0107 has an 11% chance at MVP, 2nd in the race"
+"day": "2026-12-13",
+"hash": "3d346ee10f",
+"head": "Luka Don\u010di\u0107 has a 10% chance at MVP, 2nd in the race",
+"layout": 2
 },
 "players-luka-garza": {
-"day": "2026-12-11",
-"hash": "bf03fe22c1",
-"head": "Luka Garza rates +0.7, 85th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9437d0ba27",
+"head": "Luka Garza rates +0.8, 82nd of 325 rotation players",
+"layout": 2
 },
 "players-luke-kennard": {
-"day": "2026-12-11",
-"hash": "82f92fc9c6",
-"head": "Luke Kennard rates -1.3, 238th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "52cb5432a9",
+"head": "Luke Kennard rates -1.3, 239th of 325 rotation players",
+"layout": 2
 },
 "players-luke-kornet": {
-"day": "2026-12-11",
-"hash": "8851d9a7be",
-"head": "Luke Kornet rates -0.9, 206th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8b8ba29f7d",
+"head": "Luke Kornet rates -0.9, 215th of 325 rotation players",
+"layout": 2
 },
 "players-malik-monk": {
-"day": "2026-12-11",
-"hash": "97a2483def",
-"head": "Malik Monk rates -1.2, 235th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1e5d3bdd66",
+"head": "Malik Monk rates -1.5, 253rd of 325 rotation players",
+"layout": 2
 },
 "players-marcus-sasser": {
-"day": "2026-12-11",
-"hash": "7209ef23f9",
-"head": "Marcus Sasser rates -2.9, 315th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "34790d218e",
+"head": "Marcus Sasser rates -2.9, 317th of 325 rotation players",
+"layout": 2
 },
 "players-marcus-smart": {
-"day": "2026-12-11",
-"hash": "a284d4e28b",
-"head": "Marcus Smart rates -0.7, 187th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "2ecfe050d7",
+"head": "Marcus Smart rates -0.9, 213th of 325 rotation players",
+"layout": 2
 },
 "players-mario-hezonja": {
-"day": "2026-12-11",
-"hash": "af291a6a49",
-"head": "Mario Hezonja rates -1.1, 229th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e4fecddf32",
+"head": "Mario Hezonja rates -1.2, 230th of 325 rotation players",
+"layout": 2
 },
 "players-mark-williams": {
-"day": "2026-12-11",
-"hash": "17212c5f4f",
-"head": "Mark Williams is under contract with the Suns through 2028-29"
+"day": "2026-12-13",
+"hash": "154809608a",
+"head": "Mark Williams is under contract with the Suns through 2028-29",
+"layout": 2
 },
 "players-marvin-bagley-iii": {
-"day": "2026-12-11",
-"hash": "24a0c87ff7",
-"head": "Marvin Bagley III rates -1.6, 258th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "17c7824749",
+"head": "Marvin Bagley III rates -1.4, 247th of 325 rotation players",
+"layout": 2
 },
 "players-mason-plumlee": {
-"day": "2026-12-11",
-"hash": "113128ed82",
-"head": "Mason Plumlee is under contract with the Kings through 2026-27"
+"day": "2026-12-13",
+"hash": "09a3231210",
+"head": "Mason Plumlee is under contract with the Kings through 2026-27",
+"layout": 2
 },
 "players-matas-buzelis": {
-"day": "2026-12-11",
-"hash": "5de3a05887",
-"head": "Matas Buzelis rates -1.9, 275th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "0a5ac44f71",
+"head": "Matas Buzelis rates -1.9, 279th of 325 rotation players",
+"layout": 2
 },
 "players-matisse-thybulle": {
-"day": "2026-12-11",
-"hash": "8591a28d11",
-"head": "Matisse Thybulle rates +0.1, 121st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5f6ea96a4e",
+"head": "Matisse Thybulle rates +0.1, 125th of 325 rotation players",
+"layout": 2
 },
 "players-max-christie": {
-"day": "2026-12-11",
-"hash": "4e2bdbde18",
-"head": "Max Christie rates -2.2, 294th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "55bad117bd",
+"head": "Max Christie rates -2.3, 300th of 325 rotation players",
+"layout": 2
 },
 "players-max-strus": {
-"day": "2026-12-11",
-"hash": "5459bad463",
-"head": "Max Strus rates -2.1, 289th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ce5d8f9a8f",
+"head": "Max Strus rates -2.1, 289th of 325 rotation players",
+"layout": 2
 },
 "players-maxime-raynaud": {
-"day": "2026-12-11",
-"hash": "2ac5fa41d7",
-"head": "Maxime Raynaud is under contract with the Kings through 2027-28"
+"day": "2026-12-13",
+"hash": "36542407a4",
+"head": "Maxime Raynaud is under contract with the Kings through 2027-28",
+"layout": 2
 },
 "players-meleek-thomas": {
-"day": "2026-12-11",
-"hash": "bcbf3c7735",
-"head": "Meleek Thomas is in the mix for All-Rookie (47%)"
+"day": "2026-12-13",
+"hash": "3e95a20fe1",
+"head": "Meleek Thomas is in the mix for All-Rookie (44%)",
+"layout": 2
 },
 "players-micah-peavy": {
-"day": "2026-12-11",
-"hash": "217b9e10bf",
-"head": "Micah Peavy rates -2.0, 287th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "294f90a914",
+"head": "Micah Peavy rates -2.0, 288th of 325 rotation players",
+"layout": 2
 },
 "players-micah-potter": {
-"day": "2026-12-11",
-"hash": "76389765ac",
-"head": "Micah Potter is under contract with the Trail Blazers through 2026-27"
+"day": "2026-12-13",
+"hash": "8606929304",
+"head": "Micah Potter is under contract with the Trail Blazers through 2026-27",
+"layout": 2
 },
 "players-michael-porter-jr": {
-"day": "2026-12-11",
-"hash": "1e91d6280d",
-"head": "Michael Porter Jr. rates -0.5, 170th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "a03f78fc1b",
+"head": "Michael Porter Jr. rates -1.4, 241st of 325 rotation players",
+"layout": 2
 },
 "players-mikal-bridges": {
-"day": "2026-12-11",
-"hash": "526f510b23",
-"head": "Mikal Bridges has the 24th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "e33481e276",
+"head": "Mikal Bridges rates -0.5, 169th of 325 rotation players",
+"layout": 2
 },
 "players-mike-conley": {
-"day": "2026-12-11",
-"hash": "2b2557c5ff",
-"head": "Mike Conley is under contract with the Celtics through 2026-27"
+"day": "2026-12-13",
+"hash": "e9f2b8b876",
+"head": "Mike Conley is under contract with the Celtics through 2026-27",
+"layout": 2
 },
 "players-mikel-brown-jr": {
-"day": "2026-12-11",
-"hash": "3a10cc9bc1",
-"head": "Mikel Brown Jr. is in the mix for All-Rookie (35%)"
+"day": "2026-12-13",
+"hash": "18aae98150",
+"head": "Mikel Brown Jr. is in the mix for All-Rookie (36%)",
+"layout": 2
 },
 "players-miles-bridges": {
-"day": "2026-12-11",
-"hash": "ec4b227a48",
-"head": "Miles Bridges rates +0.5, 97th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "fc28de466a",
+"head": "Miles Bridges rates +0.7, 84th of 325 rotation players",
+"layout": 2
 },
 "players-miles-mcbride": {
-"day": "2026-12-11",
-"hash": "92d624e6fb",
-"head": "Miles McBride rates -0.8, 191st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "678c714737",
+"head": "Miles McBride rates -0.8, 193rd of 325 rotation players",
+"layout": 2
 },
 "players-mitchell-robinson": {
-"day": "2026-12-11",
-"hash": "61b005e321",
-"head": "Mitchell Robinson rates -0.6, 175th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "83799987e6",
+"head": "Mitchell Robinson rates -0.7, 187th of 325 rotation players",
+"layout": 2
 },
 "players-mo-bamba": {
-"day": "2026-12-11",
-"hash": "d3ca125601",
-"head": "Mo Bamba rates +0.5, 98th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "82401ab74c",
+"head": "Mo Bamba rates +0.6, 88th of 325 rotation players",
+"layout": 2
 },
 "players-mohamed-diawara": {
-"day": "2026-12-11",
-"hash": "25bc76275a",
-"head": "Mohamed Diawara rates -1.9, 281st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "2fec3b00a8",
+"head": "Mohamed Diawara rates -1.7, 264th of 325 rotation players",
+"layout": 2
 },
 "players-morez-johnson-jr": {
-"day": "2026-12-11",
-"hash": "700d974016",
-"head": "Morez Johnson Jr. rates -1.9, 279th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "087431b319",
+"head": "Morez Johnson Jr. rates -2.0, 287th of 325 rotation players",
+"layout": 2
 },
 "players-moritz-wagner": {
-"day": "2026-12-11",
-"hash": "2d0253306d",
-"head": "Moritz Wagner rates -1.7, 261st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "50599b30ba",
+"head": "Moritz Wagner rates -1.7, 265th of 325 rotation players",
+"layout": 2
 },
 "players-moses-moody": {
-"day": "2026-12-11",
-"hash": "c9da2d3daa",
-"head": "Moses Moody is under contract with the Warriors through 2027-28"
+"day": "2026-12-13",
+"hash": "6beade7286",
+"head": "Moses Moody is under contract with the Warriors through 2027-28",
+"layout": 2
 },
 "players-mouhamed-gueye": {
-"day": "2026-12-11",
-"hash": "4dd889f4c8",
-"head": "Mouhamed Gueye is under contract with the Hawks through 2026-27"
+"day": "2026-12-13",
+"hash": "28b0b8703a",
+"head": "Mouhamed Gueye is under contract with the Hawks through 2026-27",
+"layout": 2
 },
 "players-moussa-cisse": {
-"day": "2026-12-11",
-"hash": "54eed2b02f",
-"head": "Moussa Cisse is under contract with the Mavericks through 2027-28"
+"day": "2026-12-13",
+"hash": "c94d7d8301",
+"head": "Moussa Cisse is under contract with the Mavericks through 2027-28",
+"layout": 2
 },
 "players-moussa-diabate": {
-"day": "2026-12-11",
-"hash": "3ef08667a9",
-"head": "Moussa Diabate rates +0.2, 117th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "a4d44708e9",
+"head": "Moussa Diabate rates +0.4, 106th of 325 rotation players",
+"layout": 2
 },
 "players-myles-turner": {
-"day": "2026-12-11",
-"hash": "f084daa2bf",
-"head": "Myles Turner rates -1.4, 244th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e8f85a7c5f",
+"head": "Myles Turner rates -1.5, 250th of 325 rotation players",
+"layout": 2
 },
 "players-myron-gardner": {
-"day": "2026-12-11",
-"hash": "73deee9db4",
-"head": "Myron Gardner rates -1.5, 252nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "7230091cbb",
+"head": "Myron Gardner rates -1.4, 242nd of 325 rotation players",
+"layout": 2
 },
 "players-nae-qwan-tomlin": {
-"day": "2026-12-11",
-"hash": "a6c2b87e81",
-"head": "Nae'Qwan Tomlin is under contract with the Cavaliers through 2026-27"
+"day": "2026-12-13",
+"hash": "f5f2fd8d84",
+"head": "Nae'Qwan Tomlin is under contract with the Cavaliers through 2026-27",
+"layout": 2
 },
 "players-naji-marshall": {
-"day": "2026-12-11",
-"hash": "c70de2675d",
-"head": "Naji Marshall rates -0.9, 202nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5f95324497",
+"head": "Naji Marshall rates -0.9, 214th of 325 rotation players",
+"layout": 2
 },
 "players-nate-ament": {
-"day": "2026-12-11",
-"hash": "03c4adb1a9",
-"head": "Nate Ament rates -2.7, 313th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "cf416172df",
+"head": "Nate Ament rates -2.8, 314th of 325 rotation players",
+"layout": 2
 },
 "players-naz-reid": {
-"day": "2026-12-11",
-"hash": "547a8f3c9e",
-"head": "Naz Reid rates -0.8, 193rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e18794fd0e",
+"head": "Naz Reid rates -1.0, 217th of 325 rotation players",
+"layout": 2
 },
 "players-neemias-queta": {
-"day": "2026-12-11",
-"hash": "79d9469b75",
-"head": "Neemias Queta has the 16th most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "a77487e589",
+"head": "Neemias Queta has the 16th most valuable contract in the league",
+"layout": 2
 },
 "players-nic-claxton": {
-"day": "2026-12-11",
-"hash": "73d7cd57aa",
-"head": "Nic Claxton rates 0.0, 133rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "a51998c74f",
+"head": "Nic Claxton rates 0.0, 132nd of 325 rotation players",
+"layout": 2
 },
 "players-nick-richards": {
-"day": "2026-12-11",
-"hash": "03439ca0f2",
-"head": "Nick Richards is under contract with the Heat through 2026-27"
+"day": "2026-12-13",
+"hash": "67657c7e37",
+"head": "Nick Richards is under contract with the Heat through 2026-27",
+"layout": 2
 },
 "players-nickeil-alexander-walker": {
-"day": "2026-12-11",
-"hash": "4c1f43c257",
-"head": "Nickeil Alexander-Walker rates +0.6, 88th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "3c5cf148d1",
+"head": "Nickeil Alexander-Walker rates +0.6, 89th of 325 rotation players",
+"layout": 2
 },
 "players-nicolas-batum": {
-"day": "2026-12-11",
-"hash": "730475ad66",
-"head": "Nicolas Batum is under contract with the Clippers through 2026-27"
+"day": "2026-12-13",
+"hash": "258f706bf8",
+"head": "Nicolas Batum is under contract with the Clippers through 2026-27",
+"layout": 2
 },
 "players-nikola-jokic": {
-"day": "2026-12-11",
-"hash": "558c17ef76",
-"head": "Nikola Joki\u0107 is on track for All-NBA (84%)"
+"day": "2026-12-13",
+"hash": "5aad17066c",
+"head": "Nikola Joki\u0107 is on track for All-NBA (85%)",
+"layout": 2
 },
 "players-nikola-jovic": {
-"day": "2026-12-11",
-"hash": "7b42a3aaff",
-"head": "Nikola Jovic rates +0.8, 80th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "0f3255032c",
+"head": "Nikola Jovic rates +0.6, 94th of 325 rotation players",
+"layout": 2
 },
 "players-nikola-vucevic": {
-"day": "2026-12-11",
-"hash": "fe151c0975",
-"head": "Nikola Vu\u010devi\u0107 rates -1.0, 215th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5a520a70bf",
+"head": "Nikola Vu\u010devi\u0107 rates -1.1, 225th of 325 rotation players",
+"layout": 2
 },
 "players-nique-clifford": {
-"day": "2026-12-11",
-"hash": "236a8e06c5",
-"head": "Nique Clifford rates -3.0, 316th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5b447a26e9",
+"head": "Nique Clifford rates -3.0, 319th of 325 rotation players",
+"layout": 2
 },
 "players-noa-essengue": {
-"day": "2026-12-11",
-"hash": "348ff5b988",
-"head": "Noa Essengue rates -1.2, 232nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4eabfb6565",
+"head": "Noa Essengue rates -0.9, 209th of 325 rotation players",
+"layout": 2
 },
 "players-noah-clowney": {
-"day": "2026-12-11",
-"hash": "151143f659",
-"head": "Noah Clowney rates -2.0, 284th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5da9ce7f5a",
+"head": "Noah Clowney rates -1.8, 269th of 325 rotation players",
+"layout": 2
 },
 "players-noah-penda": {
-"day": "2026-12-11",
-"hash": "af5f1836ed",
-"head": "Noah Penda is under contract with the Magic through 2028-29"
+"day": "2026-12-13",
+"hash": "cdc143a63c",
+"head": "Noah Penda is under contract with the Magic through 2028-29",
+"layout": 2
 },
 "players-nolan-traore": {
-"day": "2026-12-11",
-"hash": "9aa7297b37",
-"head": "Nolan Traore rates -0.8, 200th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1f42fda090",
+"head": "Nolan Traore rates -0.9, 204th of 325 rotation players",
+"layout": 2
 },
 "players-norman-powell": {
-"day": "2026-12-11",
-"hash": "fb9265f05b",
-"head": "Norman Powell rates -0.3, 144th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d4ce0d8e15",
+"head": "Norman Powell rates -0.3, 154th of 325 rotation players",
+"layout": 2
 },
 "players-obi-toppin": {
-"day": "2026-12-11",
-"hash": "a91fd20339",
-"head": "Obi Toppin rates -0.9, 201st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "000a8f508d",
+"head": "Obi Toppin rates -0.6, 175th of 325 rotation players",
+"layout": 2
 },
 "players-og-anunoby": {
-"day": "2026-12-11",
-"hash": "f9b0eeafe7",
-"head": "OG Anunoby is in the mix for All-Defensive (36%)"
+"day": "2026-12-13",
+"hash": "6f2333343b",
+"head": "OG Anunoby is in the mix for All-Defensive (39%)",
+"layout": 2
 },
 "players-olivier-maxence-prosper": {
-"day": "2026-12-11",
-"hash": "ddf27015aa",
-"head": "Olivier-Maxence Prosper rates -0.6, 180th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "da3c3598d3",
+"head": "Olivier-Maxence Prosper rates -0.7, 188th of 325 rotation players",
+"layout": 2
 },
 "players-onyeka-okongwu": {
-"day": "2026-12-11",
-"hash": "922c5e54eb",
-"head": "Onyeka Okongwu rates +1.2, 54th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "47b6a539ab",
+"head": "Onyeka Okongwu rates +1.1, 54th of 325 rotation players",
+"layout": 2
 },
 "players-oso-ighodaro": {
-"day": "2026-12-11",
-"hash": "be013e8ec1",
-"head": "Oso Ighodaro rates -1.1, 226th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8603d17567",
+"head": "Oso Ighodaro rates -1.3, 234th of 325 rotation players",
+"layout": 2
 },
 "players-ousmane-dieng": {
-"day": "2026-12-11",
-"hash": "b25eb8a097",
-"head": "Ousmane Dieng rates -0.8, 199th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "0dc00ae236",
+"head": "Ousmane Dieng rates -1.6, 255th of 325 rotation players",
+"layout": 2
 },
 "players-p-j-washington": {
-"day": "2026-12-11",
-"hash": "8b2766e6fa",
-"head": "P.J. Washington rates 0.0, 131st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "95712f195a",
+"head": "P.J. Washington rates 0.0, 137th of 325 rotation players",
+"layout": 2
 },
 "players-paolo-banchero": {
-"day": "2026-12-11",
-"hash": "8e7ab3378c",
-"head": "Paolo Banchero has the 11th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "6a5b79f89a",
+"head": "Paolo Banchero has the 11th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-pascal-siakam": {
-"day": "2026-12-11",
-"hash": "2fd061ec07",
-"head": "Pascal Siakam rates +1.3, 46th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ed8a14f69c",
+"head": "Pascal Siakam rates +1.4, 46th of 325 rotation players",
+"layout": 2
 },
 "players-pat-connaughton": {
-"day": "2026-12-11",
-"hash": "4326c77f82",
-"head": "Pat Connaughton is under contract with the Hornets through 2026-27"
+"day": "2026-12-13",
+"hash": "96a7720fe4",
+"head": "Pat Connaughton is under contract with the Hornets through 2026-27",
+"layout": 2
 },
 "players-patrick-williams": {
-"day": "2026-12-11",
-"hash": "ce378e22e7",
-"head": "Patrick Williams has the 25th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "13665a4c0f",
+"head": "Patrick Williams rates -1.6, 258th of 325 rotation players",
+"layout": 2
 },
 "players-paul-george": {
-"day": "2026-12-11",
-"hash": "e41eb75abe",
-"head": "Paul George has the 23rd costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "a3cde822bf",
+"head": "Paul George has the 22nd costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-paul-reed": {
-"day": "2026-12-11",
-"hash": "0e642128e5",
-"head": "Paul Reed rates +1.3, 44th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "00da3a1115",
+"head": "Paul Reed rates +1.3, 49th of 325 rotation players",
+"layout": 2
 },
 "players-payton-pritchard": {
-"day": "2026-12-11",
-"hash": "b7788d387d",
-"head": "Payton Pritchard rates -1.0, 220th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f906b7f032",
+"head": "Payton Pritchard rates -1.0, 221st of 325 rotation players",
+"layout": 2
 },
 "players-pelle-larsson": {
-"day": "2026-12-11",
-"hash": "204a133695",
-"head": "Pelle Larsson rates -0.3, 149th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "925da4cb8c",
+"head": "Pelle Larsson rates -0.3, 151st of 325 rotation players",
+"layout": 2
 },
 "players-pete-nance": {
-"day": "2026-12-11",
-"hash": "222d834b95",
-"head": "Pete Nance is under contract with the Bucks through 2026-27"
+"day": "2026-12-13",
+"hash": "0ae7922465",
+"head": "Pete Nance is under contract with the Bucks through 2026-27",
+"layout": 2
 },
 "players-peyton-watson": {
-"day": "2026-12-11",
-"hash": "5dd73b1675",
-"head": "Peyton Watson rates -0.6, 173rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ed29348dd2",
+"head": "Peyton Watson rates -0.6, 179th of 325 rotation players",
+"layout": 2
 },
 "players-precious-achiuwa": {
-"day": "2026-12-11",
-"hash": "1fca17cc13",
-"head": "Precious Achiuwa rates -1.2, 231st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4c905515a5",
+"head": "Precious Achiuwa rates -1.6, 256th of 325 rotation players",
+"layout": 2
 },
 "players-quentin-grimes": {
-"day": "2026-12-11",
-"hash": "c4fee6e683",
-"head": "Quentin Grimes rates -0.7, 185th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "68a2d8415a",
+"head": "Quentin Grimes rates -0.8, 192nd of 325 rotation players",
+"layout": 2
 },
 "players-quenton-jackson": {
-"day": "2026-12-11",
-"hash": "1d6b4fd3c3",
-"head": "Quenton Jackson rates +0.5, 101st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "af75497a9d",
+"head": "Quenton Jackson rates +0.4, 110th of 325 rotation players",
+"layout": 2
 },
 "players-quinten-post": {
-"day": "2026-12-11",
-"hash": "22c6d8ca25",
-"head": "Quinten Post rates -3.2, 317th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "fbf64fc25c",
+"head": "Quinten Post is under contract with the Grizzlies through 2028-29",
+"layout": 2
 },
 "players-rasheer-fleming": {
-"day": "2026-12-11",
-"hash": "f443fc796c",
-"head": "Rasheer Fleming is under contract with the Suns through 2028-29"
+"day": "2026-12-13",
+"hash": "e000544ffd",
+"head": "Rasheer Fleming is under contract with the Suns through 2028-29",
+"layout": 2
 },
 "players-reed-sheppard": {
-"day": "2026-12-11",
-"hash": "9022196971",
-"head": "Reed Sheppard rates +0.2, 115th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d70aebe407",
+"head": "Reed Sheppard rates 0.0, 131st of 325 rotation players",
+"layout": 2
 },
 "players-rj-barrett": {
-"day": "2026-12-11",
-"hash": "9ab55631e7",
-"head": "RJ Barrett rates +0.6, 94th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e5a495f51c",
+"head": "RJ Barrett rates +0.5, 100th of 325 rotation players",
+"layout": 2
 },
 "players-rob-dillingham": {
-"day": "2026-12-11",
-"hash": "0e37dccd68",
-"head": "Rob Dillingham is under contract with the Hornets through 2026-27"
+"day": "2026-12-13",
+"hash": "e0ff490532",
+"head": "Rob Dillingham is under contract with the Hornets through 2026-27",
+"layout": 2
 },
 "players-robert-williams-iii": {
-"day": "2026-12-11",
-"hash": "5625428b45",
-"head": "Robert Williams III rates +1.1, 61st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5769c12173",
+"head": "Robert Williams III rates +0.6, 92nd of 325 rotation players",
+"layout": 2
 },
 "players-ron-harper-jr": {
-"day": "2026-12-11",
-"hash": "7e62b7730e",
-"head": "Ron Harper Jr. is under contract with the Celtics through 2029-30"
+"day": "2026-12-13",
+"hash": "bac4c4ce8b",
+"head": "Ron Harper Jr. is under contract with the Celtics through 2029-30",
+"layout": 2
 },
 "players-ronald-holland-ii": {
-"day": "2026-12-11",
-"hash": "c75983410e",
-"head": "Ronald Holland II rates +0.3, 112th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "69e224c9ed",
+"head": "Ronald Holland II rates +0.2, 120th of 325 rotation players",
+"layout": 2
 },
 "players-royce-o-neale": {
-"day": "2026-12-11",
-"hash": "6ef15d2e6f",
-"head": "Royce O'Neale rates -1.7, 267th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4113a733e8",
+"head": "Royce O'Neale rates -1.8, 275th of 325 rotation players",
+"layout": 2
 },
 "players-rudy-gobert": {
-"day": "2026-12-11",
-"hash": "3aaf3f9e05",
-"head": "Rudy Gobert is on track for All-Defensive (79%)"
+"day": "2026-12-13",
+"hash": "940ba804ec",
+"head": "Rudy Gobert is on track for All-Defensive (79%)",
+"layout": 2
 },
 "players-rui-hachimura": {
-"day": "2026-12-11",
-"hash": "de37f5b232",
-"head": "Rui Hachimura rates -1.7, 265th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "46cde7f3e2",
+"head": "Rui Hachimura rates -1.6, 262nd of 325 rotation players",
+"layout": 2
 },
 "players-ryan-conwell": {
-"day": "2026-12-11",
-"hash": "600f9c7746",
-"head": "Ryan Conwell rates -0.9, 204th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "89a0d1ef3b",
+"head": "Ryan Conwell is in the mix for All-Rookie (33%)",
+"layout": 2
 },
 "players-ryan-dunn": {
-"day": "2026-12-11",
-"hash": "05fd3074e7",
-"head": "Ryan Dunn rates +0.2, 120th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "dcae285ed3",
+"head": "Ryan Dunn rates +0.1, 123rd of 325 rotation players",
+"layout": 2
 },
 "players-ryan-kalkbrenner": {
-"day": "2026-12-11",
-"hash": "e849ad249b",
-"head": "Ryan Kalkbrenner rates 0.0, 134th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "debe79d991",
+"head": "Ryan Kalkbrenner rates -0.3, 148th of 325 rotation players",
+"layout": 2
 },
 "players-ryan-nembhard": {
-"day": "2026-12-11",
-"hash": "0c23b804dd",
-"head": "Ryan Nembhard is under contract with the Nuggets through 2026-27"
+"day": "2026-12-13",
+"hash": "db5abdaf24",
+"head": "Ryan Nembhard is under contract with the Nuggets through 2026-27",
+"layout": 2
 },
 "players-ryan-rollins": {
-"day": "2026-12-11",
-"hash": "9adcb7c87f",
-"head": "Ryan Rollins rates -1.5, 250th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "3ff188f236",
+"head": "Ryan Rollins rates -1.6, 261st of 325 rotation players",
+"layout": 2
 },
 "players-saddiq-bey": {
-"day": "2026-12-11",
-"hash": "0e2af71883",
-"head": "Saddiq Bey rates -0.5, 166th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "2420c3f586",
+"head": "Saddiq Bey rates -0.4, 155th of 325 rotation players",
+"layout": 2
 },
 "players-sam-hauser": {
-"day": "2026-12-11",
-"hash": "4f97e93980",
-"head": "Sam Hauser rates +0.4, 103rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "15232c0514",
+"head": "Sam Hauser rates +0.5, 97th of 325 rotation players",
+"layout": 2
 },
 "players-sam-merrill": {
-"day": "2026-12-11",
-"hash": "65f0ec9a61",
-"head": "Sam Merrill rates +0.3, 110th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ffd5016505",
+"head": "Sam Merrill rates +0.5, 101st of 325 rotation players",
+"layout": 2
 },
 "players-sandro-mamukelashvili": {
-"day": "2026-12-11",
-"hash": "756e8c8839",
-"head": "Sandro Mamukelashvili rates +0.3, 108th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "2a847c97b1",
+"head": "Sandro Mamukelashvili rates +0.3, 114th of 325 rotation players",
+"layout": 2
 },
 "players-santi-aldama": {
-"day": "2026-12-11",
-"hash": "110ea8cf53",
-"head": "Santi Aldama rates -0.4, 156th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "b3832bdf26",
+"head": "Santi Aldama rates -0.5, 166th of 325 rotation players",
+"layout": 2
 },
 "players-scoot-henderson": {
-"day": "2026-12-11",
-"hash": "cededa1134",
-"head": "Scoot Henderson rates -2.6, 304th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1ea2f7dee0",
+"head": "Scoot Henderson rates -2.4, 305th of 325 rotation players",
+"layout": 2
 },
 "players-scottie-barnes": {
-"day": "2026-12-11",
-"hash": "ad85b4b492",
-"head": "Scottie Barnes has a 12% chance at Most Improved Player, 2nd in the race"
+"day": "2026-12-13",
+"hash": "e0a1a82596",
+"head": "Scottie Barnes has a 12% chance at Most Improved Player, 2nd in the race",
+"layout": 2
 },
 "players-scotty-pippen-jr": {
-"day": "2026-12-11",
-"hash": "dd997962c6",
-"head": "Scotty Pippen Jr. is under contract with the Grizzlies through 2027-28"
+"day": "2026-12-13",
+"hash": "9095a147ab",
+"head": "Scotty Pippen Jr. is under contract with the Grizzlies through 2027-28",
+"layout": 2
 },
 "players-shaedon-sharpe": {
-"day": "2026-12-11",
-"hash": "7826d76b88",
-"head": "Shaedon Sharpe is under contract with the Trail Blazers through 2029-30"
+"day": "2026-12-13",
+"hash": "19afdc5e0d",
+"head": "Shaedon Sharpe is under contract with the Trail Blazers through 2029-30",
+"layout": 2
 },
 "players-shai-gilgeous-alexander": {
-"day": "2026-12-11",
-"hash": "d34a5eae89",
-"head": "Shai Gilgeous-Alexander is on track for All-NBA (83%)"
+"day": "2026-12-13",
+"hash": "979d1e372c",
+"head": "Shai Gilgeous-Alexander is on track for All-NBA (84%)",
+"layout": 2
 },
 "players-sidy-cissoko": {
-"day": "2026-12-11",
-"hash": "ba367d99ab",
-"head": "Sidy Cissoko rates -1.5, 248th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "59fc803f1b",
+"head": "Sidy Cissoko rates -1.5, 252nd of 325 rotation players",
+"layout": 2
 },
 "players-simone-fontecchio": {
-"day": "2026-12-11",
-"hash": "ee2d674f68",
-"head": "Simone Fontecchio is under contract with the Heat through 2026-27"
+"day": "2026-12-13",
+"hash": "5c3e9625c3",
+"head": "Simone Fontecchio is under contract with the Heat through 2026-27",
+"layout": 2
 },
 "players-sion-james": {
-"day": "2026-12-11",
-"hash": "96060e0c8d",
-"head": "Sion James rates -1.9, 282nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "923352cd73",
+"head": "Sion James rates -2.1, 291st of 325 rotation players",
+"layout": 2
 },
 "players-spencer-jones": {
-"day": "2026-12-11",
-"hash": "f5b79414d3",
-"head": "Spencer Jones rates -4.0, 324th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9845cca8c1",
+"head": "Spencer Jones is under contract with the Nuggets through 2027-28",
+"layout": 2
 },
 "players-stephen-curry": {
-"day": "2026-12-11",
-"hash": "a90752f698",
-"head": "Stephen Curry is on track for All-Star (95%)"
+"day": "2026-12-13",
+"hash": "de8d6408be",
+"head": "Stephen Curry is on track for All-Star (95%)",
+"layout": 2
 },
 "players-stephon-castle": {
-"day": "2026-12-11",
-"hash": "f538bba8d5",
-"head": "Stephon Castle is in the mix for All-Defensive (34%)"
+"day": "2026-12-13",
+"hash": "c4edbc60f6",
+"head": "Stephon Castle is in the mix for All-Defensive (39%)",
+"layout": 2
 },
 "players-steven-adams": {
-"day": "2026-12-11",
-"hash": "dcebd1caa1",
-"head": "Steven Adams is under contract with the Rockets through 2027-28"
+"day": "2026-12-13",
+"hash": "db75b5885a",
+"head": "Steven Adams is under contract with the Rockets through 2027-28",
+"layout": 2
 },
 "players-svi-mykhailiuk": {
-"day": "2026-12-11",
-"hash": "2769e64300",
-"head": "Svi Mykhailiuk rates -2.6, 305th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "99dbd53cd0",
+"head": "Svi Mykhailiuk rates -2.7, 313th of 325 rotation players",
+"layout": 2
 },
 "players-t-j-mcconnell": {
-"day": "2026-12-11",
-"hash": "ca317321bc",
-"head": "T.J. McConnell is under contract with the Pacers through 2027-28"
+"day": "2026-12-13",
+"hash": "33caa9d1bd",
+"head": "T.J. McConnell rates +1.4, 43rd of 325 rotation players",
+"layout": 2
 },
 "players-taj-gibson": {
-"day": "2026-12-11",
-"hash": "277a66e41b",
-"head": "Taj Gibson is under contract with the Pelicans through 2026-27"
+"day": "2026-12-13",
+"hash": "9fea4204a0",
+"head": "Taj Gibson is under contract with the Pelicans through 2026-27",
+"layout": 2
 },
 "players-tari-eason": {
-"day": "2026-12-11",
-"hash": "74e0ab21a6",
-"head": "Tari Eason rates +0.7, 82nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "92828d34df",
+"head": "Tari Eason rates +0.4, 102nd of 325 rotation players",
+"layout": 2
 },
 "players-taurean-prince": {
-"day": "2026-12-11",
-"hash": "7bc288a8a8",
-"head": "Taurean Prince is under contract with the Pistons through 2026-27"
+"day": "2026-12-13",
+"hash": "be6d8250ce",
+"head": "Taurean Prince is under contract with the Pistons through 2026-27",
+"layout": 2
 },
 "players-taylor-hendricks": {
-"day": "2026-12-11",
-"hash": "57b6a6b65a",
-"head": "Taylor Hendricks rates +0.4, 105th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "bc8314d36f",
+"head": "Taylor Hendricks rates 0.0, 130th of 325 rotation players",
+"layout": 2
 },
 "players-terance-mann": {
-"day": "2026-12-11",
-"hash": "285740fd9b",
-"head": "Terance Mann rates -3.4, 319th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5dbbfeef4c",
+"head": "Terance Mann rates -3.5, 322nd of 325 rotation players",
+"layout": 2
 },
 "players-terrence-shannon-jr": {
-"day": "2026-12-11",
-"hash": "6edfac7737",
-"head": "Terrence Shannon Jr rates -0.9, 203rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f462bd330d",
+"head": "Terrence Shannon Jr rates -0.9, 211th of 325 rotation players",
+"layout": 2
 },
 "players-thomas-bryant": {
-"day": "2026-12-11",
-"hash": "286e70cfda",
-"head": "Thomas Bryant rates +0.7, 86th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "bc05179807",
+"head": "Thomas Bryant rates +0.6, 96th of 325 rotation players",
+"layout": 2
 },
 "players-tidjane-salaun": {
-"day": "2026-12-11",
-"hash": "a27a71180b",
-"head": "Tidjane Salaun rates -0.9, 208th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "705fcc1749",
+"head": "Tidjane Salaun rates -1.0, 219th of 325 rotation players",
+"layout": 2
 },
 "players-tim-hardaway-jr": {
-"day": "2026-12-11",
-"hash": "d91eb3fc33",
-"head": "Tim Hardaway Jr. rates -2.1, 292nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "79465c40b6",
+"head": "Tim Hardaway Jr. rates -2.1, 294th of 325 rotation players",
+"layout": 2
 },
 "players-tobias-harris": {
-"day": "2026-12-11",
-"hash": "c48a9d3c65",
-"head": "Tobias Harris is under contract with the Spurs through 2027-28"
+"day": "2026-12-13",
+"hash": "f1439c32c3",
+"head": "Tobias Harris is under contract with the Spurs through 2027-28",
+"layout": 2
 },
 "players-tony-bradley": {
-"day": "2026-12-11",
-"hash": "9cf1a99e69",
-"head": "Tony Bradley is under contract with the Jazz through 2026-27"
+"day": "2026-12-13",
+"hash": "55a2f49043",
+"head": "Tony Bradley is under contract with the Jazz through 2026-27",
+"layout": 2
 },
 "players-toumani-camara": {
-"day": "2026-12-11",
-"hash": "1c0d93da5c",
-"head": "Toumani Camara is in the mix for All-Defensive (41%)"
+"day": "2026-12-13",
+"hash": "9f859c31fb",
+"head": "Toumani Camara is in the mix for All-Defensive (37%)",
+"layout": 2
 },
 "players-trae-young": {
-"day": "2026-12-11",
-"hash": "45121786a1",
-"head": "Trae Young has the 7th costliest contract in the league for what he gives"
+"day": "2026-12-13",
+"hash": "e68f86e067",
+"head": "Trae Young has the 7th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-trayce-jackson-davis": {
-"day": "2026-12-11",
-"hash": "1aaf03d93d",
-"head": "Trayce Jackson-Davis is under contract with the Raptors through 2026-27"
+"day": "2026-12-13",
+"hash": "0e9c7093a3",
+"head": "Trayce Jackson-Davis is under contract with the Raptors through 2026-27",
+"layout": 2
 },
 "players-tre-johnson": {
-"day": "2026-12-11",
-"hash": "ed7a85cc74",
-"head": "Tre Johnson rates -2.7, 312th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f35dd1060b",
+"head": "Tre Johnson rates -2.6, 308th of 325 rotation players",
+"layout": 2
 },
 "players-tre-jones": {
-"day": "2026-12-11",
-"hash": "f2b5b69cf5",
-"head": "Tre Jones rates +1.8, 31st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8dd9d3353e",
+"head": "Tre Jones rates +1.6, 37th of 325 rotation players",
+"layout": 2
 },
 "players-tre-mann": {
-"day": "2026-12-11",
-"hash": "c2ae2108ed",
-"head": "Tre Mann is under contract with the Wizards through 2026-27"
+"day": "2026-12-13",
+"hash": "ccbe00ef22",
+"head": "Tre Mann is under contract with the Wizards through 2026-27",
+"layout": 2
 },
 "players-trendon-watford": {
-"day": "2026-12-11",
-"hash": "ff7d9f6ed4",
-"head": "Trendon Watford is under contract with the Pelicans through 2026-27"
+"day": "2026-12-13",
+"hash": "e8358085f0",
+"head": "Trendon Watford rates -0.6, 177th of 325 rotation players",
+"layout": 2
 },
 "players-trevon-brazile": {
-"day": "2026-12-11",
-"hash": "49e2f7a481",
-"head": "Trevon Brazile rates -1.6, 260th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5e4f53f21f",
+"head": "Trevon Brazile rates -1.4, 246th of 325 rotation players",
+"layout": 2
 },
 "players-trey-lyles": {
-"day": "2026-12-11",
-"hash": "2168b43c03",
-"head": "Trey Lyles rates 0.0, 128th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "d76a5269d7",
+"head": "Trey Lyles rates 0.0, 138th of 325 rotation players",
+"layout": 2
 },
 "players-trey-murphy-iii": {
-"day": "2026-12-11",
-"hash": "bee3474da9",
-"head": "Trey Murphy III rates +0.1, 122nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "31b46dcbc8",
+"head": "Trey Murphy III rates +0.9, 71st of 325 rotation players",
+"layout": 2
 },
 "players-tristan-da-silva": {
-"day": "2026-12-11",
-"hash": "4048803d4b",
-"head": "Tristan da Silva rates -0.3, 148th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8b3b1796e9",
+"head": "Tristan da Silva rates -0.3, 153rd of 325 rotation players",
+"layout": 2
 },
 "players-ty-jerome": {
-"day": "2026-12-11",
-"hash": "2b92c62d13",
-"head": "Ty Jerome rates +1.2, 51st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "fdcefb15fe",
+"head": "Ty Jerome rates +1.2, 53rd of 325 rotation players",
+"layout": 2
 },
 "players-tyler-herro": {
-"day": "2026-12-11",
-"hash": "3294357fba",
-"head": "Tyler Herro rates -0.8, 192nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "e2b33d550c",
+"head": "Tyler Herro rates -0.9, 212th of 325 rotation players",
+"layout": 2
 },
 "players-tyler-kolek": {
-"day": "2026-12-11",
-"hash": "34236dc041",
-"head": "Tyler Kolek rates +1.0, 64th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9560f6f0f1",
+"head": "Tyler Kolek rates +1.2, 51st of 325 rotation players",
+"layout": 2
 },
 "players-tyrese-haliburton": {
-"day": "2026-12-11",
-"hash": "4401d2f00b",
-"head": "Tyrese Haliburton is under contract with the Pacers through 2028-29"
+"day": "2026-12-13",
+"hash": "b5b85c16fa",
+"head": "Tyrese Haliburton has the 25th costliest contract in the league for what he gives",
+"layout": 2
 },
 "players-tyrese-maxey": {
-"day": "2026-12-11",
-"hash": "587e229aaa",
-"head": "Tyrese Maxey is on track for All-Star (78%)"
+"day": "2026-12-13",
+"hash": "8fe25cda4d",
+"head": "Tyrese Maxey is on track for All-Star (78%)",
+"layout": 2
 },
 "players-tyrese-proctor": {
-"day": "2026-12-11",
-"hash": "a733916e6e",
-"head": "Tyrese Proctor rates -1.7, 264th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f5972898fd",
+"head": "Tyrese Proctor rates -1.8, 274th of 325 rotation players",
+"layout": 2
 },
 "players-tyus-jones": {
-"day": "2026-12-11",
-"hash": "39f34d4fa7",
-"head": "Tyus Jones rates -2.6, 309th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "44efdbf224",
+"head": "Tyus Jones is under contract with the Nuggets through 2026-27",
+"layout": 2
 },
 "players-vasilije-micic": {
-"day": "2026-12-11",
-"hash": "af1fdd92d5",
-"head": "Vasilije Micic is under contract with the Bucks through 2027-28"
+"day": "2026-12-13",
+"hash": "9540d57957",
+"head": "Vasilije Micic is under contract with the Bucks through 2027-28",
+"layout": 2
 },
 "players-victor-wembanyama": {
-"day": "2026-12-11",
-"hash": "ffb4d1ab10",
-"head": "Victor Wembanyama is the MVP favorite at 73%"
+"day": "2026-12-13",
+"hash": "06e957a5db",
+"head": "Victor Wembanyama is the MVP favorite at 76%",
+"layout": 2
 },
 "players-vit-krejci": {
-"day": "2026-12-11",
-"hash": "e6970a64fb",
-"head": "Vit Krejci is under contract with the Trail Blazers through 2027-28"
+"day": "2026-12-13",
+"hash": "d0300bf482",
+"head": "Vit Krejci is under contract with the Trail Blazers through 2027-28",
+"layout": 2
 },
 "players-vj-edgecombe": {
-"day": "2026-12-11",
-"hash": "a43f8d35ea",
-"head": "VJ Edgecombe has the 13th most valuable contract in the league"
+"day": "2026-12-13",
+"hash": "7f30afe666",
+"head": "VJ Edgecombe has the 14th most valuable contract in the league",
+"layout": 2
 },
 "players-walker-kessler": {
-"day": "2026-12-11",
-"hash": "17a8e8d8c7",
-"head": "Walker Kessler rates +2.5, 18th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "5a2b9aba09",
+"head": "Walker Kessler rates +2.5, 19th of 325 rotation players",
+"layout": 2
 },
 "players-walter-clayton-jr": {
-"day": "2026-12-11",
-"hash": "3a0da7313a",
-"head": "Walter Clayton Jr. rates -1.0, 221st of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f263a2d20f",
+"head": "Walter Clayton Jr. rates -1.1, 222nd of 325 rotation players",
+"layout": 2
 },
 "players-wendell-carter-jr": {
-"day": "2026-12-11",
-"hash": "5e54c58384",
-"head": "Wendell Carter Jr. rates +0.7, 84th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "1f530af8b3",
+"head": "Wendell Carter Jr. rates +0.6, 87th of 325 rotation players",
+"layout": 2
 },
 "players-will-richard": {
-"day": "2026-12-11",
-"hash": "f75c45dd28",
-"head": "Will Richard rates -2.5, 303rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "9817f9bae3",
+"head": "Will Richard rates -2.5, 306th of 325 rotation players",
+"layout": 2
 },
 "players-will-riley": {
-"day": "2026-12-11",
-"hash": "0f80a6b569",
-"head": "Will Riley is under contract with the Wizards through 2027-28"
+"day": "2026-12-13",
+"hash": "e2b23dc8fb",
+"head": "Will Riley rates -2.4, 304th of 325 rotation players",
+"layout": 2
 },
 "players-yanic-konan-niederhauser": {
-"day": "2026-12-11",
-"hash": "6c68e720c2",
-"head": "Yanic Konan Niederhauser is under contract with the Clippers through 2028-29"
+"day": "2026-12-13",
+"hash": "76dace6754",
+"head": "Yanic Konan Niederhauser is under contract with the Clippers through 2028-29",
+"layout": 2
 },
 "players-yaxel-lendeborg": {
-"day": "2026-12-11",
-"hash": "ab19677918",
-"head": "Yaxel Lendeborg has a 22% chance at Rookie of the Year, 2nd in the race"
+"day": "2026-12-13",
+"hash": "308c24c972",
+"head": "Yaxel Lendeborg has a 25% chance at Rookie of the Year, 2nd in the race",
+"layout": 2
 },
 "players-yves-missi": {
-"day": "2026-12-11",
-"hash": "c3214f0846",
-"head": "Yves Missi rates -0.8, 190th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "f842bf0ab0",
+"head": "Yves Missi rates -0.4, 164th of 325 rotation players",
+"layout": 2
 },
 "players-zaccharie-risacher": {
-"day": "2026-12-11",
-"hash": "f945cf9215",
-"head": "Zaccharie Risacher rates -0.8, 197th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "4eefee5a14",
+"head": "Zaccharie Risacher rates -0.9, 202nd of 325 rotation players",
+"layout": 2
 },
 "players-zach-collins": {
-"day": "2026-12-11",
-"hash": "bc4ccc6cf0",
-"head": "Zach Collins rates -1.1, 225th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ad3802278a",
+"head": "Zach Collins rates -1.2, 233rd of 325 rotation players",
+"layout": 2
 },
 "players-zach-edey": {
-"day": "2026-12-11",
-"hash": "6af2e65414",
-"head": "Zach Edey rates +1.2, 53rd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "fc027dc3f7",
+"head": "Zach Edey rates +1.4, 39th of 325 rotation players",
+"layout": 2
 },
 "players-zach-lavine": {
-"day": "2026-12-11",
-"hash": "8b0677a460",
-"head": "Zach LaVine rates -1.3, 242nd of 325 rotation players"
+"day": "2026-12-13",
+"hash": "27ce944e7c",
+"head": "Zach LaVine rates -1.2, 232nd of 325 rotation players",
+"layout": 2
 },
 "players-zeke-nnaji": {
-"day": "2026-12-11",
-"hash": "bb04623b6d",
-"head": "Zeke Nnaji is under contract with the Nuggets through 2027-28"
+"day": "2026-12-13",
+"hash": "091e175d63",
+"head": "Zeke Nnaji is under contract with the Nuggets through 2027-28",
+"layout": 2
 },
 "players-ziaire-williams": {
-"day": "2026-12-11",
-"hash": "1d504782ec",
-"head": "Ziaire Williams rates -1.2, 237th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "ecdba44514",
+"head": "Ziaire Williams rates -1.3, 236th of 325 rotation players",
+"layout": 2
 },
 "players-zion-williamson": {
-"day": "2026-12-11",
-"hash": "9f4b2dc21a",
-"head": "Zion Williamson is the Clutch Player of the Year favorite at 16%"
+"day": "2026-12-13",
+"hash": "1e8d373606",
+"head": "Zion Williamson is the Clutch Player of the Year favorite at 15%",
+"layout": 2
 },
 "players-zuby-ejiofor": {
-"day": "2026-12-11",
-"hash": "c3b30205de",
-"head": "Zuby Ejiofor rates +1.1, 60th of 325 rotation players"
+"day": "2026-12-13",
+"hash": "8d4166b31c",
+"head": "Zuby Ejiofor rates +0.7, 85th of 325 rotation players",
+"layout": 2
 },
 "raptors": {
 "day": "2026-12-13",
-"hash": "9f0797adfb",
-"head": "The Raptors are projected 44\u201338"
+"hash": "a615b9ed9a",
+"head": "The Raptors are projected 44\u201338",
+"layout": 2
 },
 "rockets": {
 "day": "2026-12-13",
-"hash": "382e1245bb",
-"head": "The Rockets are projected 55\u201327"
+"hash": "b7988cb2c7",
+"head": "The Rockets are projected 55\u201327",
+"layout": 2
 },
 "spurs": {
 "day": "2026-12-13",
-"hash": "67e26ace73",
-"head": "The Spurs are projected 61\u201321"
+"hash": "d8dad711da",
+"head": "The Spurs are projected 61\u201321",
+"layout": 2
 },
 "standings": {
-"day": "2026-12-11",
-"hash": "9a35bdf672",
-"head": "The Spurs are headed for the best record"
+"day": "2026-12-13",
+"hash": "199c4fa394",
+"head": "The Spurs are headed for the best record",
+"layout": 2
 },
 "suns": {
 "day": "2026-12-13",
-"hash": "147ef78a73",
-"head": "The Suns are projected 36\u201346"
+"hash": "7b600c7090",
+"head": "The Suns are projected 36\u201346",
+"layout": 2
 },
 "thunder": {
 "day": "2026-12-13",
-"hash": "397178b2ac",
-"head": "The Thunder are projected 47\u201335"
+"hash": "5a9c2f5b28",
+"head": "The Thunder are projected 47\u201335",
+"layout": 2
 },
 "timberwolves": {
 "day": "2026-12-13",
-"hash": "c5cadc6c00",
-"head": "The Timberwolves are projected 53\u201329"
+"hash": "119059382d",
+"head": "The Timberwolves are projected 53\u201329",
+"layout": 2
 },
 "trade": {
-"day": "2026-12-11",
-"hash": "41568b869d",
-"head": "Build any trade. See who wins it."
+"day": "2026-12-13",
+"hash": "6e50340763",
+"head": "Build any trade. See who wins it.",
+"layout": 2
 },
 "trail-blazers": {
-"day": "2026-12-12",
-"hash": "db1e21c1e7",
-"head": "The Trail Blazers are projected 49\u201333"
+"day": "2026-12-13",
+"hash": "d45220c902",
+"head": "The Trail Blazers are projected 49\u201333",
+"layout": 2
 },
 "warriors": {
-"day": "2026-12-12",
-"hash": "97015991e5",
-"head": "The Warriors are projected 44\u201338"
+"day": "2026-12-13",
+"hash": "7418071a66",
+"head": "The Warriors are projected 44\u201338",
+"layout": 2
 },
 "wizards": {
-"day": "2026-12-12",
-"hash": "65f048f717",
-"head": "The Wizards are projected 30\u201352"
+"day": "2026-12-13",
+"hash": "7749611418",
+"head": "The Wizards are projected 30\u201352",
+"layout": 2
 }
 }
