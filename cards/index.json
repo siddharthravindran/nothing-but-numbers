@@ -1,7 +1,7 @@
 {
 "76ers": {
-"day": "2026-12-13",
-"hash": "26e70c0fe1",
+"day": "2026-12-14",
+"hash": "8c5765a6b5",
 "head": "The 76ers are projected 47\u201335",
 "layout": 2
 },
@@ -12,14 +12,14 @@
 "layout": 2
 },
 "bucks": {
-"day": "2026-12-13",
-"hash": "78ceaae059",
+"day": "2026-12-14",
+"hash": "cf089540c6",
 "head": "The Bucks are projected 23\u201359",
 "layout": 2
 },
 "bulls": {
-"day": "2026-12-13",
-"hash": "51fe9a4be6",
+"day": "2026-12-14",
+"hash": "8c85e1bf8a",
 "head": "The Bulls are projected 31\u201351",
 "layout": 2
 },
@@ -31,13 +31,13 @@
 },
 "celtics": {
 "day": "2026-12-14",
-"hash": "80f5569d0f",
+"hash": "4844f705e9",
 "head": "The Celtics are projected 58\u201324",
 "layout": 2
 },
 "clippers": {
-"day": "2026-12-13",
-"hash": "d7aff54bc7",
+"day": "2026-12-14",
+"hash": "cae024d961",
 "head": "The Clippers are projected 27\u201355",
 "layout": 2
 },
@@ -48,26 +48,26 @@
 "layout": 2
 },
 "grizzlies": {
-"day": "2026-12-13",
-"hash": "73b2419aa3",
+"day": "2026-12-14",
+"hash": "fa5f82ebc1",
 "head": "The Grizzlies are projected 47\u201335",
 "layout": 2
 },
 "hawks": {
 "day": "2026-12-14",
-"hash": "5c29d3b921",
+"hash": "6c42316617",
 "head": "The Hawks are projected 45\u201337",
 "layout": 2
 },
 "heat": {
 "day": "2026-12-14",
-"hash": "67d8813787",
+"hash": "140e9f5942",
 "head": "The Heat are projected 47\u201335",
 "layout": 2
 },
 "hornets": {
 "day": "2026-12-14",
-"hash": "041bd7c85d",
+"hash": "e22fdcb1a8",
 "head": "The Hornets are projected 31\u201351",
 "layout": 2
 },
@@ -78,8 +78,8 @@
 "layout": 2
 },
 "jazz": {
-"day": "2026-12-13",
-"hash": "051a237b5f",
+"day": "2026-12-14",
+"hash": "58e5f4febd",
 "head": "The Jazz are projected 30\u201352",
 "layout": 2
 },
@@ -90,26 +90,26 @@
 "layout": 2
 },
 "knicks": {
-"day": "2026-12-13",
-"hash": "2470dd0d8e",
+"day": "2026-12-14",
+"hash": "5229e0f19c",
 "head": "The Knicks are projected 47\u201335",
 "layout": 2
 },
 "lakers": {
-"day": "2026-12-13",
-"hash": "f09649a697",
+"day": "2026-12-14",
+"hash": "facf63e732",
 "head": "The Lakers are projected 51\u201331",
 "layout": 2
 },
 "magic": {
 "day": "2026-12-14",
-"hash": "dc446744ca",
+"hash": "3f74166b43",
 "head": "The Magic are projected 43\u201339",
 "layout": 2
 },
 "mavericks": {
 "day": "2026-12-14",
-"hash": "79e0c5f0fc",
+"hash": "a61e72a18b",
 "head": "The Mavericks are projected 41\u201341",
 "layout": 2
 },
@@ -120,20 +120,20 @@
 "layout": 2
 },
 "nets": {
-"day": "2026-12-13",
-"hash": "b0f9204b23",
+"day": "2026-12-14",
+"hash": "a901dfadf4",
 "head": "The Nets are projected 29\u201353",
 "layout": 2
 },
 "nuggets": {
 "day": "2026-12-14",
-"hash": "f884fe7dd1",
+"hash": "de97a36a17",
 "head": "The Nuggets are projected 43\u201339",
 "layout": 2
 },
 "pacers": {
 "day": "2026-12-14",
-"hash": "77096c990a",
+"hash": "b44b1ce633",
 "head": "The Pacers are projected 37\u201345",
 "layout": 2
 },
@@ -145,7 +145,7 @@
 },
 "pistons": {
 "day": "2026-12-14",
-"hash": "c8703ad959",
+"hash": "2c5f32a42a",
 "head": "The Pistons are projected 53\u201329",
 "layout": 2
 },
@@ -2742,14 +2742,14 @@
 },
 "raptors": {
 "day": "2026-12-14",
-"hash": "64d728bfee",
+"hash": "f6bd19262d",
 "head": "The Raptors are projected 43\u201339",
 "layout": 2
 },
 "rockets": {
 "day": "2026-12-14",
-"hash": "b2d40593b2",
-"head": "The Rockets are projected 55\u201327",
+"hash": "f47b7fc41b",
+"head": "The Rockets are projected 54\u201328",
 "layout": 2
 },
 "skills": {
@@ -2825,8 +2825,8 @@
 "layout": 2
 },
 "spurs": {
-"day": "2026-12-13",
-"hash": "d8dad711da",
+"day": "2026-12-14",
+"hash": "a02829c4ff",
 "head": "The Spurs are projected 61\u201321",
 "layout": 2
 },
@@ -2837,20 +2837,20 @@
 "layout": 2
 },
 "suns": {
-"day": "2026-12-13",
-"hash": "0b8670b795",
+"day": "2026-12-14",
+"hash": "04ebd09c92",
 "head": "The Suns are projected 37\u201345",
 "layout": 2
 },
 "thunder": {
 "day": "2026-12-14",
-"hash": "683ef05f72",
+"hash": "9b9f22f983",
 "head": "The Thunder are projected 48\u201334",
 "layout": 2
 },
 "timberwolves": {
 "day": "2026-12-14",
-"hash": "5112bfb3a3",
+"hash": "c686c4b380",
 "head": "The Timberwolves are projected 53\u201329",
 "layout": 2
 },
@@ -2861,20 +2861,20 @@
 "layout": 2
 },
 "trail-blazers": {
-"day": "2026-12-13",
-"hash": "87a43b8f45",
+"day": "2026-12-14",
+"hash": "4e3fd1b8ee",
 "head": "The Trail Blazers are projected 49\u201333",
 "layout": 2
 },
 "warriors": {
 "day": "2026-12-14",
-"hash": "3159148e98",
-"head": "The Warriors are projected 44\u201338",
+"hash": "9898630d7e",
+"head": "The Warriors are projected 43\u201339",
 "layout": 2
 },
 "wizards": {
-"day": "2026-12-13",
-"hash": "2f08d89c70",
+"day": "2026-12-14",
+"hash": "6aebff51c1",
 "head": "The Wizards are projected 29\u201353",
 "layout": 2
 }
