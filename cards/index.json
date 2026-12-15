@@ -2752,6 +2752,78 @@
 "head": "The Rockets are projected 55\u201327",
 "layout": 2
 },
+"skills": {
+"day": "2026-12-13",
+"hash": "ae8c2680f1",
+"head": "Who's best at what in the NBA",
+"layout": 2
+},
+"skills-catch-and-shoot": {
+"day": "2026-12-13",
+"hash": "7b9aa3e21d",
+"head": "Silva is the NBA's best catch-and-shoot shooter this season",
+"layout": 2
+},
+"skills-cutting": {
+"day": "2026-12-13",
+"hash": "5ac457bf1a",
+"head": "Thompson is the NBA's best cutter this season",
+"layout": 2
+},
+"skills-drives": {
+"day": "2026-12-13",
+"hash": "cda82a8aa0",
+"head": "Mitchell is the NBA's best driver this season",
+"layout": 2
+},
+"skills-isolation": {
+"day": "2026-12-13",
+"hash": "213b4a8583",
+"head": "Harden is the NBA's best isolation scorer this season",
+"layout": 2
+},
+"skills-offensive-rebounding": {
+"day": "2026-12-13",
+"hash": "2f0d288898",
+"head": "Diabate is the NBA's best offensive rebounder this season",
+"layout": 2
+},
+"skills-pick-and-roll": {
+"day": "2026-12-13",
+"hash": "1a78940c4c",
+"head": "Jerome is the NBA's best pick-and-roll ball handler this season",
+"layout": 2
+},
+"skills-post-ups": {
+"day": "2026-12-13",
+"hash": "1d7d3238dd",
+"head": "Adebayo is the NBA's best post scorer this season",
+"layout": 2
+},
+"skills-pull-up": {
+"day": "2026-12-13",
+"hash": "3a920b38cf",
+"head": "Murray is the NBA's best pull-up shooter this season",
+"layout": 2
+},
+"skills-rim-protection": {
+"day": "2026-12-13",
+"hash": "d18bf8cc16",
+"head": "Wembanyama is the NBA's best rim protector this season",
+"layout": 2
+},
+"skills-roll-man": {
+"day": "2026-12-13",
+"hash": "829e426821",
+"head": "Stewart is the NBA's best pick-and-roll roll man this season",
+"layout": 2
+},
+"skills-transition": {
+"day": "2026-12-13",
+"hash": "0fa268ebcb",
+"head": "Robinson is the NBA's best transition scorer this season",
+"layout": 2
+},
 "spurs": {
 "day": "2026-12-13",
 "hash": "d8dad711da",

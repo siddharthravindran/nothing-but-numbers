@@ -129,7 +129,7 @@ h1{font-size:40px}
 </head>
 <body>
 <div class="page"><div class="wrap" style="max-width: 880px">
-<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div style="display: flex; gap: 24px; flex-wrap: wrap; align-items: center"><a href="./">Awards</a><a href="standings.html">Standings</a><a href="players.html">Players</a><a href="contracts.html">Contracts</a><a href="trade.html">Trade machine</a><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, teams" autocomplete="off"
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div style="display: flex; gap: 24px; flex-wrap: wrap; align-items: center"><a href="./">Awards</a><a href="standings.html">Standings</a><a href="players.html">Players</a><a href="skills.html">Skills</a><a href="contracts.html">Contracts</a><a href="trade.html">Trade machine</a><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, teams" autocomplete="off"
 aria-label="Search players and teams" style="width: 190px; background: #14161B; border: 1px solid #23262D; border-radius: 8px; color: #EEF0F3;
 font: inherit; font-size: 13px; padding: 6px 10px"><div id="navr" style="display: none; position: absolute; right: 0; top: 36px; z-index: 30; min-width: 260px;
 background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px; flex-direction: column"></div></div>
@@ -158,6 +158,7 @@ it, how good every player is, where every team finishes, and what every contract
 against seasons it never saw.</p>
 <p style="margin: 0; font-size: 14px; color: #7C828D">Jump to: <a href="method.html#awards" style="color: #A3A8B2; text-decoration: underline">awards</a> ·
 <a href="method.html#m-players" style="color: #A3A8B2; text-decoration: underline">player ratings</a> ·
+<a href="method.html#m-skills" style="color: #A3A8B2; text-decoration: underline">skills</a> ·
 <a href="method.html#m-standings" style="color: #A3A8B2; text-decoration: underline">standings</a> ·
 <a href="method.html#m-contracts" style="color: #A3A8B2; text-decoration: underline">contracts</a> ·
 <a href="method.html#m-trades" style="color: #A3A8B2; text-decoration: underline">trades</a></p>
@@ -248,10 +249,25 @@ lineup data and only comes out after the season, using hundreds of box-score and
 night. Stats are taken per 36 minutes and against each season's league, so playing time doesn't inflate a rating and
 the three-point boom doesn't skew the scale.</p>
 <p class="prose"><b>Wins added</b> turns that into a total: rating above a replacement-level player, times the minutes he has
-actually played. It's how the Players page ranks, because a great 15 minutes a night adds less than a good 35.</p>
+actually played: a great 15 minutes a night adds less than a good 35. The Players page ranks by rating, so games
+missed don't count against a player, and shows wins added beside it.</p>
 <p><span style="color: #EEF0F3">On 2025-26, a season it never saw, the rating matched LEBRON with a correlation of 0.93</span>
 (Basketball-Reference's BPM manages 0.86), and 17 of its top 20 were LEBRON's top 20. It learns to imitate LEBRON, so it
 shares LEBRON's blind spots, most of all defense that doesn't show up in the numbers.</p>
+</section>
+<section class="mcard" id="m-skills">
+<h2>Skill rankings</h2>
+<p class="prose">Each skill list ranks players by the <b>points a game they add over an average player on the same shots
+or plays</b>: catch-and-shoot threes, pull-up jumpers, drives, transition, isolation, pick-and-roll, post-ups and cuts on
+offense, and shots at the rim on defense (points saved, with him as the nearest defender). That's how much better than
+average he is at it, times how often he does it, so a list needs both efficiency and volume.</p>
+<p class="prose">Early in a season a few hot games on a handful of shots can look like a skill, so each player's rate is
+pulled toward the league's by a set number of league-average attempts (more for threes, which take longest to settle,
+fewer for cuts). Offensive rebounding is ranked by rate instead: the share of his team's misses he grabs while on the
+floor. The numbers are NBA.com's tracking and play-type stats; a play only counts as his when he finishes it with a
+shot, free throws or a turnover.</p>
+<p>They measure one skill each, not how good a player is: that's the Players page. Rim protection can't see shots a
+defender scares off, and some of it is the team's scheme: a center in drop coverage faces more shots at the rim.</p>
 </section>
 <section class="mcard" id="m-standings">
 <h2>Standings projection</h2>
