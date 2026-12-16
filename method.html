@@ -129,7 +129,7 @@ h1{font-size:40px}
 </head>
 <body>
 <div class="page"><div class="wrap" style="max-width: 880px">
-<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div style="display: flex; gap: 24px; flex-wrap: wrap; align-items: center"><a href="./">Awards</a><a href="standings.html">Standings</a><a href="players.html">Players</a><a href="compare.html">Compare</a><a href="skills.html">Skills</a><a href="contracts.html">Contracts</a><a href="trade.html">Trade machine</a><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, teams" autocomplete="off"
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div style="display: flex; gap: 24px; flex-wrap: wrap; align-items: center"><a href="./">Awards</a><a href="standings.html">Standings</a><a href="players.html">Players</a><a href="compare.html">Compare</a><a href="lineups.html">Lineups</a><a href="skills.html">Skills</a><a href="contracts.html">Contracts</a><a href="trade.html">Trade machine</a><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, teams" autocomplete="off"
 aria-label="Search players and teams" style="width: 190px; background: #14161B; border: 1px solid #23262D; border-radius: 8px; color: #EEF0F3;
 font: inherit; font-size: 13px; padding: 6px 10px"><div id="navr" style="display: none; position: absolute; right: 0; top: 36px; z-index: 30; min-width: 260px;
 background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px; flex-direction: column"></div></div>
@@ -254,6 +254,18 @@ per game played (shown per 82), so minutes count but games missed don't.</p>
 <p><span style="color: #EEF0F3">On 2025-26, a season it never saw, the rating matched LEBRON with a correlation of 0.93</span>
 (Basketball-Reference's BPM manages 0.86), and 17 of its top 20 were LEBRON's top 20. It learns to imitate LEBRON, so it
 shares LEBRON's blind spots, most of all defense that doesn't show up in the numbers.</p>
+</section>
+<section class="mcard" id="m-lineups">
+<h2>Lineups</h2>
+<p class="prose">A group's <b>net rating</b> is its points scored minus points allowed per 100 possessions together. Over a few
+hundred minutes that is still mostly luck, so the Lineups page ranks by an <b>adjusted</b> rating: what the players' own ratings and
+their team's results predict, moved toward the group's own net rating as its possessions pile up.</p>
+<p><span style="color: #EEF0F3">We tested it on the five seasons from 2021-22 to 2025-26, using each group's numbers through Dec 15,
+and its players' ratings from the season before, to predict the rest of its season.</span> The adjusted rating did better than raw net rating at every size: a correlation of 0.60 against
+0.53 for pairs, 0.53 against 0.42 for trios, 0.45 against 0.28 for 4-man groups and 0.37 against 0.25 for 5-man lineups. Even so, a
+5-man lineup's future is hard to call.</p>
+<p class="prose"><b>Vs. expected</b> is how far a group's results have been from that prediction. Little of it lasts: the tenth of groups
+furthest above expectations by Dec 15, by 9 to 18 points, were only 1.5 to 5 points above them the rest of the way.</p>
 </section>
 <section class="mcard" id="m-skills">
 <h2>Skill rankings</h2>
