@@ -203,6 +203,12 @@
 "head": "Adem Bona rates -0.9, 205th of 325 rotation players",
 "layout": 2
 },
+"players-adou-thiero": {
+"day": "2026-12-15",
+"hash": "202d249cfe",
+"head": "Adou Thiero has played 10 games for the Lakers this season",
+"layout": 2
+},
 "players-aj-dybantsa": {
 "day": "2026-12-13",
 "hash": "400d1c91e6",
@@ -239,10 +245,17 @@
 "head": "Alex Caruso rates +2.4, 20th of 325 rotation players",
 "layout": 2
 },
+"players-alex-karaban": {
+"day": "2026-12-15",
+"hash": "8612829777",
+"head": "Alex Karaban has played 9 games for the Kings this season",
+"layout": 2
+},
 "players-alex-morales": {
-"day": "2026-12-11",
-"hash": "9c45df8003",
-"head": "Alex Morales rates -1.0, 222nd of 325 rotation players"
+"day": "2026-12-15",
+"hash": "02339730fb",
+"head": "Alex Morales has played 12 games for the Magic this season",
+"layout": 2
 },
 "players-alex-sarr": {
 "day": "2026-12-13",
@@ -266,6 +279,18 @@
 "day": "2026-12-13",
 "hash": "eca7cf9396",
 "head": "Alperen \u015eeng\u00fcn is on track for All-NBA (78%)",
+"layout": 2
+},
+"players-alpha-diallo": {
+"day": "2026-12-15",
+"hash": "d80f0a0cdc",
+"head": "Alpha Diallo has played 9 games for the Nuggets this season",
+"layout": 2
+},
+"players-amari-williams": {
+"day": "2026-12-15",
+"hash": "fd38b32a16",
+"head": "Amari Williams has played 1 game for the Celtics this season",
 "layout": 2
 },
 "players-amen-thompson": {
@@ -346,6 +371,12 @@
 "head": "Ayo Dosunmu rates -0.1, 141st of 325 rotation players",
 "layout": 2
 },
+"players-baba-miller": {
+"day": "2026-12-15",
+"hash": "05941eae6e",
+"head": "Baba Miller has played 19 games for the Clippers this season",
+"layout": 2
+},
 "players-bam-adebayo": {
 "day": "2026-12-13",
 "hash": "1bf4a38427",
@@ -394,6 +425,12 @@
 "head": "Bilal Coulibaly rates -1.8, 276th of 325 rotation players",
 "layout": 2
 },
+"players-blake-wesley": {
+"day": "2026-12-15",
+"hash": "c67e0af964",
+"head": "Blake Wesley has played 2 games for the Clippers this season",
+"layout": 2
+},
 "players-bobby-portis-jr": {
 "day": "2026-12-13",
 "hash": "2c10722862",
@@ -404,6 +441,12 @@
 "day": "2026-12-13",
 "hash": "56f62e89fe",
 "head": "Bogdan Bogdanovi\u0107 rates -1.8, 273rd of 325 rotation players",
+"layout": 2
+},
+"players-bogoljub-markovic": {
+"day": "2026-12-15",
+"hash": "59458e6b0f",
+"head": "Bogoljub Markovic has played 3 games for the Bucks this season",
 "layout": 2
 },
 "players-bones-hyland": {
@@ -466,10 +509,34 @@
 "head": "Brice Sensabaugh rates -2.1, 293rd of 325 rotation players",
 "layout": 2
 },
+"players-bronny-james": {
+"day": "2026-12-15",
+"hash": "7a3579e033",
+"head": "Bronny James has played 7 games for the Lakers this season",
+"layout": 2
+},
 "players-brook-lopez": {
 "day": "2026-12-13",
 "hash": "200c18bdf5",
 "head": "Brook Lopez rates -0.6, 182nd of 325 rotation players",
+"layout": 2
+},
+"players-brooks-barnhizer": {
+"day": "2026-12-15",
+"hash": "683d038d41",
+"head": "Brooks Barnhizer has played 15 games for the Thunder this season",
+"layout": 2
+},
+"players-bruce-thornton": {
+"day": "2026-12-15",
+"hash": "8e171a1f61",
+"head": "Bruce Thornton has played 14 games for the Rockets this season",
+"layout": 2
+},
+"players-bryce-hopkins": {
+"day": "2026-12-15",
+"hash": "794d62973b",
+"head": "Bryce Hopkins has played 9 games for the Nuggets this season",
 "layout": 2
 },
 "players-bryce-mcgowens": {
@@ -496,6 +563,12 @@
 "head": "Cade Cunningham rates +2.2, 22nd of 325 rotation players",
 "layout": 2
 },
+"players-caleb-love": {
+"day": "2026-12-15",
+"hash": "ce1b11bd9a",
+"head": "Caleb Love has played 6 games for the 76ers this season",
+"layout": 2
+},
 "players-caleb-martin": {
 "day": "2026-12-13",
 "hash": "20c881db0c",
@@ -506,6 +579,12 @@
 "day": "2026-12-13",
 "hash": "1cb2255859",
 "head": "Caleb Wilson is in the mix for All-Rookie (48%)",
+"layout": 2
+},
+"players-cam-christie": {
+"day": "2026-12-15",
+"hash": "47207f8be8",
+"head": "Cam Christie has played 9 games for the Clippers this season",
 "layout": 2
 },
 "players-cam-spencer": {
@@ -532,6 +611,12 @@
 "head": "Cameron Boozer has a 17% chance at Rookie of the Year, 3rd in the race",
 "layout": 2
 },
+"players-cameron-carr": {
+"day": "2026-12-15",
+"hash": "e0ab4048b4",
+"head": "Cameron Carr has played 8 games for the Lakers this season",
+"layout": 2
+},
 "players-cameron-johnson": {
 "day": "2026-12-13",
 "hash": "12eb01305d",
@@ -542,6 +627,12 @@
 "day": "2026-12-13",
 "hash": "5c6f2c57c8",
 "head": "Caris LeVert is under contract with the Bucks through 2026-27",
+"layout": 2
+},
+"players-carson-cooper": {
+"day": "2026-12-15",
+"hash": "58ecb4fb25",
+"head": "Carson Cooper has played 4 games for the Lakers this season",
 "layout": 2
 },
 "players-carter-bryant": {
@@ -574,10 +665,34 @@
 "head": "Charles Bassey rates +1.4, 45th of 325 rotation players",
 "layout": 2
 },
+"players-chaz-lanier": {
+"day": "2026-12-15",
+"hash": "b855aee12c",
+"head": "Chaz Lanier has played 14 games for the Pistons this season",
+"layout": 2
+},
 "players-chet-holmgren": {
 "day": "2026-12-13",
 "hash": "aaa00bc3cc",
 "head": "Chet Holmgren is under contract with the Thunder through 2030-31",
+"layout": 2
+},
+"players-chris-cenac-jr": {
+"day": "2026-12-15",
+"hash": "0f15b93de9",
+"head": "Chris Cenac Jr. has played 10 games for the Celtics this season",
+"layout": 2
+},
+"players-chris-manon": {
+"day": "2026-12-15",
+"hash": "c9d8307fe0",
+"head": "Chris Manon has played 2 games for the Lakers this season",
+"layout": 2
+},
+"players-chris-youngblood": {
+"day": "2026-12-15",
+"hash": "3255d10159",
+"head": "Chris Youngblood has played 10 games for the Trail Blazers this season",
 "layout": 2
 },
 "players-christian-anderson": {
@@ -622,6 +737,12 @@
 "head": "Cole Anthony is under contract with the Grizzlies through 2027-28",
 "layout": 2
 },
+"players-colin-castleton": {
+"day": "2026-12-15",
+"hash": "eff2dc45b0",
+"head": "Colin Castleton has played 5 games for the Magic this season",
+"layout": 2
+},
 "players-collin-gillespie": {
 "day": "2026-12-13",
 "hash": "0f5a8baa9f",
@@ -652,6 +773,12 @@
 "head": "Corey Kispert rates +1.7, 33rd of 325 rotation players",
 "layout": 2
 },
+"players-cormac-ryan": {
+"day": "2026-12-15",
+"hash": "0a124c20f5",
+"head": "Cormac Ryan has played 1 game for the Bucks this season",
+"layout": 2
+},
 "players-craig-porter-jr": {
 "day": "2026-12-13",
 "hash": "4aedbb7ce9",
@@ -668,6 +795,18 @@
 "day": "2026-12-13",
 "hash": "c642a5e00c",
 "head": "Daeqwon Plowden rates -3.4, 320th of 325 rotation players",
+"layout": 2
+},
+"players-dailyn-swain": {
+"day": "2026-12-15",
+"hash": "22cf18f1ed",
+"head": "Dailyn Swain has played 7 games for the Bulls this season",
+"layout": 2
+},
+"players-dalen-terry": {
+"day": "2026-12-15",
+"hash": "cbf0aaf804",
+"head": "Dalen Terry has played 2 games for the Thunder this season",
 "layout": 2
 },
 "players-dalton-knecht": {
@@ -712,10 +851,22 @@
 "head": "Darius Garland has the 16th costliest contract in the league for what he gives",
 "layout": 2
 },
+"players-daron-holmes-ii": {
+"day": "2026-12-15",
+"hash": "4fbaae2441",
+"head": "DaRon Holmes II has played 6 games for the Nuggets this season",
+"layout": 2
+},
 "players-darryn-peterson": {
 "day": "2026-12-13",
 "hash": "8eef303be4",
 "head": "Darryn Peterson is on track for All-Rookie (97%)",
+"layout": 2
+},
+"players-david-jones-garcia": {
+"day": "2026-12-15",
+"hash": "daf92935fc",
+"head": "David Jones Garcia has played 7 games for the Spurs this season",
 "layout": 2
 },
 "players-davion-mitchell": {
@@ -844,6 +995,12 @@
 "head": "Dillon Brooks has the 12th costliest contract in the league for what he gives",
 "layout": 2
 },
+"players-dillon-mitchell": {
+"day": "2026-12-15",
+"hash": "a10ed146fa",
+"head": "Dillon Mitchell has played 2 games for the Celtics this season",
+"layout": 2
+},
 "players-domantas-sabonis": {
 "day": "2026-12-13",
 "hash": "635289a93a",
@@ -892,6 +1049,12 @@
 "head": "Draymond Green rates -1.9, 280th of 325 rotation players",
 "layout": 2
 },
+"players-drew-timme": {
+"day": "2026-12-15",
+"hash": "8cb90e5e5f",
+"head": "Drew Timme has played 1 game for the Suns this season",
+"layout": 2
+},
 "players-dru-smith": {
 "day": "2026-12-13",
 "hash": "52c00d842e",
@@ -902,6 +1065,12 @@
 "day": "2026-12-13",
 "hash": "21adb224fc",
 "head": "Duncan Robinson rates +0.5, 99th of 325 rotation players",
+"layout": 2
+},
+"players-duop-reath": {
+"day": "2026-12-15",
+"hash": "a50d4a3550",
+"head": "Duop Reath has played 8 games for the Suns this season",
 "layout": 2
 },
 "players-dylan-cardwell": {
@@ -928,10 +1097,22 @@
 "head": "E.J. Liddell is under contract with the Suns through 2026-27",
 "layout": 2
 },
+"players-ebuka-okorie": {
+"day": "2026-12-15",
+"hash": "8bb8f1d05e",
+"head": "Ebuka Okorie has played 8 games for the Pistons this season",
+"layout": 2
+},
 "players-egor-demin": {
 "day": "2026-12-13",
 "hash": "ce97eda5b3",
 "head": "Egor Demin rates -2.2, 296th of 325 rotation players",
+"layout": 2
+},
+"players-elijah-harkless": {
+"day": "2026-12-15",
+"hash": "92d7858410",
+"head": "Elijah Harkless has played 11 games for the Pistons this season",
 "layout": 2
 },
 "players-emanuel-sharp": {
@@ -940,10 +1121,22 @@
 "head": "Emanuel Sharp rates -2.9, 316th of 325 rotation players",
 "layout": 2
 },
+"players-ernest-udeh-jr": {
+"day": "2026-12-15",
+"hash": "af97efab79",
+"head": "Ernest Udeh Jr. has played 1 game for the Cavaliers this season",
+"layout": 2
+},
 "players-evan-mobley": {
 "day": "2026-12-13",
 "hash": "217bf852ee",
 "head": "Evan Mobley has the 24th costliest contract in the league for what he gives",
+"layout": 2
+},
+"players-felix-okpara": {
+"day": "2026-12-15",
+"hash": "5465cb58f7",
+"head": "Felix Okpara has played 4 games for the Wizards this season",
 "layout": 2
 },
 "players-franz-wagner": {
@@ -1012,6 +1205,18 @@
 "head": "Gradey Dick rates -2.0, 286th of 325 rotation players",
 "layout": 2
 },
+"players-graham-ike": {
+"day": "2026-12-15",
+"hash": "73dc8467e6",
+"head": "Graham Ike has played 15 games for the Warriors this season",
+"layout": 2
+},
+"players-grant-nelson": {
+"day": "2026-12-15",
+"hash": "e27be7d503",
+"head": "Grant Nelson has played 9 games for the Nets this season",
+"layout": 2
+},
 "players-grant-williams": {
 "day": "2026-12-13",
 "hash": "249632b3b8",
@@ -1042,6 +1247,12 @@
 "head": "Harrison Barnes rates -1.5, 254th of 325 rotation players",
 "layout": 2
 },
+"players-harrison-ingram": {
+"day": "2026-12-15",
+"hash": "b0be76056c",
+"head": "Harrison Ingram has played 1 game for the Jazz this season",
+"layout": 2
+},
 "players-haywood-highsmith": {
 "day": "2026-12-13",
 "hash": "885b3da05a",
@@ -1066,6 +1277,12 @@
 "head": "Immanuel Quickley rates +1.8, 30th of 325 rotation players",
 "layout": 2
 },
+"players-isaac-jones": {
+"day": "2026-12-15",
+"hash": "4990cb54ef",
+"head": "Isaac Jones has played 8 games for the Pistons this season",
+"layout": 2
+},
 "players-isaac-okoro": {
 "day": "2026-12-13",
 "hash": "616bdec2c3",
@@ -1076,6 +1293,18 @@
 "day": "2026-12-13",
 "hash": "d5ce805464",
 "head": "Isaiah Collier rates -0.3, 150th of 325 rotation players",
+"layout": 2
+},
+"players-isaiah-crawford": {
+"day": "2026-12-15",
+"hash": "143831d417",
+"head": "Isaiah Crawford has played 16 games for the Rockets this season",
+"layout": 2
+},
+"players-isaiah-evans": {
+"day": "2026-12-15",
+"hash": "acbf858e4b",
+"head": "Isaiah Evans has played 9 games for the Timberwolves this season",
 "layout": 2
 },
 "players-isaiah-hartenstein": {
@@ -1114,6 +1343,12 @@
 "head": "Ja'Kobe Walter rates -0.8, 200th of 325 rotation players",
 "layout": 2
 },
+"players-ja-kobi-gillespie": {
+"day": "2026-12-15",
+"hash": "8610a36a2f",
+"head": "Ja'Kobi Gillespie has played 7 games for the Spurs this season",
+"layout": 2
+},
 "players-ja-morant": {
 "day": "2026-12-13",
 "hash": "1de1644545",
@@ -1130,6 +1365,18 @@
 "day": "2026-12-13",
 "hash": "8462aaeeaf",
 "head": "Jabari Walker rates -0.4, 157th of 325 rotation players",
+"layout": 2
+},
+"players-jaden-akins": {
+"day": "2026-12-15",
+"hash": "b3291123d8",
+"head": "Jaden Akins has played 2 games for the Knicks this season",
+"layout": 2
+},
+"players-jaden-bradley": {
+"day": "2026-12-15",
+"hash": "ac3e3ada42",
+"head": "Jaden Bradley has played 11 games for the Raptors this season",
 "layout": 2
 },
 "players-jaden-hardy": {
@@ -1198,6 +1445,12 @@
 "head": "Jalen Johnson rates +0.7, 83rd of 325 rotation players",
 "layout": 2
 },
+"players-jalen-pickett": {
+"day": "2026-12-15",
+"hash": "9c404cf8dc",
+"head": "Jalen Pickett has played 6 games for the Clippers this season",
+"layout": 2
+},
 "players-jalen-slawson": {
 "day": "2026-12-13",
 "hash": "4f7dac8bba",
@@ -1220,6 +1473,12 @@
 "day": "2026-12-13",
 "hash": "f943fcb730",
 "head": "Jalen Williams has the 5th costliest contract in the league for what he gives",
+"layout": 2
+},
+"players-jalen-wilson": {
+"day": "2026-12-15",
+"hash": "952845ead4",
+"head": "Jalen Wilson has played 1 game for the Hawks this season",
 "layout": 2
 },
 "players-jamal-cain": {
@@ -1252,6 +1511,12 @@
 "head": "James Harden rates 0.0, 134th of 325 rotation players",
 "layout": 2
 },
+"players-james-wiseman": {
+"day": "2026-12-15",
+"hash": "11ae563c4a",
+"head": "James Wiseman has played 15 games for the Knicks this season",
+"layout": 2
+},
 "players-jamison-battle": {
 "day": "2026-12-13",
 "hash": "3f214e18df",
@@ -1274,6 +1539,12 @@
 "day": "2026-12-13",
 "hash": "fe178bf10b",
 "head": "Jaren Jackson Jr. has the costliest contract in the league for what he gives",
+"layout": 2
+},
+"players-jaron-pierre-jr": {
+"day": "2026-12-15",
+"hash": "4693e70ec9",
+"head": "Jaron Pierre Jr. has played 7 games for the Pelicans this season",
 "layout": 2
 },
 "players-jarred-vanderbilt": {
@@ -1336,6 +1607,12 @@
 "head": "Jaylen Wells rates -0.4, 165th of 325 rotation players",
 "layout": 2
 },
+"players-jaylin-sellers": {
+"day": "2026-12-15",
+"hash": "06f53e68e4",
+"head": "Jaylin Sellers has played 8 games for the Bulls this season",
+"layout": 2
+},
 "players-jaylin-williams": {
 "day": "2026-12-13",
 "hash": "0a9d1f7b78",
@@ -1376,6 +1653,12 @@
 "day": "2026-12-13",
 "hash": "05a2b3fda9",
 "head": "Jericho Sims is under contract with the Bucks through 2026-27",
+"layout": 2
+},
+"players-jett-howard": {
+"day": "2026-12-15",
+"hash": "3a5005d839",
+"head": "Jett Howard has played 8 games for the Mavericks this season",
 "layout": 2
 },
 "players-jevon-carter": {
@@ -1420,10 +1703,34 @@
 "head": "John Konchar is under contract with the Timberwolves through 2028-29",
 "layout": 2
 },
+"players-john-tonje": {
+"day": "2026-12-15",
+"hash": "214c5468e0",
+"head": "John Tonje has played 8 games for the Trail Blazers this season",
+"layout": 2
+},
+"players-john-ukomadu": {
+"day": "2026-12-15",
+"hash": "1f3f880bdc",
+"head": "John Ukomadu has played 1 game for the Wizards this season",
+"layout": 2
+},
+"players-johni-broome": {
+"day": "2026-12-15",
+"hash": "520798cf15",
+"head": "Johni Broome has played 4 games for the Timberwolves this season",
+"layout": 2
+},
 "players-johnny-furphy": {
 "day": "2026-12-13",
 "hash": "edcfad9a04",
 "head": "Johnny Furphy is under contract with the Pacers through 2027-28",
+"layout": 2
+},
+"players-jonas-aidoo": {
+"day": "2026-12-15",
+"hash": "a4ce9257e8",
+"head": "Jonas Aidoo has played 1 game for the Jazz this season",
 "layout": 2
 },
 "players-jonathan-isaac": {
@@ -1436,6 +1743,12 @@
 "day": "2026-12-13",
 "hash": "bbe6ca9bf0",
 "head": "Jonathan Kuminga rates 0.0, 135th of 325 rotation players",
+"layout": 2
+},
+"players-jonathan-mogbo": {
+"day": "2026-12-15",
+"hash": "9f06828eb2",
+"head": "Jonathan Mogbo has played 5 games for the Kings this season",
 "layout": 2
 },
 "players-jordan-clarkson": {
@@ -1486,6 +1799,12 @@
 "head": "Jose Alvarado rates -0.8, 195th of 325 rotation players",
 "layout": 2
 },
+"players-josh-dix": {
+"day": "2026-12-15",
+"hash": "18f71812ef",
+"head": "Josh Dix has played 11 games for the Thunder this season",
+"layout": 2
+},
 "players-josh-giddey": {
 "day": "2026-12-13",
 "hash": "048cfedff9",
@@ -1516,6 +1835,12 @@
 "head": "Josh Okogie rates -2.8, 315th of 325 rotation players",
 "layout": 2
 },
+"players-joshua-jefferson": {
+"day": "2026-12-15",
+"hash": "38bf234910",
+"head": "Joshua Jefferson has played 1 game for the Nets this season",
+"layout": 2
+},
 "players-jrue-holiday": {
 "day": "2026-12-13",
 "hash": "c4e4a8cd94",
@@ -1526,6 +1851,12 @@
 "day": "2026-12-13",
 "hash": "60a4046bdd",
 "head": "Julian Champagnie rates +0.4, 105th of 325 rotation players",
+"layout": 2
+},
+"players-julian-reese": {
+"day": "2026-12-15",
+"hash": "36b2686beb",
+"head": "Julian Reese has played 6 games for the Pelicans this season",
 "layout": 2
 },
 "players-julian-strawther": {
@@ -1556,6 +1887,12 @@
 "day": "2026-12-13",
 "hash": "1cfd588f37",
 "head": "Jusuf Nurkic is under contract with the Jazz through 2027-28",
+"layout": 2
+},
+"players-karim-lopez": {
+"day": "2026-12-15",
+"hash": "c821f8e49f",
+"head": "Karim Lopez has played 7 games for the Grizzlies this season",
 "layout": 2
 },
 "players-karl-anthony-towns": {
@@ -1630,6 +1967,12 @@
 "head": "Keon Ellis rates -1.7, 263rd of 325 rotation players",
 "layout": 2
 },
+"players-keshad-johnson": {
+"day": "2026-12-15",
+"hash": "7415fecebe",
+"head": "Keshad Johnson has played 3 games for the Heat this season",
+"layout": 2
+},
 "players-kevin-durant": {
 "day": "2026-12-13",
 "hash": "b9698e742f",
@@ -1660,6 +2003,12 @@
 "head": "Keyonte George rates -1.1, 227th of 325 rotation players",
 "layout": 2
 },
+"players-khalifa-diop": {
+"day": "2026-12-15",
+"hash": "9df9b4e7e6",
+"head": "Khalifa Diop has played 2 games for the Cavaliers this season",
+"layout": 2
+},
 "players-khaman-maluach": {
 "day": "2026-12-13",
 "hash": "e6f6a90366",
@@ -1682,6 +2031,24 @@
 "day": "2026-12-13",
 "hash": "a7de8e5648",
 "head": "Klay Thompson rates +0.6, 95th of 325 rotation players",
+"layout": 2
+},
+"players-koa-peat": {
+"day": "2026-12-15",
+"hash": "4fb0eb5aa0",
+"head": "Koa Peat has played 14 games for the Suns this season",
+"layout": 2
+},
+"players-kobe-brown": {
+"day": "2026-12-15",
+"hash": "a31c7a7b3d",
+"head": "Kobe Brown has played 9 games for the Pacers this season",
+"layout": 2
+},
+"players-kobe-bufkin": {
+"day": "2026-12-15",
+"hash": "3f25bb3555",
+"head": "Kobe Bufkin has played 1 game for the Jazz this season",
 "layout": 2
 },
 "players-kobe-sanders": {
@@ -1744,6 +2111,12 @@
 "head": "Kyshawn George rates -0.4, 162nd of 325 rotation players",
 "layout": 2
 },
+"players-labaron-philon-jr": {
+"day": "2026-12-15",
+"hash": "452924bfdf",
+"head": "Labaron Philon Jr. has played 20 games for the 76ers this season",
+"layout": 2
+},
 "players-lamelo-ball": {
 "day": "2026-12-13",
 "hash": "c51c84111e",
@@ -1766,6 +2139,12 @@
 "day": "2026-12-13",
 "hash": "2bb2d66661",
 "head": "Lauri Markkanen has the 8th costliest contract in the league for what he gives",
+"layout": 2
+},
+"players-lawson-lovering": {
+"day": "2026-12-15",
+"hash": "9eb54b1664",
+"head": "Lawson Lovering has played 7 games for the Grizzlies this season",
 "layout": 2
 },
 "players-leaky-black": {
@@ -1828,10 +2207,34 @@
 "head": "Luke Kornet rates -0.9, 215th of 325 rotation players",
 "layout": 2
 },
+"players-malachi-smith": {
+"day": "2026-12-15",
+"hash": "f2bbc52ec1",
+"head": "Malachi Smith has played 6 games for the Raptors this season",
+"layout": 2
+},
+"players-malevy-leons": {
+"day": "2026-12-15",
+"hash": "64f5d5050c",
+"head": "Malevy Leons has played 13 games for the Warriors this season",
+"layout": 2
+},
+"players-malik-dia": {
+"day": "2026-12-15",
+"hash": "affe0f0fa4",
+"head": "Malik Dia has played 2 games for the Pelicans this season",
+"layout": 2
+},
 "players-malik-monk": {
 "day": "2026-12-13",
 "hash": "1e5d3bdd66",
 "head": "Malik Monk rates -1.5, 253rd of 325 rotation players",
+"layout": 2
+},
+"players-maliq-brown": {
+"day": "2026-12-15",
+"hash": "bda1494160",
+"head": "Maliq Brown has played 2 games for the Spurs this season",
 "layout": 2
 },
 "players-marcus-sasser": {
@@ -2038,6 +2441,12 @@
 "head": "Nate Ament rates -2.8, 314th of 325 rotation players",
 "layout": 2
 },
+"players-nate-bittle": {
+"day": "2026-12-15",
+"hash": "8bdaf336f5",
+"head": "Nate Bittle has played 3 games for the Raptors this season",
+"layout": 2
+},
 "players-naz-reid": {
 "day": "2026-12-13",
 "hash": "e18794fd0e",
@@ -2054,6 +2463,12 @@
 "day": "2026-12-13",
 "hash": "a51998c74f",
 "head": "Nic Claxton rates 0.0, 132nd of 325 rotation players",
+"layout": 2
+},
+"players-nick-martinelli": {
+"day": "2026-12-15",
+"hash": "be1c7a5851",
+"head": "Nick Martinelli has played 6 games for the Clippers this season",
 "layout": 2
 },
 "players-nick-richards": {
@@ -2084,6 +2499,12 @@
 "day": "2026-12-13",
 "hash": "0f3255032c",
 "head": "Nikola Jovic rates +0.6, 94th of 325 rotation players",
+"layout": 2
+},
+"players-nikola-topic": {
+"day": "2026-12-15",
+"hash": "3678044084",
+"head": "Nikola Topic has played 5 games for the Thunder this season",
 "layout": 2
 },
 "players-nikola-vucevic": {
@@ -2122,6 +2543,12 @@
 "head": "Nolan Traore rates -0.9, 204th of 325 rotation players",
 "layout": 2
 },
+"players-norchad-omier": {
+"day": "2026-12-15",
+"hash": "9ca7aa27ec",
+"head": "Norchad Omier has played 10 games for the Cavaliers this season",
+"layout": 2
+},
 "players-norman-powell": {
 "day": "2026-12-13",
 "hash": "d4ce0d8e15",
@@ -2152,6 +2579,12 @@
 "head": "Onyeka Okongwu rates +1.1, 54th of 325 rotation players",
 "layout": 2
 },
+"players-oscar-tshiebwe": {
+"day": "2026-12-15",
+"hash": "9d46d4d86a",
+"head": "Oscar Tshiebwe has played 12 games for the Rockets this season",
+"layout": 2
+},
 "players-oso-ighodaro": {
 "day": "2026-12-13",
 "hash": "8603d17567",
@@ -2170,6 +2603,12 @@
 "head": "P.J. Washington rates 0.0, 137th of 325 rotation players",
 "layout": 2
 },
+"players-pacome-dadiet": {
+"day": "2026-12-15",
+"hash": "8878b2f7e9",
+"head": "Pacome Dadiet has played 12 games for the Knicks this season",
+"layout": 2
+},
 "players-paolo-banchero": {
 "day": "2026-12-13",
 "hash": "6a5b79f89a",
@@ -2186,6 +2625,12 @@
 "day": "2026-12-13",
 "hash": "96a7720fe4",
 "head": "Pat Connaughton is under contract with the Hornets through 2026-27",
+"layout": 2
+},
+"players-pat-spencer": {
+"day": "2026-12-15",
+"hash": "a604cbbc2d",
+"head": "Pat Spencer has played 7 games for the Suns this season",
 "layout": 2
 },
 "players-patrick-williams": {
@@ -2230,6 +2675,12 @@
 "head": "Peyton Watson rates -0.6, 179th of 325 rotation players",
 "layout": 2
 },
+"players-pj-hall": {
+"day": "2026-12-15",
+"hash": "3daf5ba6df",
+"head": "PJ Hall has played 2 games for the Hornets this season",
+"layout": 2
+},
 "players-precious-achiuwa": {
 "day": "2026-12-13",
 "hash": "4c905515a5",
@@ -2260,10 +2711,34 @@
 "head": "Rasheer Fleming is under contract with the Suns through 2028-29",
 "layout": 2
 },
+"players-rayan-rupert": {
+"day": "2026-12-15",
+"hash": "d695d92aa4",
+"head": "Rayan Rupert has played 5 games for the 76ers this season",
+"layout": 2
+},
+"players-rayj-dennis": {
+"day": "2026-12-15",
+"hash": "aa437e882a",
+"head": "RayJ Dennis has played 6 games for the Hawks this season",
+"layout": 2
+},
+"players-reece-beekman": {
+"day": "2026-12-15",
+"hash": "20e650f384",
+"head": "Reece Beekman has played 1 game for the Wizards this season",
+"layout": 2
+},
 "players-reed-sheppard": {
 "day": "2026-12-13",
 "hash": "d70aebe407",
 "head": "Reed Sheppard rates 0.0, 131st of 325 rotation players",
+"layout": 2
+},
+"players-riley-minix": {
+"day": "2026-12-15",
+"hash": "e193d01bef",
+"head": "Riley Minix has played 4 games for the Cavaliers this season",
 "layout": 2
 },
 "players-rj-barrett": {
@@ -2282,6 +2757,12 @@
 "day": "2026-12-13",
 "hash": "5769c12173",
 "head": "Robert Williams III rates +0.6, 92nd of 325 rotation players",
+"layout": 2
+},
+"players-rocco-zikarsky": {
+"day": "2026-12-15",
+"hash": "800488c152",
+"head": "Rocco Zikarsky has played 1 game for the Timberwolves this season",
 "layout": 2
 },
 "players-ron-harper-jr": {
@@ -2392,6 +2873,12 @@
 "head": "Scotty Pippen Jr. is under contract with the Grizzlies through 2027-28",
 "layout": 2
 },
+"players-sergio-de-larrea": {
+"day": "2026-12-15",
+"hash": "d88d58a54b",
+"head": "Sergio de Larrea has played 4 games for the Mavericks this season",
+"layout": 2
+},
 "players-shaedon-sharpe": {
 "day": "2026-12-13",
 "hash": "19afdc5e0d",
@@ -2458,6 +2945,12 @@
 "head": "T.J. McConnell rates +1.4, 43rd of 325 rotation players",
 "layout": 2
 },
+"players-tacko-fall": {
+"day": "2026-12-15",
+"hash": "0c41fe3627",
+"head": "Tacko Fall has played 11 games for the 76ers this season",
+"layout": 2
+},
 "players-taj-gibson": {
 "day": "2026-12-13",
 "hash": "9fea4204a0",
@@ -2468,6 +2961,12 @@
 "day": "2026-12-13",
 "hash": "92828d34df",
 "head": "Tari Eason rates +0.4, 102nd of 325 rotation players",
+"layout": 2
+},
+"players-tarris-reed-jr": {
+"day": "2026-12-15",
+"hash": "cfd83ba69d",
+"head": "Tarris Reed Jr. has played 16 games for the Spurs this season",
 "layout": 2
 },
 "players-taurean-prince": {
@@ -2512,10 +3011,28 @@
 "head": "Tim Hardaway Jr. rates -2.1, 294th of 325 rotation players",
 "layout": 2
 },
+"players-tobe-awaka": {
+"day": "2026-12-15",
+"hash": "e11cff52dd",
+"head": "Tobe Awaka has played 4 games for the Bulls this season",
+"layout": 2
+},
+"players-tobi-lawal": {
+"day": "2026-12-15",
+"hash": "46acb3b269",
+"head": "Tobi Lawal has played 8 games for the Mavericks this season",
+"layout": 2
+},
 "players-tobias-harris": {
 "day": "2026-12-13",
 "hash": "f1439c32c3",
 "head": "Tobias Harris is under contract with the Spurs through 2027-28",
+"layout": 2
+},
+"players-tolu-smith": {
+"day": "2026-12-15",
+"hash": "bebf702b44",
+"head": "Tolu Smith has played 15 games for the Pistons this season",
 "layout": 2
 },
 "players-tony-bradley": {
@@ -2540,6 +3057,12 @@
 "day": "2026-12-13",
 "hash": "0e9c7093a3",
 "head": "Trayce Jackson-Davis is under contract with the Raptors through 2026-27",
+"layout": 2
+},
+"players-tre-donaldson": {
+"day": "2026-12-15",
+"hash": "c97e8cda24",
+"head": "Tre Donaldson has played 3 games for the Heat this season",
 "layout": 2
 },
 "players-tre-johnson": {
@@ -2590,6 +3113,12 @@
 "head": "Tristan da Silva rates -0.3, 153rd of 325 rotation players",
 "layout": 2
 },
+"players-tristan-enaruna": {
+"day": "2026-12-15",
+"hash": "d139cc28ec",
+"head": "Tristan Enaruna has played 3 games for the Cavaliers this season",
+"layout": 2
+},
 "players-tristan-vukcevic": {
 "day": "2026-12-15",
 "hash": "2fe7596733",
@@ -2602,6 +3131,12 @@
 "head": "Ty Jerome rates +1.2, 53rd of 325 rotation players",
 "layout": 2
 },
+"players-tyler-bilodeau": {
+"day": "2026-12-15",
+"hash": "7a357adb11",
+"head": "Tyler Bilodeau has played 3 games for the Nets this season",
+"layout": 2
+},
 "players-tyler-herro": {
 "day": "2026-12-13",
 "hash": "e2b33d550c",
@@ -2612,6 +3147,12 @@
 "day": "2026-12-13",
 "hash": "9560f6f0f1",
 "head": "Tyler Kolek rates +1.2, 51st of 325 rotation players",
+"layout": 2
+},
+"players-tyler-nickel": {
+"day": "2026-12-15",
+"hash": "c2e6fef8b1",
+"head": "Tyler Nickel has played 3 games for the Knicks this season",
 "layout": 2
 },
 "players-tyrese-haliburton": {
@@ -2692,6 +3233,12 @@
 "head": "Will Riley rates -2.4, 304th of 325 rotation players",
 "layout": 2
 },
+"players-yang-hansen": {
+"day": "2026-12-15",
+"hash": "604e2005cf",
+"head": "Yang Hansen has played 11 games for the Trail Blazers this season",
+"layout": 2
+},
 "players-yanic-konan-niederhauser": {
 "day": "2026-12-13",
 "hash": "76dace6754",
@@ -2734,6 +3281,12 @@
 "head": "Zach LaVine rates -1.2, 232nd of 325 rotation players",
 "layout": 2
 },
+"players-zack-austin": {
+"day": "2026-12-15",
+"hash": "77f26f3a9d",
+"head": "Zack Austin has played 4 games for the Cavaliers this season",
+"layout": 2
+},
 "players-zeke-nnaji": {
 "day": "2026-12-13",
 "hash": "091e175d63",
@@ -2756,6 +3309,12 @@
 "day": "2026-12-13",
 "hash": "8d4166b31c",
 "head": "Zuby Ejiofor rates +0.7, 85th of 325 rotation players",
+"layout": 2
+},
+"players-zyon-pullin": {
+"day": "2026-12-15",
+"hash": "68a84493dd",
+"head": "Zyon Pullin has played 12 games for the Timberwolves this season",
 "layout": 2
 },
 "raptors": {
