@@ -41,6 +41,12 @@
 "head": "The Clippers are projected 27\u201355",
 "layout": 2
 },
+"compare": {
+"day": "2026-12-15",
+"hash": "57aee9fe81",
+"head": "Compare any two NBA players",
+"layout": 2
+},
 "contracts": {
 "day": "2026-12-13",
 "hash": "8926a386f8",
