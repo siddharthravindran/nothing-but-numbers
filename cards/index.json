@@ -18,15 +18,15 @@
 "layout": 2
 },
 "bulls": {
-"day": "2026-12-14",
-"hash": "8c85e1bf8a",
+"day": "2026-12-15",
+"hash": "14119b905c",
 "head": "The Bulls are projected 31\u201351",
 "layout": 2
 },
 "cavaliers": {
-"day": "2026-12-14",
-"hash": "0a6ea94a57",
-"head": "The Cavaliers are projected 39\u201343",
+"day": "2026-12-15",
+"hash": "09acc7cd88",
+"head": "The Cavaliers are projected 38\u201344",
 "layout": 2
 },
 "celtics": {
@@ -36,8 +36,8 @@
 "layout": 2
 },
 "clippers": {
-"day": "2026-12-14",
-"hash": "cae024d961",
+"day": "2026-12-15",
+"hash": "d7aff54bc7",
 "head": "The Clippers are projected 27\u201355",
 "layout": 2
 },
@@ -54,8 +54,8 @@
 "layout": 2
 },
 "hawks": {
-"day": "2026-12-14",
-"hash": "6c42316617",
+"day": "2026-12-15",
+"hash": "59d726addb",
 "head": "The Hawks are projected 45\u201337",
 "layout": 2
 },
@@ -66,14 +66,14 @@
 "layout": 2
 },
 "hornets": {
-"day": "2026-12-14",
-"hash": "e22fdcb1a8",
+"day": "2026-12-15",
+"hash": "92d78a7520",
 "head": "The Hornets are projected 31\u201351",
 "layout": 2
 },
 "index": {
-"day": "2026-12-14",
-"hash": "456936409d",
+"day": "2026-12-15",
+"hash": "f1bd4b8e9a",
 "head": "Wembanyama is running away with MVP",
 "layout": 2
 },
@@ -90,26 +90,26 @@
 "layout": 2
 },
 "knicks": {
-"day": "2026-12-14",
-"hash": "5229e0f19c",
+"day": "2026-12-15",
+"hash": "71e4949255",
 "head": "The Knicks are projected 47\u201335",
 "layout": 2
 },
 "lakers": {
-"day": "2026-12-14",
-"hash": "facf63e732",
+"day": "2026-12-15",
+"hash": "119f9a0ac0",
 "head": "The Lakers are projected 51\u201331",
 "layout": 2
 },
 "magic": {
-"day": "2026-12-14",
-"hash": "3f74166b43",
+"day": "2026-12-15",
+"hash": "dc446744ca",
 "head": "The Magic are projected 43\u201339",
 "layout": 2
 },
 "mavericks": {
-"day": "2026-12-14",
-"hash": "a61e72a18b",
+"day": "2026-12-15",
+"hash": "37b68c87ef",
 "head": "The Mavericks are projected 41\u201341",
 "layout": 2
 },
@@ -126,9 +126,9 @@
 "layout": 2
 },
 "nuggets": {
-"day": "2026-12-14",
-"hash": "de97a36a17",
-"head": "The Nuggets are projected 43\u201339",
+"day": "2026-12-15",
+"hash": "af0328c3e3",
+"head": "The Nuggets are projected 45\u201337",
 "layout": 2
 },
 "pacers": {
@@ -144,8 +144,8 @@
 "layout": 2
 },
 "pistons": {
-"day": "2026-12-14",
-"hash": "2c5f32a42a",
+"day": "2026-12-15",
+"hash": "468c736bfc",
 "head": "The Pistons are projected 53\u201329",
 "layout": 2
 },
@@ -2747,38 +2747,38 @@
 "layout": 2
 },
 "rockets": {
-"day": "2026-12-14",
-"hash": "f47b7fc41b",
+"day": "2026-12-15",
+"hash": "28c620051a",
 "head": "The Rockets are projected 54\u201328",
 "layout": 2
 },
 "skills": {
-"day": "2026-12-14",
-"hash": "65ed4cc3ea",
+"day": "2026-12-15",
+"hash": "bff7a07dac",
 "head": "Who's best at what in the NBA",
 "layout": 2
 },
 "skills-catch-and-shoot": {
-"day": "2026-12-14",
-"hash": "cf2f7566e0",
-"head": "Silva is the NBA's best catch-and-shoot shooter this season",
+"day": "2026-12-15",
+"hash": "d5ed2c8076",
+"head": "Curry is the NBA's best catch-and-shoot shooter this season",
 "layout": 2
 },
 "skills-cutting": {
-"day": "2026-12-14",
-"hash": "d18b3c27f1",
-"head": "Thompson is the NBA's best cutter this season",
+"day": "2026-12-15",
+"hash": "1109a659d2",
+"head": "Allen is the NBA's best cutter this season",
 "layout": 2
 },
 "skills-drives": {
-"day": "2026-12-14",
-"hash": "eb072ce6d4",
+"day": "2026-12-15",
+"hash": "820bcbcf04",
 "head": "Mitchell is the NBA's best driver this season",
 "layout": 2
 },
 "skills-isolation": {
-"day": "2026-12-14",
-"hash": "2f53567858",
+"day": "2026-12-15",
+"hash": "5c810f8e71",
 "head": "Harden is the NBA's best isolation scorer this season",
 "layout": 2
 },
@@ -2789,44 +2789,44 @@
 "layout": 2
 },
 "skills-pick-and-roll": {
-"day": "2026-12-14",
-"hash": "83b60d0eed",
-"head": "Jerome is the NBA's best pick-and-roll ball handler this season",
+"day": "2026-12-15",
+"hash": "c45857dcac",
+"head": "Murray is the NBA's best pick-and-roll ball handler this season",
 "layout": 2
 },
 "skills-post-ups": {
-"day": "2026-12-14",
-"hash": "5509f39d5f",
+"day": "2026-12-15",
+"hash": "841fa80ecf",
 "head": "Adebayo is the NBA's best post scorer this season",
 "layout": 2
 },
 "skills-pull-up": {
-"day": "2026-12-14",
-"hash": "e56791ba77",
-"head": "Murray is the NBA's best pull-up shooter this season",
+"day": "2026-12-15",
+"hash": "da330c960f",
+"head": "Spencer is the NBA's best pull-up shooter this season",
 "layout": 2
 },
 "skills-rim-protection": {
-"day": "2026-12-14",
-"hash": "011658c5da",
-"head": "Turner is the NBA's best rim protector this season",
+"day": "2026-12-15",
+"hash": "8919888a43",
+"head": "Kessler is the NBA's best rim protector this season",
 "layout": 2
 },
 "skills-roll-man": {
-"day": "2026-12-14",
-"hash": "151ec2b2b1",
+"day": "2026-12-15",
+"hash": "badfa434a8",
 "head": "Stewart is the NBA's best pick-and-roll roll man this season",
 "layout": 2
 },
 "skills-transition": {
-"day": "2026-12-14",
-"hash": "abb1c1100e",
-"head": "Robinson is the NBA's best transition scorer this season",
+"day": "2026-12-15",
+"hash": "84a2a53f6b",
+"head": "Grimes is the NBA's best transition scorer this season",
 "layout": 2
 },
 "spurs": {
-"day": "2026-12-14",
-"hash": "a02829c4ff",
+"day": "2026-12-15",
+"hash": "e48bb5855d",
 "head": "The Spurs are projected 61\u201321",
 "layout": 2
 },
@@ -2843,14 +2843,14 @@
 "layout": 2
 },
 "thunder": {
-"day": "2026-12-14",
-"hash": "9b9f22f983",
-"head": "The Thunder are projected 48\u201334",
+"day": "2026-12-15",
+"hash": "05387fee79",
+"head": "The Thunder are projected 47\u201335",
 "layout": 2
 },
 "timberwolves": {
-"day": "2026-12-14",
-"hash": "c686c4b380",
+"day": "2026-12-15",
+"hash": "b116b744a4",
 "head": "The Timberwolves are projected 53\u201329",
 "layout": 2
 },
@@ -2861,14 +2861,14 @@
 "layout": 2
 },
 "trail-blazers": {
-"day": "2026-12-14",
-"hash": "4e3fd1b8ee",
-"head": "The Trail Blazers are projected 49\u201333",
+"day": "2026-12-15",
+"hash": "11371ec138",
+"head": "The Trail Blazers are projected 48\u201334",
 "layout": 2
 },
 "warriors": {
-"day": "2026-12-14",
-"hash": "9898630d7e",
+"day": "2026-12-15",
+"hash": "f0213ef742",
 "head": "The Warriors are projected 43\u201339",
 "layout": 2
 },
