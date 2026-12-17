@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Pick two or three teams and what each sends. Every contract and pick is valued the way the contracts page values it, and the wins move with the players.">
+<meta name="description" content="Pick two or three teams and what each sends. Every contract and pick is valued from today on: what it&#x27;s worth minus what&#x27;s owed, and the wins move with the players.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nothing But Numbers">
 <meta property="og:title" content="Build a trade">
-<meta property="og:description" content="Pick two or three teams and what each sends. Every contract and pick is valued the way the contracts page values it, and the wins move with the players.">
+<meta property="og:description" content="Pick two or three teams and what each sends. Every contract and pick is valued from today on: what it&#x27;s worth minus what&#x27;s owed, and the wins move with the players.">
 <meta property="og:url" content="https://nothingbutnumbers.net/trade.html">
 <meta property="og:image" content="https://nothingbutnumbers.net/cards/trade.jpg?v=6e50340763">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Build a trade">
-<meta name="twitter:description" content="Pick two or three teams and what each sends. Every contract and pick is valued the way the contracts page values it, and the wins move with the players.">
+<meta name="twitter:description" content="Pick two or three teams and what each sends. Every contract and pick is valued from today on: what it&#x27;s worth minus what&#x27;s owed, and the wins move with the players.">
 <meta name="twitter:image" content="https://nothingbutnumbers.net/cards/trade.jpg?v=6e50340763">
 <title>NBA Trade Machine 2026-27: Salary Cap Checker · Nothing But Numbers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,6 +23,8 @@
 body{margin:0;background:#0C0D10}
 a{color:#A3A8B2;text-decoration:none}a:hover{color:#EEF0F3}
 a.plink{color:inherit;text-decoration:underline;text-decoration-color:rgba(163,168,178,.35);text-underline-offset:3px}a.plink:hover{text-decoration-color:currentColor}
+@media (min-width:900px){html{scroll-padding-top:64px}.page{overflow:clip !important}.wrap>nav{position:sticky;top:0;z-index:25;padding:12px 0;margin:-12px 0}
+.wrap>nav::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:rgba(12,13,16,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:-1}}
 .num{font-family:'JetBrains Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .page{font-family:Inter,system-ui,sans-serif;color:#EEF0F3;background:#0C0D10;padding:40px 24px 64px;box-sizing:border-box}
 .wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
@@ -181,7 +183,7 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
 <header class="hero" style="display: flex; flex-direction: column; gap: 14px">
 <div style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #7C828D">Trade machine · 2026-27 · games through Dec 15</div>
 <h1>Build a trade</h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 720px; color: #A3A8B2">Pick two or three teams and what each sends. Every contract and pick is valued the way the contracts page values it, and the wins move with the players.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 720px; color: #A3A8B2">Pick two or three teams and what each sends. Every contract and pick is valued from today on: what it&#x27;s worth minus what&#x27;s owed, and the wins move with the players.</p>
 </header>
 <section id="top-verdict" style="display: flex; flex-direction: column; gap: 12px; border-top: 0; padding-top: 0">
 <div style="display: flex; flex-direction: column; gap: 3px"><h2>The verdict</h2><div class="sub">Value is what he’s worth minus what he’s owed, from today on. The contracts page counts the whole season, so its numbers differ</div></div>
@@ -638,10 +640,10 @@ function calc() {
 <div class="kv"><span>Value in / out</span><b class="num">${fmt(sum(x.get, "val"), 1)} / ${fmt(sum(x.give, "val"), 1)}</b></div>
 <div class="kv"><span>Salary in / out</span><b class="num">${two(x.inn, x.out, " / ")}</b></div>
 <div class="kv"><span>CBA check</span><b style="color:${x.ok ? "#34D399" : "#F6AD55"}">${x.ok ? "works" : "doesn’t work"}</b></div>
-<div class="kv"><span>Payroll after</span><b class="num">${fmt(payroll(x.t) - x.out + x.inn)} <span style="color:#7C828D;font-weight:400">${tier(payroll(x.t) - x.out + x.inn, apAfter(x))}</span></b></div>
+<div class="kv"><span>Payroll after</span><b class="num">$${(payroll(x.t) - x.out + x.inn).toFixed(1)}M <span style="color:#7C828D;font-weight:400">${tier(payroll(x.t) - x.out + x.inn, apAfter(x))}</span></b></div>
 ${apAfter(x) - payroll(x.t) + x.out - x.inn > 0.05 ? `<div class="kv"><span>For the aprons</span><b class="num">$${apAfter(x).toFixed(1)}M <span style="color:#7C828D;font-weight:400">with bonuses that count</span></b></div>` : ""}
 ${C.hard[x.t] ? `<div class="kv"><span>Hard cap</span><b class="num">${fmt(C.hard[x.t] === "second" ? C.apron2 : C.apron1)} <span style="color:#7C828D;font-weight:400">can’t go over the ${C.hard[x.t] === "second" ? "2nd" : "1st"} apron this season</span></b></div>` : ""}
-<div class="kv"><span>Projected wins</span><b class="num">${Math.floor(x.T.proj + 0.5)} → ${Math.floor(x.after + 0.5)} (${x.dw >= 0 ? "+" : "−"}${Math.abs(x.dw).toFixed(1)})</b></div>${buyout(x)}${notes(x)}</div>`;
+<div class="kv"><span>Projected wins</span><b class="num">${x.T.proj.toFixed(1)} → ${x.after.toFixed(1)} (${x.dw >= 0 ? "+" : "−"}${Math.abs(x.dw).toFixed(1)})</b></div>${buyout(x)}${notes(x)}</div>`;
   res.innerHTML = sides.map(card).join("");
   res.querySelectorAll(".rm").forEach(el => el.onclick = () => { sel[el.dataset.s].delete(el.dataset.k); touched = el.dataset.k; drawAll(); calc(); });
   $("sticky-text").innerHTML = bad.length ? `<span style="color:#F6AD55">Doesn’t work under the CBA</span>` : three && by >= 5 ? `<span style="font-size:16px">${rank.map(x => `${x.T.name} <b>${fmt(x.net, 1)}</b>`).join(", ")}</span>` : $("verdict").innerHTML;   // the reason is long: on a phone it filled the screen
@@ -652,6 +654,25 @@ ${C.hard[x.t] ? `<div class="kv"><span>Hard cap</span><b class="num">${fmt(C.har
 // Save image: the trade on screen as a picture (trade_image.js). A phone gets its share sheet, which can save or post it; a computer downloads it.
 
 const TEAM_INK = {"ATL": ["#E03A3E", "#C1D32F"], "BOS": ["#007A33", "#FFFFFF"], "BKN": ["#E5E5E5", "#707271"], "CHA": ["#00788C", "#A1A1A4"], "CHI": ["#CE1141", "#E5E5E5"], "CLE": ["#FDBB30", "#860038"], "DAL": ["#0064B1", "#B8C4CA"], "DEN": ["#FEC524", "#1D428A"], "DET": ["#C8102E", "#1D42BA"], "GSW": ["#1D428A", "#FFC72C"], "HOU": ["#CE1141", "#C4CED4"], "IND": ["#FDBB30", "#1D4F91"], "LAC": ["#C8102E", "#1D428A"], "LAL": ["#FDB927", "#552583"], "MEM": ["#5D76A9", "#F5B112"], "MIA": ["#98002E", "#F9A01B"], "MIL": ["#EEE1C6", "#00471B"], "MIN": ["#78BE20", "#236192"], "NOP": ["#0C2340", "#B4975A"], "NYK": ["#F58426", "#006BB6"], "OKC": ["#007AC1", "#EF3B24"], "ORL": ["#0077C0", "#C4CED4"], "PHI": ["#006BB6", "#ED174C"], "PHX": ["#E56020", "#5B3A9E"], "POR": ["#E03A3E", "#E5E5E5"], "SAC": ["#7A4CB0", "#63727A"], "SAS": ["#C4CED4", "#707271"], "TOR": ["#CE1141", "#A1A1A4"], "UTA": ["#753BBD", "#E5E5E5"], "WAS": ["#E31837", "#1D4F91"]};
+// Save image: a phone gets its share sheet, which can save or post the picture; a computer downloads it. Returns false if the visitor backed out.
+async function saveCanvas(cv, name) {
+  const blob = await new Promise(r => cv.toBlob(r, "image/png")), f = new File([blob], name, {type: "image/png"});
+  if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({files: [f]})) {
+    try { await navigator.share({files: [f]}); return false; } catch (e) { if (e.name === "AbortError") return false; }
+  }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  return true;
+}
+async function saveButton(b, what, make) {           // make: returns [canvas, file name]
+  const label = b.dataset.label || (b.dataset.label = b.textContent), say = m => { b.textContent = m; setTimeout(() => b.textContent = label, 2000); };
+  if (window.goatcounter && goatcounter.count) goatcounter.count({path: "share/" + what + "-image", title: "share/" + what + "-image", event: true});
+  try {
+    await Promise.all(["700 40px Inter", "600 40px Inter", "400 40px Inter", '500 40px "JetBrains Mono"'].map(f => document.fonts.load(f, "Aņģćč$→▲")));
+    if (await saveCanvas(...make())) say("Image saved");
+  } catch (e) { say("Couldn’t make the image"); }
+}
+
 // The trade as a picture to save or share, drawn in the browser from what the trade page shows.
 // t: {head, sub, sides: [{name, c1, c2, net, netText, wins, pay, items: [{name, note, val}]}], ok, legal, through}
 // 1080 wide; text shrinks a little to fit 4:5 (the tallest a phone feed shows uncropped), and a bigger trade runs taller.
@@ -743,10 +764,10 @@ function tradeHead(sides, ok, money) {
   const rank = [...sides].sort((a, b) => b.net - a.net), w = rank[0], by = Math.max(...sides.map(x => Math.abs(x.net))), up = sides.filter(x => x.dw >= 0.5);
   if (sides.length > 2) return by < 5 ? "A three-team trade that’s about even" : `The ${w.name} gain the most in this three-team trade`;
   const l = rank[1];
-  if (by < 5) return up.length === 2 ? "An even trade that makes both teams better" : up.length ? `Even on value, but the ${up[0].name} get better this season` : "An even trade that makes neither team better";
+  if (by < 5) return up.length === 2 ? "An even trade that makes both teams better" : up.length ? `Even on value, but the ${up[0].name} get better now` : "An even trade that makes neither team better";
   if (w.dw >= 0.5) return `The ${w.name} win this trade by ${money(by)} of value`;
-  if (l.dw >= 0.5) return `The ${w.name} win on value, but the ${l.name} get better this season`;
-  return w.dw <= -0.5 ? `The ${w.name} win the trade, but it makes them worse this season` : `The ${w.name} win the trade, but it doesn’t make them better`;
+  if (l.dw >= 0.5) return `The ${w.name} win on value, but the ${l.name} get better now`;
+  return w.dw <= -0.5 ? `The ${w.name} win the trade, but it makes them worse now` : `The ${w.name} win the trade, but it doesn’t make them better`;
 }
 // "Warriors' 2027 1st, top-14 protected (53% it conveys; otherwise nothing)" -> the pick, and the rest as its small print
 function splitPick(n) {
@@ -756,8 +777,7 @@ function splitPick(n) {
   return [cap(n.slice(0, j)), cap(/^\([^()]*\)$/.test(rest) ? rest.slice(1, -1) : rest)];
 }
 
-async function tradeCanvas() {
-  await Promise.all(["700 40px Inter", "600 40px Inter", "400 40px Inter", '500 40px "JetBrains Mono"'].map(f => document.fonts.load(f, "Aņģ$→")));
+function tradeCanvas() {
   const {sides, ok, three} = LAST, inks = teamInks(sides.map(x => TEAM_INK[x.t] || ["#6EA8FF", "#EEF0F3"]));
   const from = (x, g) => { const o = sides.find(y => y.give.some(q => q.name === g.name && q.p === g.p)); return three && o ? "from the " + o.T.name : ""; };
   return tradeImage({
@@ -770,20 +790,7 @@ async function tradeCanvas() {
       })})),
     ok, legal: ok ? "Passes our salary cap check" : sides.filter(x => x.why.length).map(x => `The ${x.T.name} ${x.why[0]}`)[0], through: "Games through Dec 15"});
 }
-$("saveimg").onclick = async () => {
-  if (!LAST) return;
-  const b = $("saveimg"), say = m => { b.textContent = m; setTimeout(() => b.textContent = "Save image", 2000); };
-  if (window.goatcounter && goatcounter.count) goatcounter.count({path: "share/trade-image", title: "share/trade-image", event: true});
-  try {
-    const file = LAST.sides.map(x => x.T.name.toLowerCase().replace(/ /g, "-")).join("-") + "-trade.png", cv = await tradeCanvas();
-    const blob = await new Promise(r => cv.toBlob(r, "image/png")), f = new File([blob], file, {type: "image/png"});
-    if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({files: [f]})) {
-      try { await navigator.share({files: [f]}); return; } catch (e) { if (e.name === "AbortError") return; }
-    }
-    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 10000); say("Image saved");
-  } catch (e) { say("Couldn’t make the image"); }
-};
+$("saveimg").onclick = () => { if (LAST) saveButton($("saveimg"), "trade", () => [tradeCanvas(), LAST.sides.map(x => x.T.name.toLowerCase().replace(/ /g, "-")).join("-") + "-trade.png"]); };
 // The trade lives in the address (?a=GSW&b=ORL&ga=...&gb=..., and c, gc with a third team), so a link reopens it. Players by name and picks by
 // their label, not by position in today's lists, so a link still works after the lists change; anything no longer
 // on that team is dropped. A pick: "K:label~protected~fallback~fallback~the first fallback's protection"; a swap: "S:label~protected".

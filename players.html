@@ -23,6 +23,8 @@
 body{margin:0;background:#0C0D10}
 a{color:#A3A8B2;text-decoration:none}a:hover{color:#EEF0F3}
 a.plink{color:inherit;text-decoration:underline;text-decoration-color:rgba(163,168,178,.35);text-underline-offset:3px}a.plink:hover{text-decoration-color:currentColor}
+@media (min-width:900px){html{scroll-padding-top:64px}.page{overflow:clip !important}.wrap>nav{position:sticky;top:0;z-index:25;padding:12px 0;margin:-12px 0}
+.wrap>nav::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:rgba(12,13,16,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:-1}}
 .num{font-family:'JetBrains Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .page{font-family:Inter,system-ui,sans-serif;color:#EEF0F3;background:#0C0D10;padding:40px 24px 64px;box-sizing:border-box}
 .wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
@@ -184,7 +186,7 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
 times his minutes. A great 22 minutes a night counts for less than a good 35, and a player who has been hurt is judged on the
 games he played.</p>
 <p><span style="color: #EEF0F3">Rating.</span> Points per 100 possessions the player adds over an average player, from a model
-trained to match LEBRON, a published impact metric, using box score, tracking, hustle and on/off stats. Off and Def split it
+trained to match LEBRON, a published impact metric, on this season so far (a team page's "Proj. rating" is what we expect from here), using box score, tracking, hustle and on/off stats. Off and Def split it
 into the two ends. It's this site's player model: the standings projection, the contract values and the award models all
 start from it.</p>
 <p><span style="color: #EEF0F3">Wins.</span> Wins added so far, so games missed do count here.</p>

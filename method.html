@@ -23,6 +23,8 @@
 body{margin:0;background:#0C0D10}
 a{color:#A3A8B2;text-decoration:none}a:hover{color:#EEF0F3}
 a.plink{color:inherit;text-decoration:underline;text-decoration-color:rgba(163,168,178,.35);text-underline-offset:3px}a.plink:hover{text-decoration-color:currentColor}
+@media (min-width:900px){html{scroll-padding-top:64px}.page{overflow:clip !important}.wrap>nav{position:sticky;top:0;z-index:25;padding:12px 0;margin:-12px 0}
+.wrap>nav::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:rgba(12,13,16,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:-1}}
 .num{font-family:'JetBrains Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .page{font-family:Inter,system-ui,sans-serif;color:#EEF0F3;background:#0C0D10;padding:40px 24px 64px;box-sizing:border-box}
 .wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
@@ -320,6 +322,8 @@ wins move with the players.</p>
 apron can't take back more than they send), the hard cap a team takes on by using certain exceptions, the second apron's limits (no combining salaries,
 and its future first frozen), and the Stepien rule (no team without a first-round pick in two drafts in a row). It
 doesn't model trade exceptions, cap holds, sign-and-trades or no-trade clauses.</p>
+<p class="prose"><b>Payroll</b> is this season's salaries, money owed to waived players included; the cap and the tax go by it. The
+aprons and hard caps also count bonuses a player isn't expected to earn, so a team's number for the aprons can be higher.</p>
 <p><span style="color: #EEF0F3">Priced the way it would have been at the time, 348 real trades from 2020 to 2026 came out even
 on average: no lean toward either side.</span> But a single verdict is typically off by about $20M, so read close
 calls as close. It values picks above what teams pay for them, by about $9M in a pick-heavy deal.</p>
