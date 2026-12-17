@@ -12,26 +12,26 @@
 "layout": 2
 },
 "bucks": {
-"day": "2026-12-14",
-"hash": "cf089540c6",
+"day": "2026-12-15",
+"hash": "78ceaae059",
 "head": "The Bucks are projected 23\u201359",
 "layout": 2
 },
 "bulls": {
 "day": "2026-12-15",
-"hash": "8c85e1bf8a",
+"hash": "14119b905c",
 "head": "The Bulls are projected 31\u201351",
 "layout": 2
 },
 "cavaliers": {
 "day": "2026-12-15",
-"hash": "a61753bb53",
+"hash": "ecb0ee8f73",
 "head": "The Cavaliers are projected 39\u201343",
 "layout": 2
 },
 "celtics": {
 "day": "2026-12-15",
-"hash": "80f5569d0f",
+"hash": "7daf91cd11",
 "head": "The Celtics are projected 58\u201324",
 "layout": 2
 },
@@ -55,7 +55,7 @@
 },
 "grizzlies": {
 "day": "2026-12-15",
-"hash": "8a7e620b87",
+"hash": "fa5f82ebc1",
 "head": "The Grizzlies are projected 47\u201335",
 "layout": 2
 },
@@ -66,8 +66,8 @@
 "layout": 2
 },
 "heat": {
-"day": "2026-12-14",
-"hash": "140e9f5942",
+"day": "2026-12-15",
+"hash": "9accbbaf68",
 "head": "The Heat are projected 47\u201335",
 "layout": 2
 },
@@ -97,7 +97,7 @@
 },
 "knicks": {
 "day": "2026-12-15",
-"hash": "5229e0f19c",
+"hash": "71e4949255",
 "head": "The Knicks are projected 47\u201335",
 "layout": 2
 },
@@ -109,19 +109,19 @@
 },
 "lineups": {
 "day": "2026-12-15",
-"hash": "ad98ddb1b5",
+"hash": "8ba4acddbc",
 "head": "Wembanyama and Harper top the NBA\u2019s pairs",
 "layout": 2
 },
 "magic": {
 "day": "2026-12-15",
-"hash": "d78d4de20f",
+"hash": "5b0819cc61",
 "head": "The Magic are projected 42\u201340",
 "layout": 2
 },
 "mavericks": {
 "day": "2026-12-15",
-"hash": "37b68c87ef",
+"hash": "d6d7dc4a0e",
 "head": "The Mavericks are projected 41\u201341",
 "layout": 2
 },
@@ -145,7 +145,7 @@
 },
 "pacers": {
 "day": "2026-12-15",
-"hash": "b100c922f9",
+"hash": "20a9080559",
 "head": "The Pacers are projected 38\u201344",
 "layout": 2
 },
@@ -163,7 +163,7 @@
 },
 "players": {
 "day": "2026-12-15",
-"hash": "cc4101f32e",
+"hash": "5ec2ddb3c2",
 "head": "Wembanyama has been the best player this season",
 "layout": 2
 },
@@ -3319,25 +3319,25 @@
 },
 "raptors": {
 "day": "2026-12-15",
-"hash": "8af54cb031",
-"head": "The Raptors are projected 43\u201339",
+"hash": "d52dc61e41",
+"head": "The Raptors are projected 42\u201340",
 "layout": 2
 },
 "rockets": {
 "day": "2026-12-15",
-"hash": "5b316107ea",
+"hash": "190df5285b",
 "head": "The Rockets are projected 55\u201327",
 "layout": 2
 },
 "skills": {
 "day": "2026-12-15",
-"hash": "bff7a07dac",
+"hash": "d5e477bee7",
 "head": "Who's best at what in the NBA",
 "layout": 2
 },
 "skills-catch-and-shoot": {
 "day": "2026-12-15",
-"hash": "d5ed2c8076",
+"hash": "ca99f47625",
 "head": "Curry is the NBA's best catch-and-shoot shooter this season",
 "layout": 2
 },
@@ -3403,8 +3403,8 @@
 },
 "spurs": {
 "day": "2026-12-15",
-"hash": "2d64b5243d",
-"head": "The Spurs are projected 61\u201321",
+"hash": "c9f3dd115c",
+"head": "The Spurs are projected 62\u201320",
 "layout": 2
 },
 "standings": {
@@ -3439,7 +3439,7 @@
 },
 "trail-blazers": {
 "day": "2026-12-15",
-"hash": "a2a242ae00",
+"hash": "11371ec138",
 "head": "The Trail Blazers are projected 48\u201334",
 "layout": 2
 },
@@ -3450,9 +3450,9 @@
 "layout": 2
 },
 "wizards": {
-"day": "2026-12-14",
-"hash": "6aebff51c1",
-"head": "The Wizards are projected 29\u201353",
+"day": "2026-12-15",
+"hash": "c426265935",
+"head": "The Wizards are projected 30\u201352",
 "layout": 2
 }
 }
