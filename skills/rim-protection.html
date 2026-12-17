@@ -176,7 +176,7 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
 <div style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #7C828D">Skill rankings · Rim protection · games through Dec 15</div>
 <h1>Kessler is the NBA&#x27;s best rim protector this season</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 720px; color: #A3A8B2">Walker Kessler leads at +1.37 points a game, ahead of Victor Wembanyama (+1.36). Points saved at the rim a game: shots at the rim with him the nearest defender, made less often than against an average defender.</p>
-<div><button type="button" class="share-btn" data-from="h1" style="cursor: pointer; font: inherit; font-size: 13px; color: #EEF0F3; background: transparent; border: 1px solid #23262D; border-radius: 999px; padding: 5px 12px; white-space: nowrap">↗ Share</button></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="share-btn" data-from="h1" style="cursor: pointer; font: inherit; font-size: 13px; color: #EEF0F3; background: transparent; border: 1px solid #23262D; border-radius: 999px; padding: 5px 12px; white-space: nowrap">↗ Share</button><button type="button" id="savetop" style="cursor: pointer; font: inherit; font-size: 13px; color: #EEF0F3; background: transparent; border: 1px solid #23262D; border-radius: 999px; padding: 5px 12px; white-space: nowrap">Save image</button></div>
 </header>
 <form class="signup-bar" action="https://buttondown.com/api/emails/embed-subscribe/nothingbutnumbers" method="post" target="_blank" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0; border: 1px solid #23262D; border-radius: 10px; padding: 10px 12px 10px 16px; max-width: 720px"><span style="flex: 1 1 220px; font-size: 14px; color: #A3A8B2"><b style="color: #EEF0F3; font-weight: 600">Who moved in every award race, in one weekly email.</b> Plus the standings and the trades. Free, unsubscribe anytime.</span><span style="display: flex; gap: 8px; flex: 1 1 300px"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email" style="flex: 1 1 auto; min-width: 0; background: #0C0D10; border: 1px solid #23262D; border-radius: 6px; color: #EEF0F3; padding: 8px 10px; font: inherit; font-size: 14px"><input type="hidden" name="embed" value="1"><button type="submit" style="background: #EEF0F3; color: #0C0D10; border: 0; border-radius: 6px; padding: 8px 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap">Get the email</button></span></form>
 <nav class="skillnav" aria-label="Skills"><a href="../skills.html">All skills</a><a href="../skills/rim-protection.html" class="on">Rim protection</a><a href="../skills/offensive-rebounding.html">Offensive rebounding</a><a href="../skills/transition.html">Transition scoring</a><a href="../skills/catch-and-shoot.html">Catch-and-shoot threes</a><a href="../skills/pull-up.html">Pull-up shooting</a><a href="../skills/drives.html">Driving</a><a href="../skills/isolation.html">Isolation scoring</a><a href="../skills/pick-and-roll.html">Pick-and-roll ball handler</a><a href="../skills/roll-man.html">Pick-and-roll roll man</a><a href="../skills/post-ups.html">Post scoring</a><a href="../skills/cutting.html">Cutting</a></nav>
@@ -188,7 +188,63 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
 <div class="signup" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; border-top: 1px solid #23262D; padding: 20px 0 4px; font-size: 14px; color: #A3A8B2"><span style="flex: 1 1 280px">The NBA week in your inbox: who moved in every award race, which teams' projections rose and fell, and the trades. Once a week, free.</span><div style="flex: 1 1 340px"><form action="https://buttondown.com/api/emails/embed-subscribe/nothingbutnumbers" method="post" target="_blank" style="display: flex; gap: 8px; flex-wrap: wrap; margin: 0"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email" style="flex: 1 1 220px; min-width: 0; background: #0C0D10; border: 1px solid #23262D; border-radius: 6px; color: #EEF0F3; padding: 10px 12px; font: inherit; font-size: 14px"><input type="hidden" name="embed" value="1"><button type="submit" style="background: #EEF0F3; color: #0C0D10; border: 0; border-radius: 6px; padding: 10px 16px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Get the email</button></form><div style="font-size: 12px; color: #7C828D; margin-top: 6px">One email a week. Unsubscribe anytime; your address is used for nothing else.</div></div></div>
 <footer style="font-size: 12px; color: #7C828D; line-height: 1.6; border-top: 1px solid #23262D; padding-top: 20px">Tracking and play-type stats from NBA.com. Games through Dec 15.<div class="foot-links" style="display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 14px; padding-top: 12px; border-top: 1px solid #23262D; font-size: 13px"><a href="../method.html#m-skills" style="color: #A3A8B2; text-decoration: underline">How it works</a><a href="../about.html" style="color: #A3A8B2; text-decoration: underline">About this site</a></div></footer>
 </div></div>
-<script>
+<script>// Save image: a phone gets its share sheet, which can save or post the picture; a computer downloads it. Returns false if the visitor backed out.
+async function saveCanvas(cv, name) {
+  const blob = await new Promise(r => cv.toBlob(r, "image/png")), f = new File([blob], name, {type: "image/png"});
+  if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({files: [f]})) {
+    try { await navigator.share({files: [f]}); return false; } catch (e) { if (e.name === "AbortError") return false; }
+  }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  return true;
+}
+async function saveButton(b, what, make) {           // make: returns [canvas, file name]
+  const label = b.dataset.label || (b.dataset.label = b.textContent), say = m => { b.textContent = m; setTimeout(() => b.textContent = label, 2000); };
+  if (window.goatcounter && goatcounter.count) goatcounter.count({path: "share/" + what + "-image", title: "share/" + what + "-image", event: true});
+  try {
+    await Promise.all(["700 40px Inter", "600 40px Inter", "400 40px Inter", '500 40px "JetBrains Mono"'].map(f => document.fonts.load(f, "Aņģćč$→▲")));
+    if (await saveCanvas(...make())) say("Image saved");
+  } catch (e) { say("Couldn’t make the image"); }
+}
+// A top-10 list as a picture to save or share, drawn in the browser from what the page shows.
+// flat: no bars, when a longer one would mislead (offense and defense). t: {race, head, sub, accent, through, unit, cols: [head, ...], rows: [{name, team, v, val, more: [text, ...]}]}
+function topImage(t) {
+  const W = 1080, H = 1350, M = 64, BG = "#0C0D10", LINE = "#23262D", INK = "#EEF0F3", MUTED = "#A3A8B2", DIM = "#7C828D", A = t.accent;
+  const cv = document.createElement("canvas"), x = cv.getContext("2d"); cv.width = W; cv.height = H;
+  const font = (w, s, mono) => { x.font = `${w} ${s}px ${mono ? '"JetBrains Mono", monospace' : 'Inter, system-ui, sans-serif'}`; };
+  const wrap = (s, w) => { const out = []; let cur = ""; for (const q of s.split(" ")) { const n = cur ? cur + " " + q : q; if (cur && x.measureText(n).width > w) { out.push(cur); cur = q; } else cur = n; } return cur ? out.concat(cur) : out; };
+  const put = (s, px, py, col, al) => { x.fillStyle = col; x.textAlign = al || "left"; x.fillText(s, px, py); return x.measureText(s).width; };
+  x.fillStyle = BG; x.fillRect(0, 0, W, H); x.fillStyle = A; x.fillRect(0, 0, W, 12);
+  let y = 92;
+  font(700, 26); put(t.race.toUpperCase(), M, y, A); font(600, 24); put(t.through, W - M, y, MUTED, "right");
+  let hs = 70; font(700, hs); while (wrap(t.head, W - 2 * M).length > 2 && hs > 48) font(700, hs -= 2);
+  y += 20; for (const l of wrap(t.head, W - 2 * M)) { y += hs * 1.1; put(l, M, y, INK); }
+  font(400, 25); y += 14; for (const l of wrap(t.sub, W - 2 * M)) { y += 35; put(l, M, y, MUTED); }
+  // columns from the right: the ranking number, then the extras
+  const n = t.cols.length, cV = W - M, cx = i => cV - 170 - (n - 1 - i) * 150, nameEnd = n ? cx(0) - 110 : cV - 150;
+  y += 54; font(600, 21); put(t.unit, cV, y, INK, "right"); t.cols.forEach((c, i) => put(c, cx(i), y, DIM, "right"));
+  y += 14; const foot = H - 104, rh = Math.min(96, (foot - 22 - y) / t.rows.length), top = Math.max(...t.rows.map(r => r.val)) || 1;
+  t.rows.forEach((r, i) => {
+    const lead = !i, b = y + rh * (i + 1) - 16, base = b - 17;
+    font(700, 26, true); put(String(i + 1), M + 32, base, lead ? A : DIM, "right");
+    font(400, 23); const tw = r.team ? x.measureText(r.team).width + 12 : 0;
+    let ns = lead ? 38 : 34; const w = lead ? 700 : 600; font(w, ns); while (x.measureText(r.name).width + tw > nameEnd - M - 54 && ns > 27) font(w, ns -= 1);
+    let line = r.name, up = "";                         // a long group of names: two lines rather than tiny type
+    if (x.measureText(line).width + tw > nameEnd - M - 54 && line.includes(" · ")) { const ps = line.split(" · "), k = Math.ceil(ps.length / 2); up = ps.slice(0, k).join(" · ") + " ·"; line = ps.slice(k).join(" · "); }
+    while (x.measureText(line).width + tw > nameEnd - M - 54 && ns > 20) font(w, ns -= 1);
+    if (up) put(up, M + 54, base - ns - 5, INK);
+    const nw = put(line, M + 54, base, INK); if (r.team) { font(400, 23); put(r.team, M + 54 + nw + 12, base, DIM); }
+    font(500, 27, true); r.more.forEach((m, j) => put(m, cx(j), base, MUTED, "right"));
+    font(700, lead ? 40 : 34, true); put(r.v, cV, base, lead ? A : INK, "right");
+    x.fillStyle = LINE; x.fillRect(M + 54, b, W - 2 * M - 54, t.flat ? 2 : 5); if (t.flat) return; x.fillStyle = lead ? A : "#8B919C"; x.fillRect(M + 54, b, Math.max(5, (W - 2 * M - 54) * Math.max(0, r.val) / top), 5);
+  });
+  x.fillStyle = "#2A2E37"; x.fillRect(M, foot, W - 2 * M, 2);
+  font(700, 36); put("nothingbutnumbers.net", M, H - 46, INK); font(400, 26); put("Updated every night", W - M, H - 46, MUTED, "right");
+  return cv;
+}
+
+const TOP = {"race":"Rim protection","head":"Kessler is the NBA's best rim protector","sub":"Points saved at the rim a game: shots at the rim with him the nearest defender, made less often than against an average defender.","accent":"#34D399","through":"Games through Dec 15","unit":"Points saved","cols":["Shots/game","Opp. made"],"rows":[{"name":"Walker Kessler","team":"LAL","v":"+1.37","val":1.3686,"more":["7.9","50.0%"]},{"name":"Victor Wembanyama","team":"SAS","v":"+1.36","val":1.3642,"more":["6.1","45.2%"]},{"name":"Myles Turner","team":"MIL","v":"+1.36","val":1.3617,"more":["6.4","45.9%"]},{"name":"Alex Sarr","team":"WAS","v":"+1.10","val":1.0969,"more":["5.8","48.6%"]},{"name":"Rudy Gobert","team":"MIN","v":"+0.94","val":0.9385,"more":["4.6","46.1%"]},{"name":"Donovan Clingan","team":"POR","v":"+0.93","val":0.9254,"more":["5.0","47.6%"]},{"name":"Daniel Gafford","team":"DAL","v":"+0.90","val":0.9041,"more":["5.3","49.2%"]},{"name":"Aday Mara","team":"OKC","v":"+0.65","val":0.6467,"more":["3.9","45.5%"]},{"name":"Isaiah Stewart","team":"MEM","v":"+0.49","val":0.4878,"more":["2.3","33.3%"]},{"name":"Giannis Antetokounmpo","team":"MIA","v":"+0.48","val":0.481,"more":["3.9","50.6%"]}]};
+document.getElementById('savetop').onclick = function () { saveButton(this, 'skill', () => [topImage(TOP), 'nba-rim-protection-top-10.png']); };</script><script>
 document.querySelectorAll('.share-btn').forEach(b => {
   const label = b.textContent;
   b.onclick = async () => {

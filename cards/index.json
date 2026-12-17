@@ -19,7 +19,7 @@
 },
 "bulls": {
 "day": "2026-12-15",
-"hash": "14119b905c",
+"hash": "8c85e1bf8a",
 "head": "The Bulls are projected 31\u201351",
 "layout": 2
 },
@@ -3319,8 +3319,8 @@
 },
 "raptors": {
 "day": "2026-12-15",
-"hash": "d52dc61e41",
-"head": "The Raptors are projected 42\u201340",
+"hash": "f9a3da589b",
+"head": "The Raptors are projected 43\u201339",
 "layout": 2
 },
 "rockets": {
@@ -3403,8 +3403,8 @@
 },
 "spurs": {
 "day": "2026-12-15",
-"hash": "c9f3dd115c",
-"head": "The Spurs are projected 62\u201320",
+"hash": "5b0cb6cb9d",
+"head": "The Spurs are projected 61\u201321",
 "layout": 2
 },
 "standings": {
@@ -3421,7 +3421,7 @@
 },
 "thunder": {
 "day": "2026-12-15",
-"hash": "9b9f22f983",
+"hash": "0d84478af4",
 "head": "The Thunder are projected 48\u201334",
 "layout": 2
 },
