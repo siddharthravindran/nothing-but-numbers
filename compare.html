@@ -160,7 +160,8 @@ h1{font-size:40px}
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>window.goatcounter = {path: function () { return location.pathname; }};</script>
+<script>window.goatcounter = {path: function () { return location.pathname; }};
+try { var gq = new URLSearchParams(location.search); if (gq.has("nocount")) localStorage.setItem("skipgc", "t"); else if (gq.has("count")) localStorage.removeItem("skipgc"); } catch (e) {}</script>
 <script data-goatcounter="https://nothingbutnumbers.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
