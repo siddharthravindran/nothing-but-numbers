@@ -257,8 +257,9 @@ document.querySelectorAll('.tbl.sortable').forEach((t) => {
     const flip = b.classList.contains('on') && !b.classList.contains('up');
     btns.forEach((o) => o.classList.remove('on', 'up')); b.classList.add('on'); if (flip) b.classList.add('up');
     const val = (r) => +r.querySelectorAll('[data-v]')[col].dataset.v, ok = (v) => v > -1e8;
+    rows.forEach((r, i) => { if (!('i' in r.dataset)) r.dataset.i = i; });   // ties keep the page's own order
     rows.sort((a, c) => { const x = val(a), y = val(c); if (ok(x) !== ok(y)) return ok(x) ? -1 : 1;
-      return (flip !== low) ? x - y : y - x; }).forEach((r) => t.appendChild(r));
+      return ((flip !== low) ? x - y : y - x) || (a.dataset.i - c.dataset.i); }).forEach((r) => t.appendChild(r));
   }));
 });
 </script><script>
