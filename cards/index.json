@@ -3336,8 +3336,8 @@
 "layout": 2
 },
 "skills": {
-"day": "2026-12-16",
-"hash": "925c6f1b33",
+"day": "2026-12-17",
+"hash": "d6b24c2da5",
 "head": "Who adds the most in the NBA, skill by skill",
 "layout": 2
 },
@@ -3351,6 +3351,12 @@
 "day": "2026-12-17",
 "hash": "934ac28b40",
 "head": "Bitadze adds the most points on cuts this season",
+"layout": 2
+},
+"skills-defensive-playmaking": {
+"day": "2026-12-17",
+"hash": "f81bdc8bc9",
+"head": "Daniels takes the ball away the most this season",
 "layout": 2
 },
 "skills-drives": {
