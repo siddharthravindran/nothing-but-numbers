@@ -167,6 +167,12 @@
 "head": "The Pistons are projected 52\u201330",
 "layout": 2
 },
+"play-types": {
+"day": "2026-12-17",
+"hash": "1abff6cd77",
+"head": "The Rockets score the most per transition play",
+"layout": 2
+},
 "players": {
 "day": "2026-12-17",
 "hash": "bd0c788c16",
