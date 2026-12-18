@@ -1,7 +1,7 @@
 {
 "76ers": {
-"day": "2026-12-14",
-"hash": "8c5765a6b5",
+"day": "2026-12-17",
+"hash": "8d1f3ddbd6",
 "head": "The 76ers are projected 47\u201335",
 "layout": 2
 },
@@ -18,14 +18,14 @@
 "layout": 2
 },
 "bulls": {
-"day": "2026-12-15",
-"hash": "044de493b9",
+"day": "2026-12-17",
+"hash": "0e73e94479",
 "head": "The Bulls are projected 32\u201350",
 "layout": 2
 },
 "cavaliers": {
-"day": "2026-12-16",
-"hash": "a61753bb53",
+"day": "2026-12-17",
+"hash": "ecb0ee8f73",
 "head": "The Cavaliers are projected 39\u201343",
 "layout": 2
 },
@@ -54,20 +54,20 @@
 "layout": 2
 },
 "grizzlies": {
-"day": "2026-12-16",
-"hash": "d0cb4f97f4",
-"head": "The Grizzlies are projected 47\u201335",
+"day": "2026-12-17",
+"hash": "4ffdcee075",
+"head": "The Grizzlies are projected 48\u201334",
 "layout": 2
 },
 "hawks": {
-"day": "2026-12-15",
-"hash": "59d726addb",
-"head": "The Hawks are projected 45\u201337",
+"day": "2026-12-17",
+"hash": "5f7be77142",
+"head": "The Hawks are projected 46\u201336",
 "layout": 2
 },
 "heat": {
-"day": "2026-12-16",
-"hash": "61f9c52294",
+"day": "2026-12-17",
+"hash": "6f44c12764",
 "head": "The Heat are projected 47\u201335",
 "layout": 2
 },
@@ -78,14 +78,14 @@
 "layout": 2
 },
 "index": {
-"day": "2026-12-16",
-"hash": "4dce446eec",
+"day": "2026-12-17",
+"hash": "d0f926db24",
 "head": "Wembanyama is running away with MVP",
 "layout": 2
 },
 "jazz": {
-"day": "2026-12-16",
-"hash": "092613de89",
+"day": "2026-12-17",
+"hash": "188277e489",
 "head": "The Jazz are projected 28\u201354",
 "layout": 2
 },
@@ -96,32 +96,32 @@
 "layout": 2
 },
 "knicks": {
-"day": "2026-12-15",
-"hash": "1b09508b13",
-"head": "The Knicks are projected 47\u201335",
+"day": "2026-12-17",
+"hash": "ae458b125b",
+"head": "The Knicks are projected 48\u201334",
 "layout": 2
 },
 "lakers": {
-"day": "2026-12-16",
-"hash": "1b5878d6bd",
-"head": "The Lakers are projected 51\u201331",
+"day": "2026-12-17",
+"hash": "813efcf865",
+"head": "The Lakers are projected 52\u201330",
 "layout": 2
 },
 "lineups": {
-"day": "2026-12-16",
-"hash": "a2e99c789e",
+"day": "2026-12-17",
+"hash": "fb9f915634",
 "head": "Wembanyama and Harper top the NBA\u2019s pairs",
 "layout": 2
 },
 "magic": {
-"day": "2026-12-16",
-"hash": "262afa265b",
+"day": "2026-12-17",
+"hash": "dbe459e221",
 "head": "The Magic are projected 42\u201340",
 "layout": 2
 },
 "mavericks": {
-"day": "2026-12-16",
-"hash": "2ab59f6e7f",
+"day": "2026-12-17",
+"hash": "916c3bd44b",
 "head": "The Mavericks are projected 42\u201340",
 "layout": 2
 },
@@ -138,15 +138,15 @@
 "layout": 2
 },
 "nuggets": {
-"day": "2026-12-16",
-"hash": "579bcc6a75",
-"head": "The Nuggets are projected 44\u201338",
+"day": "2026-12-17",
+"hash": "50ba836f1d",
+"head": "The Nuggets are projected 43\u201339",
 "layout": 2
 },
 "pacers": {
-"day": "2026-12-16",
-"hash": "01d3e64aad",
-"head": "The Pacers are projected 38\u201344",
+"day": "2026-12-17",
+"hash": "4feb87b1e4",
+"head": "The Pacers are projected 37\u201345",
 "layout": 2
 },
 "pelicans": {
@@ -162,8 +162,8 @@
 "layout": 2
 },
 "players": {
-"day": "2026-12-16",
-"hash": "a049b910ad",
+"day": "2026-12-17",
+"hash": "bd0c788c16",
 "head": "Wembanyama has been the best player this season",
 "layout": 2
 },
@@ -3324,9 +3324,9 @@
 "layout": 2
 },
 "raptors": {
-"day": "2026-12-16",
-"hash": "0a9d61327f",
-"head": "The Raptors are projected 42\u201340",
+"day": "2026-12-17",
+"hash": "cad4e4d27d",
+"head": "The Raptors are projected 40\u201342",
 "layout": 2
 },
 "rockets": {
@@ -3342,26 +3342,26 @@
 "layout": 2
 },
 "skills-catch-and-shoot": {
-"day": "2026-12-16",
-"hash": "61be052aa3",
+"day": "2026-12-17",
+"hash": "8fa132cec2",
 "head": "Curry adds the most points on catch-and-shoot threes this season",
 "layout": 2
 },
 "skills-cutting": {
-"day": "2026-12-16",
-"hash": "d574d8a222",
-"head": "Allen adds the most points on cuts this season",
+"day": "2026-12-17",
+"hash": "934ac28b40",
+"head": "Bitadze adds the most points on cuts this season",
 "layout": 2
 },
 "skills-drives": {
-"day": "2026-12-16",
-"hash": "59c40f57b8",
+"day": "2026-12-17",
+"hash": "fcbbeff049",
 "head": "Mitchell adds the most points on drives this season",
 "layout": 2
 },
 "skills-isolation": {
-"day": "2026-12-16",
-"hash": "356951c857",
+"day": "2026-12-17",
+"hash": "cbf37f2a90",
 "head": "Harden adds the most points in isolation this season",
 "layout": 2
 },
@@ -3372,44 +3372,44 @@
 "layout": 2
 },
 "skills-pick-and-roll": {
-"day": "2026-12-16",
-"hash": "a3d9754f16",
+"day": "2026-12-17",
+"hash": "fe17a87d59",
 "head": "Murray adds the most points as a pick-and-roll ball handler this season",
 "layout": 2
 },
 "skills-post-ups": {
-"day": "2026-12-16",
-"hash": "a1a10993a3",
+"day": "2026-12-17",
+"hash": "be9dbe8c05",
 "head": "Adebayo adds the most points in the post this season",
 "layout": 2
 },
 "skills-pull-up": {
-"day": "2026-12-16",
-"hash": "33ff3a923a",
+"day": "2026-12-17",
+"hash": "77f9e5e019",
 "head": "Spencer adds the most points on pull-up jumpers this season",
 "layout": 2
 },
 "skills-rim-protection": {
-"day": "2026-12-16",
-"hash": "2a1756975b",
+"day": "2026-12-17",
+"hash": "fdbfd416b9",
 "head": "Wembanyama makes shots at the rim hardest to finish this season",
 "layout": 2
 },
 "skills-roll-man": {
-"day": "2026-12-16",
-"hash": "a2a6372d01",
+"day": "2026-12-17",
+"hash": "e67673e33f",
 "head": "Stewart adds the most points as a pick-and-roll screener this season",
 "layout": 2
 },
 "skills-transition": {
-"day": "2026-12-16",
-"hash": "a86a789194",
+"day": "2026-12-17",
+"hash": "3ba0e488a1",
 "head": "Grimes adds the most points in transition this season",
 "layout": 2
 },
 "spurs": {
-"day": "2026-12-15",
-"hash": "f7becfccf9",
+"day": "2026-12-17",
+"hash": "5b0cb6cb9d",
 "head": "The Spurs are projected 61\u201321",
 "layout": 2
 },
@@ -3420,14 +3420,14 @@
 "layout": 2
 },
 "suns": {
-"day": "2026-12-16",
-"hash": "4cf8ec162d",
+"day": "2026-12-17",
+"hash": "3d59c466b0",
 "head": "The Suns are projected 38\u201344",
 "layout": 2
 },
 "thunder": {
-"day": "2026-12-16",
-"hash": "9c2e6c120b",
+"day": "2026-12-17",
+"hash": "e0cc28e5e8",
 "head": "The Thunder are projected 48\u201334",
 "layout": 2
 },
@@ -3444,14 +3444,14 @@
 "layout": 2
 },
 "trail-blazers": {
-"day": "2026-12-15",
-"hash": "11371ec138",
-"head": "The Trail Blazers are projected 48\u201334",
+"day": "2026-12-17",
+"hash": "823c124ad5",
+"head": "The Trail Blazers are projected 49\u201333",
 "layout": 2
 },
 "warriors": {
-"day": "2026-12-16",
-"hash": "081b930d15",
+"day": "2026-12-17",
+"hash": "1bf3709f7e",
 "head": "The Warriors are projected 42\u201340",
 "layout": 2
 },
