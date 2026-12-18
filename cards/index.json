@@ -3337,7 +3337,7 @@
 },
 "skills": {
 "day": "2026-12-17",
-"hash": "d6b24c2da5",
+"hash": "4c0ad4a45c",
 "head": "Who adds the most in the NBA, skill by skill",
 "layout": 2
 },
@@ -3363,6 +3363,12 @@
 "day": "2026-12-17",
 "hash": "fcbbeff049",
 "head": "Mitchell adds the most points on drives this season",
+"layout": 2
+},
+"skills-finishing": {
+"day": "2026-12-17",
+"hash": "777feeb704",
+"head": "Antetokounmpo finishes best at the rim this season",
 "layout": 2
 },
 "skills-gravity": {
