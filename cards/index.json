@@ -11,6 +11,12 @@
 "head": "The NBA season, in numbers",
 "layout": 2
 },
+"ball-screens": {
+"day": "2026-12-17",
+"hash": "6e45643948",
+"head": "Nets and Heat switch the most ball screens",
+"layout": 2
+},
 "bucks": {
 "day": "2026-12-16",
 "hash": "2ac756873b",
@@ -3453,6 +3459,12 @@
 "day": "2026-12-17",
 "hash": "3d59c466b0",
 "head": "The Suns are projected 38\u201344",
+"layout": 2
+},
+"teams": {
+"day": "2026-12-17",
+"hash": "93bd32a3ef",
+"head": "NBA teams, by the numbers",
 "layout": 2
 },
 "thunder": {
