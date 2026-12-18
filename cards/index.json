@@ -3377,6 +3377,12 @@
 "head": "Harden adds the most points in isolation this season",
 "layout": 2
 },
+"skills-mid-range": {
+"day": "2026-12-17",
+"hash": "546dd5a030",
+"head": "Booker adds the most from mid-range this season",
+"layout": 2
+},
 "skills-offensive-rebounding": {
 "day": "2026-12-16",
 "hash": "ecdf8e6f26",
