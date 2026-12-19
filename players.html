@@ -243,6 +243,7 @@ btns.forEach(b => b.addEventListener('click', () => {
   btns.forEach(o => o.classList.remove('on', 'up')); b.classList.add('on'); if (flip) b.classList.add('up');
   const val = r => +r.querySelectorAll('[data-v]')[col].dataset.v;
   rows.sort((a, c) => flip ? val(a) - val(c) : val(c) - val(a)).forEach(r => tb.appendChild(r));
+  rows.forEach((r, i) => { r.firstElementChild.textContent = i && val(r) === val(rows[i - 1]) ? rows[i - 1].firstElementChild.textContent : i + 1; });  // rank by the sorted stat, ties shared
 }));
 </script>
 <script>// Save image: a phone gets its share sheet, which can save or post the picture; a computer downloads it. Returns false if the visitor backed out.
