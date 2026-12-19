@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="How the award models, player ratings, standings projection, contract values and trade machine work, and how each was tested on seasons it never saw.">
+<meta name="description" content="How the award models, player ratings, projected standings, contract values and trade machine work, and how each was tested on seasons it never saw.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nothing But Numbers">
 <meta property="og:title" content="How it works · Nothing But Numbers">
-<meta property="og:description" content="How the award models, player ratings, standings projection, contract values and trade machine work, and how each was tested on seasons it never saw.">
+<meta property="og:description" content="How the award models, player ratings, projected standings, contract values and trade machine work, and how each was tested on seasons it never saw.">
 <meta property="og:url" content="https://nothingbutnumbers.net/method.html">
 <meta property="og:image" content="https://nothingbutnumbers.net/cards/method.jpg?v=fd41a81a46">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How it works · Nothing But Numbers">
-<meta name="twitter:description" content="How the award models, player ratings, standings projection, contract values and trade machine work, and how each was tested on seasons it never saw.">
+<meta name="twitter:description" content="How the award models, player ratings, projected standings, contract values and trade machine work, and how each was tested on seasons it never saw.">
 <meta name="twitter:image" content="https://nothingbutnumbers.net/cards/method.jpg?v=fd41a81a46">
 <title>How it works · Nothing But Numbers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -146,7 +146,7 @@ try { var gq = new URLSearchParams(location.search); if (gq.has("nocount")) loca
 </head>
 <body>
 <div class="page"><div class="wrap" style="max-width: 880px">
-<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div class="navr" style="display: flex; gap: 12px 24px; flex-wrap: wrap; align-items: center"><div class="navl"><a href="./">Awards</a><span class="navdd"><a href="standings.html">Teams<span class="ddc" aria-hidden="true">▾</span></a><span class="ddm" role="menu" aria-label="Teams pages"><a href="standings.html" role="menuitem">Standings projection</a><a href="ball-screens.html" role="menuitem">Ball-screen coverage</a><a href="play-types.html" role="menuitem">Play types</a><a href="shots.html" role="menuitem">Shot profile</a></span></span><a href="players.html">Players</a><a href="compare.html">Compare</a><a href="lineups.html">Lineups</a><a href="skills.html">Skills</a><a href="contracts.html">Contracts</a><a href="trade.html">Trade machine</a></div><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, teams" autocomplete="off"
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div class="navr" style="display: flex; gap: 12px 24px; flex-wrap: wrap; align-items: center"><div class="navl"><a href="./">Awards</a><span class="navdd"><a href="standings.html">Teams<span class="ddc" aria-hidden="true">▾</span></a><span class="ddm" role="menu" aria-label="Teams pages"><a href="standings.html" role="menuitem">Projected standings</a><a href="ball-screens.html" role="menuitem">Ball-screen coverage</a><a href="play-types.html" role="menuitem">Play types</a><a href="shots.html" role="menuitem">Shot profile</a></span></span><a href="players.html">Players</a><a href="compare.html">Compare</a><a href="lineups.html">Lineups</a><a href="skills.html">Skills</a><a href="contracts.html">Contracts</a><a href="trade.html">Trade machine</a></div><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, teams" autocomplete="off"
 aria-label="Search players and teams" style="width: 190px; background: #14161B; border: 1px solid #23262D; border-radius: 8px; color: #EEF0F3;
 font: inherit; font-size: 13px; padding: 6px 10px"><div id="navr" style="display: none; position: absolute; right: 0; top: 36px; z-index: 30; min-width: 260px;
 background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px; flex-direction: column"></div></div>
@@ -316,7 +316,7 @@ tracked minutes to be ranked.</p>
 defender scares off, and some of it is the team's scheme: a center in drop coverage faces more shots at the rim.</p>
 </section>
 <section class="mcard" id="m-standings">
-<h2>Standings projection</h2>
+<h2>Projected standings</h2>
 <p class="prose">Each team's strength starts from its point margins, adjusted for opponents and home court. Early in the
 season that is pulled toward what the roster says: every player's rating, weighted by his minutes. How hard to pull
 was set by freezing past seasons at the same point and checking which setting best predicted the final records.</p>
@@ -346,7 +346,7 @@ misses are players who then barely played.</p>
 <h2>Trade machine</h2>
 <p class="prose">Every player is valued as on the contracts page, from today to the end of his deal. Picks are valued by
 what each draft slot has historically produced, with each team's chance of landing each slot simulated from the
-standings projection, protections and swaps included. The verdict adds up what each side gets, and the projected
+projected standings, protections and swaps included. The verdict adds up what each side gets, and the projected
 wins move with the players.</p>
 <p class="prose">It checks the main CBA rules: salary matching (teams under the cap can absorb salary; teams over the first
 apron can't take back more than they send), the hard cap a team takes on by using certain exceptions, the second apron's limits (no combining salaries,
