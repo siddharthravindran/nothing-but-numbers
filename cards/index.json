@@ -65,10 +65,94 @@
 "head": "The Pistons won after falling to a 3% chance against the Celtics",
 "layout": 2
 },
+"games-2026-10-20-bos-det": {
+"day": "2026-12-18",
+"hash": "00c6eb27d8",
+"head": "The Pistons came back from a 3% chance to beat the Celtics",
+"layout": 2
+},
+"games-2026-10-20-okc-sas": {
+"day": "2026-12-18",
+"hash": "89e0fd6fc4",
+"head": "The Thunder beat the Spurs 116\u2013104",
+"layout": 2
+},
+"games-2026-10-20-phi-nyk": {
+"day": "2026-12-18",
+"hash": "71112dc237",
+"head": "The 76ers came back from a 24% chance to beat the Knicks",
+"layout": 2
+},
 "games-2026-10-21": {
 "day": "2026-12-18",
 "hash": "fc8f2bd918",
 "head": "The Pacers won after falling to a 15% chance against the Pelicans",
+"layout": 2
+},
+"games-2026-10-21-atl-orl": {
+"day": "2026-12-18",
+"hash": "c72021414e",
+"head": "The Hawks came back from a 24% chance to beat the Magic",
+"layout": 2
+},
+"games-2026-10-21-cha-bkn": {
+"day": "2026-12-18",
+"hash": "ce8381fee5",
+"head": "The Hornets beat the Nets 110\u2013103",
+"layout": 2
+},
+"games-2026-10-21-chi-tor": {
+"day": "2026-12-18",
+"hash": "2df37fc501",
+"head": "The Raptors beat the Bulls 135\u201392",
+"layout": 2
+},
+"games-2026-10-21-dal-hou": {
+"day": "2026-12-18",
+"hash": "4823641f86",
+"head": "The Rockets beat the Mavericks 128\u2013110",
+"layout": 2
+},
+"games-2026-10-21-gsw-lal": {
+"day": "2026-12-18",
+"hash": "8dbd904843",
+"head": "The Lakers beat the Warriors 127\u2013105",
+"layout": 2
+},
+"games-2026-10-21-ind-nop": {
+"day": "2026-12-18",
+"hash": "023c496681",
+"head": "The Pacers came back from a 15% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-10-21-mil-was": {
+"day": "2026-12-18",
+"hash": "19daf81ce5",
+"head": "The Wizards beat the Bucks 128\u2013116",
+"layout": 2
+},
+"games-2026-10-21-min-mia": {
+"day": "2026-12-18",
+"hash": "562532c75c",
+"head": "The Timberwolves beat the Heat 131\u2013106",
+"layout": 2
+},
+"games-2026-10-21-phx-por": {
+"day": "2026-12-18",
+"hash": "a196be5cd7",
+"head": "The Trail Blazers beat the Suns 124\u201383",
+"layout": 2
+},
+"games-2026-10-21-sac-lac": {
+"day": "2026-12-18",
+"hash": "845d8f00db",
+"head": "The Clippers beat the Kings 121\u201396",
+"layout": 2
+},
+"games-2026-10-21-uta-mem": {
+"day": "2026-12-18",
+"hash": "9d7f01e0a7",
+"head": "The Grizzlies beat the Jazz 123\u2013103",
 "layout": 2
 },
 "games-2026-10-22": {
@@ -77,10 +161,94 @@
 "head": "The 76ers won after falling to a 1% chance against the Cavaliers",
 "layout": 2
 },
+"games-2026-10-22-cle-phi": {
+"day": "2026-12-18",
+"hash": "c06aff40a0",
+"head": "The 76ers came back from a 1% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-10-22-den-okc": {
+"day": "2026-12-18",
+"hash": "92fc26dc72",
+"head": "The Thunder beat the Nuggets 96\u201384",
+"layout": 2
+},
 "games-2026-10-23": {
 "day": "2026-12-18",
 "hash": "705222a42c",
 "head": "The Grizzlies won after falling to a 1% chance against the Warriors",
+"layout": 2
+},
+"games-2026-10-23-atl-cha": {
+"day": "2026-12-18",
+"hash": "d13547ebf4",
+"head": "The Hawks beat the Hornets 128\u201381",
+"layout": 2
+},
+"games-2026-10-23-chi-mil": {
+"day": "2026-12-18",
+"hash": "c6944011e2",
+"head": "The Bulls came back from an 11% chance to beat the Bucks",
+"layout": 2
+},
+"games-2026-10-23-dal-ind": {
+"day": "2026-12-18",
+"hash": "e3789bef74",
+"head": "The Mavericks beat the Pacers 121\u2013105",
+"layout": 2
+},
+"games-2026-10-23-det-mia": {
+"day": "2026-12-18",
+"hash": "243e387278",
+"head": "The Pistons beat the Heat 128\u2013111",
+"layout": 2
+},
+"games-2026-10-23-hou-sas": {
+"day": "2026-12-18",
+"hash": "9260aa2617",
+"head": "The Rockets beat the Spurs 114\u2013110",
+"layout": 2
+},
+"games-2026-10-23-lac-lal": {
+"day": "2026-12-18",
+"hash": "fce34bf6b5",
+"head": "The Lakers beat the Clippers 125\u2013117",
+"layout": 2
+},
+"games-2026-10-23-mem-gsw": {
+"day": "2026-12-18",
+"hash": "49f11a598f",
+"head": "The Grizzlies came back from a 1% chance to beat the Warriors",
+"layout": 2
+},
+"games-2026-10-23-min-orl": {
+"day": "2026-12-18",
+"hash": "106f1e7c03",
+"head": "The Timberwolves beat the Magic 115\u201393",
+"layout": 2
+},
+"games-2026-10-23-nop-uta": {
+"day": "2026-12-18",
+"hash": "85de1cd044",
+"head": "The Jazz beat the Pelicans 120\u2013119",
+"layout": 2
+},
+"games-2026-10-23-nyk-bos": {
+"day": "2026-12-18",
+"hash": "a291219df6",
+"head": "The Celtics beat the Knicks 107\u2013103",
+"layout": 2
+},
+"games-2026-10-23-por-sac": {
+"day": "2026-12-18",
+"hash": "6fd9e0a696",
+"head": "The Trail Blazers beat the Kings 128\u2013120",
+"layout": 2
+},
+"games-2026-10-23-tor-was": {
+"day": "2026-12-18",
+"hash": "42f1cf27b0",
+"head": "The Raptors beat the Wizards 112\u2013102",
 "layout": 2
 },
 "games-2026-10-24": {
@@ -89,10 +257,100 @@
 "head": "The Nuggets won after falling to a 1% chance against the Pelicans",
 "layout": 2
 },
+"games-2026-10-24-bkn-cle": {
+"day": "2026-12-18",
+"hash": "befdae1352",
+"head": "The Cavaliers beat the Nets 125\u2013121",
+"layout": 2
+},
+"games-2026-10-24-gsw-phx": {
+"day": "2026-12-18",
+"hash": "4d0df5a7fa",
+"head": "The Suns beat the Warriors 131\u2013122",
+"layout": 2
+},
+"games-2026-10-24-hou-atl": {
+"day": "2026-12-18",
+"hash": "00b7a61ed3",
+"head": "The Rockets beat the Hawks 121\u2013114",
+"layout": 2
+},
+"games-2026-10-24-mia-cha": {
+"day": "2026-12-18",
+"hash": "01b8c4df9e",
+"head": "The Hornets beat the Heat 115\u2013110",
+"layout": 2
+},
+"games-2026-10-24-mil-phi": {
+"day": "2026-12-18",
+"hash": "cd4ac65275",
+"head": "The 76ers beat the Bucks 127\u2013116",
+"layout": 2
+},
+"games-2026-10-24-nop-den": {
+"day": "2026-12-18",
+"hash": "6881826e77",
+"head": "The Nuggets came back from a 1% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-10-24-sas-dal": {
+"day": "2026-12-18",
+"hash": "cccd2d097d",
+"head": "The Spurs beat the Mavericks 122\u2013106",
+"layout": 2
+},
+"games-2026-10-24-was-chi": {
+"day": "2026-12-18",
+"hash": "33d5df2f83",
+"head": "The Wizards came back from a 24% chance to beat the Bulls",
+"layout": 2
+},
 "games-2026-10-25": {
 "day": "2026-12-18",
 "hash": "2af7cf64c1",
 "head": "The Magic won after falling to an 8% chance against the Knicks",
+"layout": 2
+},
+"games-2026-10-25-det-phi": {
+"day": "2026-12-18",
+"hash": "2b03d635c0",
+"head": "The Pistons beat the 76ers 106\u201393",
+"layout": 2
+},
+"games-2026-10-25-ind-bkn": {
+"day": "2026-12-18",
+"hash": "5dfea84306",
+"head": "The Pacers beat the Nets 136\u2013109",
+"layout": 2
+},
+"games-2026-10-25-lac-okc": {
+"day": "2026-12-18",
+"hash": "805769eba2",
+"head": "The Thunder beat the Clippers 108\u2013101",
+"layout": 2
+},
+"games-2026-10-25-lal-uta": {
+"day": "2026-12-18",
+"hash": "7be5484c5d",
+"head": "The Lakers came back from a 13% chance to beat the Jazz",
+"layout": 2
+},
+"games-2026-10-25-mem-sac": {
+"day": "2026-12-18",
+"hash": "3869f6e42b",
+"head": "The Grizzlies beat the Kings 123\u2013112",
+"layout": 2
+},
+"games-2026-10-25-orl-nyk": {
+"day": "2026-12-18",
+"hash": "05ba57f68c",
+"head": "The Magic came back from an 8% chance to beat the Knicks",
+"layout": 2
+},
+"games-2026-10-25-tor-min": {
+"day": "2026-12-18",
+"hash": "259fda301f",
+"head": "The Timberwolves beat the Raptors 117\u201394",
 "layout": 2
 },
 "games-2026-10-26": {
@@ -101,10 +359,88 @@
 "head": "The Cavaliers won after falling to an 11% chance against the Timberwolves",
 "layout": 2
 },
+"games-2026-10-26-atl-hou": {
+"day": "2026-12-18",
+"hash": "38857db026",
+"head": "The Rockets beat the Hawks 120\u2013110",
+"layout": 2
+},
+"games-2026-10-26-chi-bos": {
+"day": "2026-12-18",
+"hash": "cc3af52b65",
+"head": "The Celtics beat the Bulls 134\u201399",
+"layout": 2
+},
+"games-2026-10-26-dal-mia": {
+"day": "2026-12-18",
+"hash": "6c88fc4e5e",
+"head": "The Mavericks came back from an 18% chance to beat the Heat",
+"layout": 2
+},
+"games-2026-10-26-gsw-den": {
+"day": "2026-12-18",
+"hash": "5faed05eee",
+"head": "The Warriors beat the Nuggets 134\u2013114",
+"layout": 2
+},
+"games-2026-10-26-ind-mil": {
+"day": "2026-12-18",
+"hash": "f58fa0954e",
+"head": "The Bucks came back from a 17% chance to beat the Pacers",
+"layout": 2
+},
+"games-2026-10-26-mem-uta": {
+"day": "2026-12-18",
+"hash": "9988ec7a24",
+"head": "The Grizzlies beat the Jazz 110\u2013105",
+"layout": 2
+},
+"games-2026-10-26-min-cle": {
+"day": "2026-12-18",
+"hash": "b38f0031ca",
+"head": "The Cavaliers came back from an 11% chance to beat the Timberwolves",
+"layout": 2
+},
+"games-2026-10-26-phx-okc": {
+"day": "2026-12-18",
+"hash": "6489afc85a",
+"head": "The Thunder beat the Suns 125\u2013114",
+"layout": 2
+},
+"games-2026-10-26-was-cha": {
+"day": "2026-12-18",
+"hash": "07caef311d",
+"head": "The Hornets beat the Wizards 110\u2013103",
+"layout": 2
+},
 "games-2026-10-27": {
 "day": "2026-12-18",
 "hash": "b444abb2c0",
 "head": "The Knicks won after falling to a 17% chance against the Pistons",
+"layout": 2
+},
+"games-2026-10-27-bkn-bos": {
+"day": "2026-12-18",
+"hash": "b4ecf3cdd3",
+"head": "The Celtics beat the Nets 125\u2013124",
+"layout": 2
+},
+"games-2026-10-27-det-nyk": {
+"day": "2026-12-18",
+"hash": "dfc4360126",
+"head": "The Knicks came back from a 17% chance to beat the Pistons",
+"layout": 2
+},
+"games-2026-10-27-por-lal": {
+"day": "2026-12-18",
+"hash": "79d2f97ab4",
+"head": "The Trail Blazers came back from a 20% chance to beat the Lakers",
+"layout": 2
+},
+"games-2026-10-27-sac-sas": {
+"day": "2026-12-18",
+"hash": "9f96a0fc95",
+"head": "The Spurs beat the Kings 130\u2013103",
 "layout": 2
 },
 "games-2026-10-28": {
@@ -113,10 +449,100 @@
 "head": "The Knicks won after falling to a 4% chance against the Bulls",
 "layout": 2
 },
+"games-2026-10-28-cha-det": {
+"day": "2026-12-18",
+"hash": "5d0a93f7d9",
+"head": "The Pistons beat the Hornets 97\u201389",
+"layout": 2
+},
+"games-2026-10-28-den-nop": {
+"day": "2026-12-18",
+"hash": "fbfaa86e7e",
+"head": "The Nuggets beat the Pelicans 104\u201391",
+"layout": 2
+},
+"games-2026-10-28-gsw-min": {
+"day": "2026-12-18",
+"hash": "46eb9e3a80",
+"head": "The Warriors came back from a 21% chance to beat the Timberwolves",
+"layout": 2
+},
+"games-2026-10-28-hou-mil": {
+"day": "2026-12-18",
+"hash": "45fc9e997d",
+"head": "The Rockets beat the Bucks 132\u2013100",
+"layout": 2
+},
+"games-2026-10-28-lal-lac": {
+"day": "2026-12-18",
+"hash": "8eb58c39ba",
+"head": "The Lakers beat the Clippers 103\u201387",
+"layout": 2
+},
+"games-2026-10-28-mia-atl": {
+"day": "2026-12-18",
+"hash": "2cf5fb549b",
+"head": "The Heat came back from a 23% chance to beat the Hawks",
+"layout": 2
+},
+"games-2026-10-28-nyk-chi": {
+"day": "2026-12-18",
+"hash": "397568bc0c",
+"head": "The Knicks came back from a 4% chance to beat the Bulls",
+"layout": 2
+},
+"games-2026-10-28-okc-dal": {
+"day": "2026-12-18",
+"hash": "714f73a567",
+"head": "The Mavericks beat the Thunder 120\u201396",
+"layout": 2
+},
+"games-2026-10-28-orl-tor": {
+"day": "2026-12-18",
+"hash": "8ea44857d7",
+"head": "The Raptors beat the Magic 129\u201399",
+"layout": 2
+},
+"games-2026-10-28-phi-ind": {
+"day": "2026-12-18",
+"hash": "d12e51e472",
+"head": "The 76ers came back from a 6% chance to beat the Pacers",
+"layout": 2
+},
+"games-2026-10-28-sas-uta": {
+"day": "2026-12-18",
+"hash": "f8e56e5221",
+"head": "The Spurs beat the Jazz 117\u2013111",
+"layout": 2
+},
+"games-2026-10-28-was-cle": {
+"day": "2026-12-18",
+"hash": "ff854d06b9",
+"head": "The Cavaliers came back from a 20% chance to beat the Wizards",
+"layout": 2
+},
 "games-2026-10-29": {
 "day": "2026-12-18",
 "hash": "626ce03d2e",
 "head": "The Grizzlies won after falling to a 23% chance against the Trail Blazers",
+"layout": 2
+},
+"games-2026-10-29-cle-atl": {
+"day": "2026-12-18",
+"hash": "f11930e542",
+"head": "The Hawks came back from a 24% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-10-29-mem-por": {
+"day": "2026-12-18",
+"hash": "6bea151fb1",
+"head": "The Grizzlies came back from a 23% chance to beat the Trail Blazers",
+"layout": 2
+},
+"games-2026-10-29-sac-nop": {
+"day": "2026-12-18",
+"hash": "a486ac66e0",
+"head": "The Pelicans beat the Kings 132\u2013120",
 "layout": 2
 },
 "games-2026-10-30": {
@@ -125,10 +551,112 @@
 "head": "The Warriors won after falling to a 5% chance against the Lakers",
 "layout": 2
 },
+"games-2026-10-30-cha-was": {
+"day": "2026-12-18",
+"hash": "23e6efcc75",
+"head": "The Wizards beat the Hornets 95\u201379",
+"layout": 2
+},
+"games-2026-10-30-chi-bos": {
+"day": "2026-12-18",
+"hash": "355524926c",
+"head": "The Celtics beat the Bulls 125\u2013111",
+"layout": 2
+},
+"games-2026-10-30-den-phx": {
+"day": "2026-12-18",
+"hash": "7dc65c6688",
+"head": "The Nuggets beat the Suns 127\u2013120",
+"layout": 2
+},
+"games-2026-10-30-det-bkn": {
+"day": "2026-12-18",
+"hash": "89841065a3",
+"head": "The Pistons beat the Nets 110\u201394",
+"layout": 2
+},
+"games-2026-10-30-hou-dal": {
+"day": "2026-12-18",
+"hash": "b73196b1ee",
+"head": "The Mavericks came back from a 12% chance to beat the Rockets",
+"layout": 2
+},
+"games-2026-10-30-ind-mia": {
+"day": "2026-12-18",
+"hash": "09f87eb3e9",
+"head": "The Heat beat the Pacers 145\u2013125",
+"layout": 2
+},
+"games-2026-10-30-lac-min": {
+"day": "2026-12-18",
+"hash": "bbc11737ab",
+"head": "The Timberwolves beat the Clippers 127\u2013101",
+"layout": 2
+},
+"games-2026-10-30-lal-gsw": {
+"day": "2026-12-18",
+"hash": "0a2f325213",
+"head": "The Warriors came back from a 5% chance to beat the Lakers",
+"layout": 2
+},
+"games-2026-10-30-nyk-phi": {
+"day": "2026-12-18",
+"hash": "cd7c2de139",
+"head": "The 76ers beat the Knicks 98\u201393",
+"layout": 2
+},
+"games-2026-10-30-orl-tor": {
+"day": "2026-12-18",
+"hash": "046983a065",
+"head": "The Magic came back from a 19% chance to beat the Raptors",
+"layout": 2
+},
 "games-2026-10-31": {
 "day": "2026-12-18",
 "hash": "472604243a",
 "head": "The 76ers won after falling to a 9% chance against the Hornets",
+"layout": 2
+},
+"games-2026-10-31-atl-nop": {
+"day": "2026-12-18",
+"hash": "14e54891ad",
+"head": "The Pelicans beat the Hawks 121\u201399",
+"layout": 2
+},
+"games-2026-10-31-cle-mil": {
+"day": "2026-12-18",
+"hash": "529f90b12d",
+"head": "The Cavaliers beat the Bucks 136\u2013111",
+"layout": 2
+},
+"games-2026-10-31-min-sas": {
+"day": "2026-12-18",
+"hash": "1f5a459063",
+"head": "The Spurs beat the Timberwolves 121\u2013111",
+"layout": 2
+},
+"games-2026-10-31-okc-hou": {
+"day": "2026-12-18",
+"hash": "acdb2d4bb6",
+"head": "The Rockets beat the Thunder 119\u201398",
+"layout": 2
+},
+"games-2026-10-31-phi-cha": {
+"day": "2026-12-18",
+"hash": "95af73c316",
+"head": "The 76ers came back from a 9% chance to beat the Hornets",
+"layout": 2
+},
+"games-2026-10-31-por-uta": {
+"day": "2026-12-18",
+"hash": "49816e921a",
+"head": "The Trail Blazers beat the Jazz 112\u201390",
+"layout": 2
+},
+"games-2026-10-31-sac-mem": {
+"day": "2026-12-18",
+"hash": "b3082c79d5",
+"head": "The Grizzlies beat the Kings 136\u2013105",
 "layout": 2
 },
 "games-2026-11-01": {
@@ -137,10 +665,124 @@
 "head": "4 games, and the stretch that decided each",
 "layout": 2
 },
+"games-2026-11-01-bkn-ind": {
+"day": "2026-12-18",
+"hash": "701f9f581a",
+"head": "The Nets beat the Pacers 98\u201390",
+"layout": 2
+},
+"games-2026-11-01-bos-orl": {
+"day": "2026-12-18",
+"hash": "fabaf32523",
+"head": "The Celtics beat the Magic 108\u201397",
+"layout": 2
+},
+"games-2026-11-01-lac-gsw": {
+"day": "2026-12-18",
+"hash": "6663006f49",
+"head": "The Warriors beat the Clippers 124\u2013112",
+"layout": 2
+},
+"games-2026-11-01-tor-lal": {
+"day": "2026-12-18",
+"hash": "601da7c5a8",
+"head": "The Lakers beat the Raptors 131\u2013125",
+"layout": 2
+},
 "games-2026-11-02": {
 "day": "2026-12-18",
 "hash": "2630809d3d",
 "head": "The Raptors won after falling to a 2% chance against the Clippers",
+"layout": 2
+},
+"games-2026-11-02-atl-ind": {
+"day": "2026-12-18",
+"hash": "b81c184dd9",
+"head": "The Hawks beat the Pacers 108\u2013104",
+"layout": 2
+},
+"games-2026-11-02-bkn-nyk": {
+"day": "2026-12-18",
+"hash": "4203977f79",
+"head": "The Knicks beat the Nets 103\u201390",
+"layout": 2
+},
+"games-2026-11-02-bos-hou": {
+"day": "2026-12-18",
+"hash": "1cb15182ae",
+"head": "The Rockets beat the Celtics 109\u201393",
+"layout": 2
+},
+"games-2026-11-02-chi-phi": {
+"day": "2026-12-18",
+"hash": "6c1e4d1551",
+"head": "The 76ers beat the Bulls 126\u2013107",
+"layout": 2
+},
+"games-2026-11-02-det-cha": {
+"day": "2026-12-18",
+"hash": "0ffce6546b",
+"head": "The Pistons beat the Hornets 124\u201391",
+"layout": 2
+},
+"games-2026-11-02-mia-lal": {
+"day": "2026-12-18",
+"hash": "7b2ada669e",
+"head": "The Lakers beat the Heat 138\u2013117",
+"layout": 2
+},
+"games-2026-11-02-mil-min": {
+"day": "2026-12-18",
+"hash": "ace9581567",
+"head": "The Timberwolves beat the Bucks 112\u2013100",
+"layout": 2
+},
+"games-2026-11-02-nop-mem": {
+"day": "2026-12-18",
+"hash": "e18636fa16",
+"head": "The Pelicans came back from an 18% chance to beat the Grizzlies",
+"layout": 2
+},
+"games-2026-11-02-okc-cle": {
+"day": "2026-12-18",
+"hash": "71e3674ca2",
+"head": "The Thunder came back from a 25% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-11-02-phx-gsw": {
+"day": "2026-12-18",
+"hash": "61db1a4cc8",
+"head": "The Warriors beat the Suns 116\u2013113",
+"layout": 2
+},
+"games-2026-11-02-por-den": {
+"day": "2026-12-18",
+"hash": "0954fe9439",
+"head": "The Trail Blazers came back from a 21% chance to beat the Nuggets",
+"layout": 2
+},
+"games-2026-11-02-sac-dal": {
+"day": "2026-12-18",
+"hash": "49dda91d15",
+"head": "The Kings came back from a 17% chance to beat the Mavericks",
+"layout": 2
+},
+"games-2026-11-02-tor-lac": {
+"day": "2026-12-18",
+"hash": "dcd83398bd",
+"head": "The Raptors came back from a 2% chance to beat the Clippers",
+"layout": 2
+},
+"games-2026-11-02-uta-sas": {
+"day": "2026-12-18",
+"hash": "f237fb1ffd",
+"head": "The Spurs beat the Jazz 119\u201397",
+"layout": 2
+},
+"games-2026-11-02-was-orl": {
+"day": "2026-12-18",
+"hash": "3f35d6af8b",
+"head": "The Wizards beat the Magic 103\u201394",
 "layout": 2
 },
 "games-2026-11-04": {
@@ -149,10 +791,106 @@
 "head": "The Heat won after falling to a 3% chance against the Clippers",
 "layout": 2
 },
+"games-2026-11-04-atl-was": {
+"day": "2026-12-18",
+"hash": "88840ad422",
+"head": "The Hawks beat the Wizards 120\u2013105",
+"layout": 2
+},
+"games-2026-11-04-cha-bkn": {
+"day": "2026-12-18",
+"hash": "2ac358f990",
+"head": "The Nets beat the Hornets 114\u2013104",
+"layout": 2
+},
+"games-2026-11-04-chi-nyk": {
+"day": "2026-12-18",
+"hash": "d9436b47f1",
+"head": "The Knicks beat the Bulls 135\u2013105",
+"layout": 2
+},
+"games-2026-11-04-cle-okc": {
+"day": "2026-12-18",
+"hash": "8608098325",
+"head": "The Thunder beat the Cavaliers 124\u2013116",
+"layout": 2
+},
+"games-2026-11-04-dal-sas": {
+"day": "2026-12-18",
+"hash": "b6abd861e8",
+"head": "The Spurs beat the Mavericks 112\u2013111",
+"layout": 2
+},
+"games-2026-11-04-ind-mem": {
+"day": "2026-12-18",
+"hash": "3da8b6981d",
+"head": "The Pacers came back from a 13% chance to beat the Grizzlies",
+"layout": 2
+},
+"games-2026-11-04-lal-sac": {
+"day": "2026-12-18",
+"hash": "46afb2c418",
+"head": "The Lakers beat the Kings 116\u2013103",
+"layout": 2
+},
+"games-2026-11-04-mia-lac": {
+"day": "2026-12-18",
+"hash": "1f7dc9aed4",
+"head": "The Heat came back from a 3% chance to beat the Clippers",
+"layout": 2
+},
+"games-2026-11-04-mil-bos": {
+"day": "2026-12-18",
+"hash": "0ab15b1712",
+"head": "The Celtics beat the Bucks 109\u2013102",
+"layout": 2
+},
+"games-2026-11-04-min-hou": {
+"day": "2026-12-18",
+"hash": "9609273bff",
+"head": "The Timberwolves beat the Rockets 117\u2013107",
+"layout": 2
+},
+"games-2026-11-04-phi-det": {
+"day": "2026-12-18",
+"hash": "bbf36b3d44",
+"head": "The 76ers beat the Pistons 112\u2013106",
+"layout": 2
+},
+"games-2026-11-04-por-phx": {
+"day": "2026-12-18",
+"hash": "edd6ec6df6",
+"head": "The Trail Blazers beat the Suns 132\u2013119",
+"layout": 2
+},
+"games-2026-11-04-tor-den": {
+"day": "2026-12-18",
+"hash": "a8df522a0f",
+"head": "The Nuggets came back from a 22% chance to beat the Raptors",
+"layout": 2
+},
+"games-2026-11-04-uta-nop": {
+"day": "2026-12-18",
+"hash": "d69eacc7a2",
+"head": "The Pelicans came back from a 14% chance to beat the Jazz",
+"layout": 2
+},
 "games-2026-11-05": {
 "day": "2026-12-18",
 "hash": "6fdf6cb6eb",
 "head": "2 games, and the stretch that decided each",
+"layout": 2
+},
+"games-2026-11-05-mia-gsw": {
+"day": "2026-12-18",
+"hash": "72d9f44cd9",
+"head": "The Warriors beat the Heat 120\u2013100",
+"layout": 2
+},
+"games-2026-11-05-orl-phx": {
+"day": "2026-12-18",
+"hash": "9359d21eb3",
+"head": "The Suns beat the Magic 117\u2013104",
 "layout": 2
 },
 "games-2026-11-06": {
@@ -161,10 +899,106 @@
 "head": "The Raptors won after falling to a 17% chance against the Bucks",
 "layout": 2
 },
+"games-2026-11-06-bos-cha": {
+"day": "2026-12-18",
+"hash": "66a16acbbf",
+"head": "The Celtics beat the Hornets 119\u201380",
+"layout": 2
+},
+"games-2026-11-06-min-nop": {
+"day": "2026-12-18",
+"hash": "b41bb99d22",
+"head": "The Timberwolves beat the Pelicans 115\u2013109",
+"layout": 2
+},
+"games-2026-11-06-okc-mem": {
+"day": "2026-12-18",
+"hash": "9655b9a6b5",
+"head": "The Thunder came back from a 21% chance to beat the Grizzlies",
+"layout": 2
+},
+"games-2026-11-06-phi-cle": {
+"day": "2026-12-18",
+"hash": "3196850849",
+"head": "The Cavaliers beat the 76ers 119\u201395",
+"layout": 2
+},
+"games-2026-11-06-por-lal": {
+"day": "2026-12-18",
+"hash": "6e86e1c186",
+"head": "The Lakers came back from a 19% chance to beat the Trail Blazers",
+"layout": 2
+},
+"games-2026-11-06-sas-sac": {
+"day": "2026-12-18",
+"hash": "1eddaa9343",
+"head": "The Spurs beat the Kings 124\u2013109",
+"layout": 2
+},
+"games-2026-11-06-tor-mil": {
+"day": "2026-12-18",
+"hash": "139c8dcd13",
+"head": "The Raptors came back from a 17% chance to beat the Bucks",
+"layout": 2
+},
+"games-2026-11-06-uta-dal": {
+"day": "2026-12-18",
+"hash": "532eda33c0",
+"head": "The Mavericks beat the Jazz 112\u2013100",
+"layout": 2
+},
+"games-2026-11-06-was-atl": {
+"day": "2026-12-18",
+"hash": "dc5f777716",
+"head": "The Hawks beat the Wizards 139\u2013132",
+"layout": 2
+},
 "games-2026-11-07": {
 "day": "2026-12-18",
 "hash": "60779b9d48",
 "head": "The Hawks won after falling to a 14% chance against the Nets",
+"layout": 2
+},
+"games-2026-11-07-bkn-atl": {
+"day": "2026-12-18",
+"hash": "1eab19f6be",
+"head": "The Hawks came back from a 14% chance to beat the Nets",
+"layout": 2
+},
+"games-2026-11-07-den-ind": {
+"day": "2026-12-18",
+"hash": "e7da4abb21",
+"head": "The Nuggets beat the Pacers 114\u2013102",
+"layout": 2
+},
+"games-2026-11-07-hou-phx": {
+"day": "2026-12-18",
+"hash": "7f6dabb8b6",
+"head": "The Suns came back from a 16% chance to beat the Rockets",
+"layout": 2
+},
+"games-2026-11-07-nyk-cle": {
+"day": "2026-12-18",
+"hash": "a2b0e3ea9c",
+"head": "The Knicks beat the Cavaliers 109\u201397",
+"layout": 2
+},
+"games-2026-11-07-orl-gsw": {
+"day": "2026-12-18",
+"hash": "c040018c96",
+"head": "The Warriors beat the Magic 126\u2013119",
+"layout": 2
+},
+"games-2026-11-07-sas-por": {
+"day": "2026-12-18",
+"hash": "46ad2e0ea1",
+"head": "The Spurs beat the Trail Blazers 125\u2013103",
+"layout": 2
+},
+"games-2026-11-07-was-okc": {
+"day": "2026-12-18",
+"hash": "50767a6360",
+"head": "The Thunder beat the Wizards 114\u201375",
 "layout": 2
 },
 "games-2026-11-08": {
@@ -173,10 +1007,100 @@
 "head": "7 games, and the stretch that decided each",
 "layout": 2
 },
+"games-2026-11-08-bkn-dal": {
+"day": "2026-12-18",
+"hash": "48e1520ac6",
+"head": "The Mavericks beat the Nets 130\u201393",
+"layout": 2
+},
+"games-2026-11-08-bos-mil": {
+"day": "2026-12-18",
+"hash": "8fbb332923",
+"head": "The Celtics beat the Bucks 117\u201397",
+"layout": 2
+},
+"games-2026-11-08-lal-det": {
+"day": "2026-12-18",
+"hash": "ba44f15dba",
+"head": "The Lakers beat the Pistons 121\u2013116",
+"layout": 2
+},
+"games-2026-11-08-mia-sac": {
+"day": "2026-12-18",
+"hash": "8d7f185f2e",
+"head": "The Heat beat the Kings 114\u2013108",
+"layout": 2
+},
+"games-2026-11-08-nop-lac": {
+"day": "2026-12-18",
+"hash": "f5dc944417",
+"head": "The Clippers beat the Pelicans 139\u2013123",
+"layout": 2
+},
+"games-2026-11-08-phi-chi": {
+"day": "2026-12-18",
+"hash": "9b041ca14f",
+"head": "The 76ers beat the Bulls 127\u2013121",
+"layout": 2
+},
+"games-2026-11-08-uta-min": {
+"day": "2026-12-18",
+"hash": "6367846fe2",
+"head": "The Timberwolves beat the Jazz 115\u2013100",
+"layout": 2
+},
 "games-2026-11-09": {
 "day": "2026-12-18",
 "hash": "a69265666e",
 "head": "The Hornets won after falling to a 17% chance against the Cavaliers",
+"layout": 2
+},
+"games-2026-11-09-cle-cha": {
+"day": "2026-12-18",
+"hash": "baa16986b9",
+"head": "The Hornets came back from a 17% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-11-09-den-hou": {
+"day": "2026-12-18",
+"hash": "df30fa6fab",
+"head": "The Rockets beat the Nuggets 110\u2013100",
+"layout": 2
+},
+"games-2026-11-09-ind-dal": {
+"day": "2026-12-18",
+"hash": "1883b7e6ea",
+"head": "The Mavericks beat the Pacers 125\u2013122",
+"layout": 2
+},
+"games-2026-11-09-lal-atl": {
+"day": "2026-12-18",
+"hash": "c3bad47feb",
+"head": "The Lakers beat the Hawks 124\u2013114",
+"layout": 2
+},
+"games-2026-11-09-mem-tor": {
+"day": "2026-12-18",
+"hash": "8ef6b56e76",
+"head": "The Grizzlies beat the Raptors 118\u2013102",
+"layout": 2
+},
+"games-2026-11-09-nop-gsw": {
+"day": "2026-12-18",
+"hash": "6662caa005",
+"head": "The Warriors beat the Pelicans 138\u201387",
+"layout": 2
+},
+"games-2026-11-09-sas-phx": {
+"day": "2026-12-18",
+"hash": "3616b4dcb5",
+"head": "The Spurs beat the Suns 122\u201396",
+"layout": 2
+},
+"games-2026-11-09-was-det": {
+"day": "2026-12-18",
+"hash": "bc1086e5c9",
+"head": "The Pistons beat the Wizards 122\u2013111",
 "layout": 2
 },
 "games-2026-11-10": {
@@ -185,10 +1109,106 @@
 "head": "6 games, and the stretch that decided each",
 "layout": 2
 },
+"games-2026-11-10-bos-phi": {
+"day": "2026-12-18",
+"hash": "ba8467cab7",
+"head": "The Celtics beat the 76ers 123\u2013101",
+"layout": 2
+},
+"games-2026-11-10-lac-phx": {
+"day": "2026-12-18",
+"hash": "3c1296c15f",
+"head": "The Suns beat the Clippers 133\u2013110",
+"layout": 2
+},
+"games-2026-11-10-mia-uta": {
+"day": "2026-12-18",
+"hash": "403b476dba",
+"head": "The Heat beat the Jazz 115\u2013109",
+"layout": 2
+},
+"games-2026-11-10-mil-nyk": {
+"day": "2026-12-18",
+"hash": "22c17198c9",
+"head": "The Knicks beat the Bucks 117\u201385",
+"layout": 2
+},
+"games-2026-11-10-okc-por": {
+"day": "2026-12-18",
+"hash": "5a4105eee6",
+"head": "The Trail Blazers beat the Thunder 123\u2013103",
+"layout": 2
+},
+"games-2026-11-10-orl-sac": {
+"day": "2026-12-18",
+"hash": "d0b4d3f1aa",
+"head": "The Magic beat the Kings 107\u2013100",
+"layout": 2
+},
 "games-2026-11-11": {
 "day": "2026-12-18",
 "hash": "3f76fffb9a",
 "head": "The Celtics won after falling to a 5% chance against the Raptors",
+"layout": 2
+},
+"games-2026-11-11-bkn-nop": {
+"day": "2026-12-18",
+"hash": "d15f343802",
+"head": "The Nets beat the Pelicans 145\u2013111",
+"layout": 2
+},
+"games-2026-11-11-bos-tor": {
+"day": "2026-12-18",
+"hash": "9a38a8a776",
+"head": "The Celtics came back from a 5% chance to beat the Raptors",
+"layout": 2
+},
+"games-2026-11-11-cle-nyk": {
+"day": "2026-12-18",
+"hash": "ad5452892f",
+"head": "The Cavaliers beat the Knicks as 33% underdogs",
+"layout": 2
+},
+"games-2026-11-11-den-mem": {
+"day": "2026-12-18",
+"hash": "3f00513694",
+"head": "The Nuggets beat the Grizzlies as 33% underdogs",
+"layout": 2
+},
+"games-2026-11-11-gsw-hou": {
+"day": "2026-12-18",
+"hash": "31f590f618",
+"head": "The Rockets beat the Warriors 115\u2013108",
+"layout": 2
+},
+"games-2026-11-11-lal-mil": {
+"day": "2026-12-18",
+"hash": "9ae7ce39d2",
+"head": "The Lakers beat the Bucks 123\u2013112",
+"layout": 2
+},
+"games-2026-11-11-okc-por": {
+"day": "2026-12-18",
+"hash": "4b85737016",
+"head": "The Trail Blazers beat the Thunder 118\u2013108",
+"layout": 2
+},
+"games-2026-11-11-orl-uta": {
+"day": "2026-12-18",
+"hash": "536b9e7d26",
+"head": "The Magic beat the Jazz 123\u2013108",
+"layout": 2
+},
+"games-2026-11-11-sas-chi": {
+"day": "2026-12-18",
+"hash": "b2c96dc5b2",
+"head": "The Spurs came back from a 16% chance to beat the Bulls",
+"layout": 2
+},
+"games-2026-11-11-was-ind": {
+"day": "2026-12-18",
+"hash": "35462386b8",
+"head": "The Pacers beat the Wizards 114\u2013101",
 "layout": 2
 },
 "games-2026-11-12": {
@@ -197,10 +1217,88 @@
 "head": "The 76ers won after falling to a 20% chance against the Raptors",
 "layout": 2
 },
+"games-2026-11-12-cha-phx": {
+"day": "2026-12-18",
+"hash": "11bcc8ef60",
+"head": "The Suns beat the Hornets 101\u201396",
+"layout": 2
+},
+"games-2026-11-12-dal-min": {
+"day": "2026-12-18",
+"hash": "3ec4d149f8",
+"head": "The Timberwolves beat the Mavericks 133\u201394",
+"layout": 2
+},
+"games-2026-11-12-det-was": {
+"day": "2026-12-18",
+"hash": "e180094c94",
+"head": "The Pistons beat the Wizards 144\u2013140",
+"layout": 2
+},
+"games-2026-11-12-tor-phi": {
+"day": "2026-12-18",
+"hash": "b4849b5d7c",
+"head": "The 76ers came back from a 20% chance to beat the Raptors",
+"layout": 2
+},
 "games-2026-11-13": {
 "day": "2026-12-18",
 "hash": "cef89c33a3",
 "head": "The Clippers won after falling to a 10% chance against the Thunder",
+"layout": 2
+},
+"games-2026-11-13-atl-chi": {
+"day": "2026-12-18",
+"hash": "ae5f9d7432",
+"head": "The Bulls came back from an 18% chance to beat the Hawks",
+"layout": 2
+},
+"games-2026-11-13-cle-mia": {
+"day": "2026-12-18",
+"hash": "60b961cb28",
+"head": "The Heat beat the Cavaliers 133\u2013121",
+"layout": 2
+},
+"games-2026-11-13-gsw-sas": {
+"day": "2026-12-18",
+"hash": "c7739934b3",
+"head": "The Spurs beat the Warriors 123\u201385",
+"layout": 2
+},
+"games-2026-11-13-mem-nop": {
+"day": "2026-12-18",
+"hash": "a69471f2f1",
+"head": "The Grizzlies beat the Pelicans 142\u2013111",
+"layout": 2
+},
+"games-2026-11-13-mil-orl": {
+"day": "2026-12-18",
+"hash": "bf5cd0e36b",
+"head": "The Magic beat the Bucks 107\u201399",
+"layout": 2
+},
+"games-2026-11-13-nyk-ind": {
+"day": "2026-12-18",
+"hash": "296f54ffe0",
+"head": "The Pacers beat the Knicks 106\u2013104",
+"layout": 2
+},
+"games-2026-11-13-okc-lac": {
+"day": "2026-12-18",
+"hash": "8cbb3658d6",
+"head": "The Clippers came back from a 10% chance to beat the Thunder",
+"layout": 2
+},
+"games-2026-11-13-por-sac": {
+"day": "2026-12-18",
+"hash": "b3247a4f11",
+"head": "The Trail Blazers beat the Kings 120\u2013107",
+"layout": 2
+},
+"games-2026-11-13-uta-hou": {
+"day": "2026-12-18",
+"hash": "62908e5096",
+"head": "The Rockets beat the Jazz 125\u2013118",
 "layout": 2
 },
 "games-2026-11-14": {
@@ -209,10 +1307,94 @@
 "head": "The Bulls won after falling to a 5% chance against the Timberwolves",
 "layout": 2
 },
+"games-2026-11-14-bkn-mem": {
+"day": "2026-12-18",
+"hash": "742a9fbe3c",
+"head": "The Grizzlies beat the Nets 129\u2013110",
+"layout": 2
+},
+"games-2026-11-14-chi-min": {
+"day": "2026-12-18",
+"hash": "4a1515815b",
+"head": "The Bulls came back from a 5% chance to beat the Timberwolves",
+"layout": 2
+},
+"games-2026-11-14-dal-cle": {
+"day": "2026-12-18",
+"hash": "a097aaab27",
+"head": "The Cavaliers beat the Mavericks 127\u2013117",
+"layout": 2
+},
+"games-2026-11-14-den-nop": {
+"day": "2026-12-18",
+"hash": "55cc02b7c5",
+"head": "The Nuggets beat the Pelicans 116\u2013108",
+"layout": 2
+},
+"games-2026-11-14-det-mia": {
+"day": "2026-12-18",
+"hash": "f827e5817f",
+"head": "The Heat beat the Pistons 137\u2013117",
+"layout": 2
+},
 "games-2026-11-15": {
 "day": "2026-12-18",
 "hash": "46bac35879",
 "head": "The Knicks won after falling to a 4% chance against the Raptors",
+"layout": 2
+},
+"games-2026-11-15-atl-mil": {
+"day": "2026-12-18",
+"hash": "e7c3c76dff",
+"head": "The Hawks came back from an 8% chance to beat the Bucks",
+"layout": 2
+},
+"games-2026-11-15-cha-lac": {
+"day": "2026-12-18",
+"hash": "11bcadeaff",
+"head": "The Clippers came back from an 18% chance to beat the Hornets",
+"layout": 2
+},
+"games-2026-11-15-dal-bos": {
+"day": "2026-12-18",
+"hash": "602f1c7066",
+"head": "The Celtics beat the Mavericks 131\u201394",
+"layout": 2
+},
+"games-2026-11-15-hou-was": {
+"day": "2026-12-18",
+"hash": "06cdc3b1d8",
+"head": "The Rockets beat the Wizards 147\u2013119",
+"layout": 2
+},
+"games-2026-11-15-ind-phi": {
+"day": "2026-12-18",
+"hash": "195d8012af",
+"head": "The 76ers beat the Pacers 131\u2013124",
+"layout": 2
+},
+"games-2026-11-15-lal-phx": {
+"day": "2026-12-18",
+"hash": "9a78154bbd",
+"head": "The Lakers beat the Suns 131\u2013123",
+"layout": 2
+},
+"games-2026-11-15-nyk-tor": {
+"day": "2026-12-18",
+"hash": "706b64592f",
+"head": "The Knicks came back from a 4% chance to beat the Raptors",
+"layout": 2
+},
+"games-2026-11-15-okc-sac": {
+"day": "2026-12-18",
+"hash": "9abf27be47",
+"head": "The Thunder beat the Kings 125\u2013103",
+"layout": 2
+},
+"games-2026-11-15-sas-uta": {
+"day": "2026-12-18",
+"hash": "e7d66d1b75",
+"head": "The Spurs beat the Jazz 110\u2013102",
 "layout": 2
 },
 "games-2026-11-16": {
@@ -221,10 +1403,88 @@
 "head": "The Magic won after falling to a 10% chance against the Celtics",
 "layout": 2
 },
+"games-2026-11-16-chi-cle": {
+"day": "2026-12-18",
+"hash": "19db8f9689",
+"head": "The Cavaliers beat the Bulls 126\u2013115",
+"layout": 2
+},
+"games-2026-11-16-gsw-nop": {
+"day": "2026-12-18",
+"hash": "6faba72fc7",
+"head": "The Pelicans beat the Warriors as 29% underdogs",
+"layout": 2
+},
+"games-2026-11-16-hou-mia": {
+"day": "2026-12-18",
+"hash": "67acebb7ee",
+"head": "The Heat beat the Rockets as 35% underdogs",
+"layout": 2
+},
+"games-2026-11-16-mem-was": {
+"day": "2026-12-18",
+"hash": "bccee8c78a",
+"head": "The Grizzlies beat the Wizards 136\u2013120",
+"layout": 2
+},
+"games-2026-11-16-orl-bos": {
+"day": "2026-12-18",
+"hash": "a1b47c583d",
+"head": "The Magic came back from a 10% chance to beat the Celtics",
+"layout": 2
+},
+"games-2026-11-16-phi-bkn": {
+"day": "2026-12-18",
+"hash": "771aeeaacc",
+"head": "The 76ers beat the Nets 135\u2013123",
+"layout": 2
+},
+"games-2026-11-16-phx-den": {
+"day": "2026-12-18",
+"hash": "533e5c68fc",
+"head": "The Suns beat the Nuggets as 33% underdogs",
+"layout": 2
+},
+"games-2026-11-16-por-min": {
+"day": "2026-12-18",
+"hash": "6eacdbcfca",
+"head": "The Timberwolves beat the Trail Blazers 106\u201398",
+"layout": 2
+},
 "games-2026-11-17": {
 "day": "2026-12-18",
 "hash": "32f3219f57",
 "head": "The Lakers won after falling to a 6% chance against the Hornets",
+"layout": 2
+},
+"games-2026-11-17-cha-lal": {
+"day": "2026-12-18",
+"hash": "fbe53a35af",
+"head": "The Lakers came back from a 6% chance to beat the Hornets",
+"layout": 2
+},
+"games-2026-11-17-det-sas": {
+"day": "2026-12-18",
+"hash": "b3db9e970c",
+"head": "The Pistons came back from an 11% chance to beat the Spurs",
+"layout": 2
+},
+"games-2026-11-17-nyk-tor": {
+"day": "2026-12-18",
+"hash": "d5390b1ae3",
+"head": "The Knicks came back from a 22% chance to beat the Raptors",
+"layout": 2
+},
+"games-2026-11-17-por-min": {
+"day": "2026-12-18",
+"hash": "a01d9043c9",
+"head": "The Timberwolves came back from a 7% chance to beat the Trail Blazers",
+"layout": 2
+},
+"games-2026-11-17-uta-lac": {
+"day": "2026-12-18",
+"hash": "c38d8b85eb",
+"head": "The Jazz came back from a 22% chance to beat the Clippers",
 "layout": 2
 },
 "games-2026-11-18": {
@@ -233,10 +1493,106 @@
 "head": "The Nuggets won after falling to a 10% chance against the Celtics",
 "layout": 2
 },
+"games-2026-11-18-atl-okc": {
+"day": "2026-12-18",
+"hash": "1aa0177625",
+"head": "The Hawks beat the Thunder 117\u2013112",
+"layout": 2
+},
+"games-2026-11-18-bos-den": {
+"day": "2026-12-18",
+"hash": "c48f6a72d3",
+"head": "The Nuggets came back from a 10% chance to beat the Celtics",
+"layout": 2
+},
+"games-2026-11-18-chi-bkn": {
+"day": "2026-12-18",
+"hash": "e1efb55f17",
+"head": "The Bulls beat the Nets 137\u2013107",
+"layout": 2
+},
+"games-2026-11-18-det-nop": {
+"day": "2026-12-18",
+"hash": "e128c71761",
+"head": "The Pistons beat the Pelicans 122\u2013109",
+"layout": 2
+},
+"games-2026-11-18-gsw-dal": {
+"day": "2026-12-18",
+"hash": "9b1a5f1169",
+"head": "The Mavericks beat the Warriors 116\u201394",
+"layout": 2
+},
+"games-2026-11-18-hou-ind": {
+"day": "2026-12-18",
+"hash": "5315b90718",
+"head": "The Rockets beat the Pacers 119\u2013104",
+"layout": 2
+},
+"games-2026-11-18-mem-cle": {
+"day": "2026-12-18",
+"hash": "5601607cdd",
+"head": "The Grizzlies came back from a 25% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-11-18-mil-mia": {
+"day": "2026-12-18",
+"hash": "71f493c55a",
+"head": "The Heat beat the Bucks 137\u2013130",
+"layout": 2
+},
+"games-2026-11-18-phi-orl": {
+"day": "2026-12-18",
+"hash": "0265a1ec79",
+"head": "The 76ers came back from a 15% chance to beat the Magic",
+"layout": 2
+},
+"games-2026-11-18-phx-sac": {
+"day": "2026-12-18",
+"hash": "796cbc4b6b",
+"head": "The Suns beat the Kings 128\u2013107",
+"layout": 2
+},
+"games-2026-11-18-uta-lal": {
+"day": "2026-12-18",
+"hash": "0c426612c7",
+"head": "The Jazz came back from a 10% chance to beat the Lakers",
+"layout": 2
+},
+"games-2026-11-18-was-tor": {
+"day": "2026-12-18",
+"hash": "518b4e9672",
+"head": "The Wizards came back from a 24% chance to beat the Raptors",
+"layout": 2
+},
 "games-2026-11-19": {
 "day": "2026-12-18",
 "hash": "b6d3d93ba8",
 "head": "4 games, and the stretch that decided each",
+"layout": 2
+},
+"games-2026-11-19-gsw-mem": {
+"day": "2026-12-18",
+"hash": "66c6bef95b",
+"head": "The Grizzlies beat the Warriors 126\u201398",
+"layout": 2
+},
+"games-2026-11-19-lac-sas": {
+"day": "2026-12-18",
+"hash": "79a14106b4",
+"head": "The Spurs beat the Clippers 124\u2013112",
+"layout": 2
+},
+"games-2026-11-19-nyk-min": {
+"day": "2026-12-18",
+"hash": "e44f916058",
+"head": "The Knicks beat the Timberwolves 102\u201399",
+"layout": 2
+},
+"games-2026-11-19-por-mil": {
+"day": "2026-12-18",
+"hash": "d1cd4dde09",
+"head": "The Trail Blazers beat the Bucks 124\u2013114",
 "layout": 2
 },
 "games-2026-11-20": {
@@ -245,10 +1601,100 @@
 "head": "The Thunder won after falling to a 16% chance against the Pelicans",
 "layout": 2
 },
+"games-2026-11-20-cha-atl": {
+"day": "2026-12-18",
+"hash": "1e89b1df03",
+"head": "The Hawks beat the Hornets 111\u201397",
+"layout": 2
+},
+"games-2026-11-20-hou-den": {
+"day": "2026-12-18",
+"hash": "756a65e004",
+"head": "The Nuggets came back from a 20% chance to beat the Rockets",
+"layout": 2
+},
+"games-2026-11-20-ind-cle": {
+"day": "2026-12-18",
+"hash": "6abf3f15f1",
+"head": "The Cavaliers beat the Pacers 128\u2013119",
+"layout": 2
+},
+"games-2026-11-20-nop-okc": {
+"day": "2026-12-18",
+"hash": "6e75d0a92a",
+"head": "The Thunder came back from a 16% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-11-20-orl-bkn": {
+"day": "2026-12-18",
+"hash": "312783ac2c",
+"head": "The Magic came back from a 22% chance to beat the Nets",
+"layout": 2
+},
+"games-2026-11-20-phx-uta": {
+"day": "2026-12-18",
+"hash": "226cf9918a",
+"head": "The Suns beat the Jazz 111\u2013101",
+"layout": 2
+},
+"games-2026-11-20-sac-lal": {
+"day": "2026-12-18",
+"hash": "17a5f283fa",
+"head": "The Lakers beat the Kings 106\u2013104",
+"layout": 2
+},
+"games-2026-11-20-tor-det": {
+"day": "2026-12-18",
+"hash": "f5e830f750",
+"head": "The Raptors came back from a 24% chance to beat the Pistons",
+"layout": 2
+},
+"games-2026-11-20-was-chi": {
+"day": "2026-12-18",
+"hash": "67002efa95",
+"head": "The Wizards came back from a 16% chance to beat the Bulls",
+"layout": 2
+},
 "games-2026-11-21": {
 "day": "2026-12-18",
 "hash": "63018e90c6",
 "head": "The Kings won after falling to a 4% chance against the Celtics",
+"layout": 2
+},
+"games-2026-11-21-bos-sac": {
+"day": "2026-12-18",
+"hash": "dad78797cd",
+"head": "The Kings came back from a 4% chance to beat the Celtics",
+"layout": 2
+},
+"games-2026-11-21-lac-dal": {
+"day": "2026-12-18",
+"hash": "344597cc4a",
+"head": "The Mavericks beat the Clippers 110\u2013100",
+"layout": 2
+},
+"games-2026-11-21-mem-min": {
+"day": "2026-12-18",
+"hash": "c67edf507f",
+"head": "The Timberwolves beat the Grizzlies 104\u201395",
+"layout": 2
+},
+"games-2026-11-21-mil-phi": {
+"day": "2026-12-18",
+"hash": "1b8bb5122b",
+"head": "The 76ers beat the Bucks 132\u2013129",
+"layout": 2
+},
+"games-2026-11-21-nop-sas": {
+"day": "2026-12-18",
+"hash": "f55f17d865",
+"head": "The Spurs beat the Pelicans 114\u201391",
+"layout": 2
+},
+"games-2026-11-21-por-nyk": {
+"day": "2026-12-18",
+"hash": "16ef45d176",
+"head": "The Knicks came back from a 12% chance to beat the Trail Blazers",
 "layout": 2
 },
 "games-2026-11-22": {
@@ -257,10 +1703,112 @@
 "head": "The Hawks won after falling to a 10% chance against the Pistons",
 "layout": 2
 },
+"games-2026-11-22-bos-gsw": {
+"day": "2026-12-18",
+"hash": "8c23acf37d",
+"head": "The Warriors came back from an 11% chance to beat the Celtics",
+"layout": 2
+},
+"games-2026-11-22-dal-uta": {
+"day": "2026-12-18",
+"hash": "d10e082a52",
+"head": "The Mavericks beat the Jazz 116\u2013114",
+"layout": 2
+},
+"games-2026-11-22-den-chi": {
+"day": "2026-12-18",
+"hash": "70e02f1e26",
+"head": "The Nuggets beat the Bulls 151\u2013145",
+"layout": 2
+},
+"games-2026-11-22-det-atl": {
+"day": "2026-12-18",
+"hash": "35348dd76b",
+"head": "The Hawks came back from a 10% chance to beat the Pistons",
+"layout": 2
+},
+"games-2026-11-22-ind-nyk": {
+"day": "2026-12-18",
+"hash": "9489be48c5",
+"head": "The Knicks beat the Pacers 113\u2013106",
+"layout": 2
+},
+"games-2026-11-22-okc-mia": {
+"day": "2026-12-18",
+"hash": "fda1ef234b",
+"head": "The Heat beat the Thunder 123\u2013113",
+"layout": 2
+},
+"games-2026-11-22-orl-was": {
+"day": "2026-12-18",
+"hash": "7cc17fe133",
+"head": "The Wizards beat the Magic 116\u201396",
+"layout": 2
+},
 "games-2026-11-23": {
 "day": "2026-12-18",
 "hash": "4353c76ef3",
 "head": "The Bucks won after falling to a 13% chance against the Raptors",
+"layout": 2
+},
+"games-2026-11-23-bkn-min": {
+"day": "2026-12-18",
+"hash": "3292bac8cb",
+"head": "The Timberwolves beat the Nets 142\u2013116",
+"layout": 2
+},
+"games-2026-11-23-cle-chi": {
+"day": "2026-12-18",
+"hash": "50dad35cde",
+"head": "The Bulls beat the Cavaliers 122\u2013108",
+"layout": 2
+},
+"games-2026-11-23-lac-hou": {
+"day": "2026-12-18",
+"hash": "c992c2be90",
+"head": "The Rockets beat the Clippers 116\u2013104",
+"layout": 2
+},
+"games-2026-11-23-mem-cha": {
+"day": "2026-12-18",
+"hash": "5eedea4296",
+"head": "The Grizzlies beat the Hornets 117\u2013111",
+"layout": 2
+},
+"games-2026-11-23-mil-tor": {
+"day": "2026-12-18",
+"hash": "714ef0054d",
+"head": "The Bucks came back from a 13% chance to beat the Raptors",
+"layout": 2
+},
+"games-2026-11-23-okc-ind": {
+"day": "2026-12-18",
+"hash": "11c687e2a9",
+"head": "The Pacers beat the Thunder 125\u2013120",
+"layout": 2
+},
+"games-2026-11-23-phx-nop": {
+"day": "2026-12-18",
+"hash": "b7275f97bc",
+"head": "The Suns came back from a 15% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-11-23-por-phi": {
+"day": "2026-12-18",
+"hash": "92700ee748",
+"head": "The Trail Blazers beat the 76ers 128\u2013111",
+"layout": 2
+},
+"games-2026-11-23-sas-sac": {
+"day": "2026-12-18",
+"hash": "1291e12d0b",
+"head": "The Spurs beat the Kings 123\u2013107",
+"layout": 2
+},
+"games-2026-11-23-uta-lal": {
+"day": "2026-12-18",
+"hash": "0a69c3d169",
+"head": "The Lakers beat the Jazz 109\u201394",
 "layout": 2
 },
 "games-2026-11-24": {
@@ -269,10 +1817,82 @@
 "head": "3 games, and the stretch that decided each",
 "layout": 2
 },
+"games-2026-11-24-bos-was": {
+"day": "2026-12-18",
+"hash": "799c61f2cc",
+"head": "The Celtics beat the Wizards 131\u2013116",
+"layout": 2
+},
+"games-2026-11-24-dal-den": {
+"day": "2026-12-18",
+"hash": "32570a4c8d",
+"head": "The Mavericks beat the Nuggets 120\u2013101",
+"layout": 2
+},
+"games-2026-11-24-det-orl": {
+"day": "2026-12-18",
+"hash": "f9f2d6017f",
+"head": "The Pistons beat the Magic 104\u201386",
+"layout": 2
+},
 "games-2026-11-25": {
 "day": "2026-12-18",
 "hash": "aea2a5970f",
 "head": "The Timberwolves won after falling to a 20% chance against the Thunder",
+"layout": 2
+},
+"games-2026-11-25-bkn-mil": {
+"day": "2026-12-18",
+"hash": "58e94cb8ff",
+"head": "The Nets beat the Bucks 104\u201397",
+"layout": 2
+},
+"games-2026-11-25-chi-cha": {
+"day": "2026-12-18",
+"hash": "4fb1db227b",
+"head": "The Bulls came back from a 24% chance to beat the Hornets",
+"layout": 2
+},
+"games-2026-11-25-cle-nyk": {
+"day": "2026-12-18",
+"hash": "ce03c8a7cf",
+"head": "The Knicks beat the Cavaliers 121\u2013102",
+"layout": 2
+},
+"games-2026-11-25-lac-mem": {
+"day": "2026-12-18",
+"hash": "c7d2c5360a",
+"head": "The Grizzlies beat the Clippers 115\u201397",
+"layout": 2
+},
+"games-2026-11-25-mia-phi": {
+"day": "2026-12-18",
+"hash": "98fd36b36b",
+"head": "The 76ers beat the Heat 111\u2013104",
+"layout": 2
+},
+"games-2026-11-25-min-okc": {
+"day": "2026-12-18",
+"hash": "b5131eed59",
+"head": "The Timberwolves came back from a 20% chance to beat the Thunder",
+"layout": 2
+},
+"games-2026-11-25-phx-hou": {
+"day": "2026-12-18",
+"hash": "aeab186475",
+"head": "The Rockets beat the Suns 116\u2013104",
+"layout": 2
+},
+"games-2026-11-25-sac-gsw": {
+"day": "2026-12-18",
+"hash": "5a6b32c719",
+"head": "The Warriors beat the Kings 129\u2013110",
+"layout": 2
+},
+"games-2026-11-25-sas-por": {
+"day": "2026-12-18",
+"hash": "551e8be5e3",
+"head": "The Trail Blazers beat the Spurs 116\u2013111",
 "layout": 2
 },
 "games-2026-11-27": {
@@ -281,10 +1901,106 @@
 "head": "The Mavericks won after falling to a 1% chance against the Suns",
 "layout": 2
 },
+"games-2026-11-27-atl-bos": {
+"day": "2026-12-18",
+"hash": "e25e424036",
+"head": "The Hawks came back from a 6% chance to beat the Celtics",
+"layout": 2
+},
+"games-2026-11-27-bkn-tor": {
+"day": "2026-12-18",
+"hash": "aa855b1080",
+"head": "The Raptors beat the Nets 124\u2013100",
+"layout": 2
+},
+"games-2026-11-27-dal-phx": {
+"day": "2026-12-18",
+"hash": "b7a3e5342f",
+"head": "The Mavericks came back from a 1% chance to beat the Suns",
+"layout": 2
+},
+"games-2026-11-27-den-uta": {
+"day": "2026-12-18",
+"hash": "5658494f39",
+"head": "The Nuggets came back from a 25% chance to beat the Jazz",
+"layout": 2
+},
+"games-2026-11-27-gsw-por": {
+"day": "2026-12-18",
+"hash": "18dae39609",
+"head": "The Trail Blazers beat the Warriors 116\u201394",
+"layout": 2
+},
+"games-2026-11-27-lal-sas": {
+"day": "2026-12-18",
+"hash": "e8c8ddcb4a",
+"head": "The Spurs came back from a 14% chance to beat the Lakers",
+"layout": 2
+},
+"games-2026-11-27-mem-min": {
+"day": "2026-12-18",
+"hash": "085120ee24",
+"head": "The Grizzlies beat the Timberwolves 114\u2013109",
+"layout": 2
+},
+"games-2026-11-27-mia-nyk": {
+"day": "2026-12-18",
+"hash": "c8f877e55c",
+"head": "The Heat beat the Knicks as 33% underdogs",
+"layout": 2
+},
+"games-2026-11-27-mil-det": {
+"day": "2026-12-18",
+"hash": "634ec52308",
+"head": "The Pistons beat the Bucks 113\u201398",
+"layout": 2
+},
+"games-2026-11-27-nop-lac": {
+"day": "2026-12-18",
+"hash": "f7f4b23fb3",
+"head": "The Pelicans came back from a 24% chance to beat the Clippers",
+"layout": 2
+},
+"games-2026-11-27-phi-ind": {
+"day": "2026-12-18",
+"hash": "67b51563f2",
+"head": "The 76ers beat the Pacers 111\u201387",
+"layout": 2
+},
 "games-2026-11-28": {
 "day": "2026-12-18",
 "hash": "8044a271d8",
 "head": "The Bucks won after falling to a 10% chance against the Thunder",
+"layout": 2
+},
+"games-2026-11-28-bkn-cha": {
+"day": "2026-12-18",
+"hash": "6a76b46e7a",
+"head": "The Nets beat the Hornets 118\u2013116",
+"layout": 2
+},
+"games-2026-11-28-ind-chi": {
+"day": "2026-12-18",
+"hash": "0fe9de4050",
+"head": "The Bulls came back from an 18% chance to beat the Pacers",
+"layout": 2
+},
+"games-2026-11-28-okc-mil": {
+"day": "2026-12-18",
+"hash": "c389159fb4",
+"head": "The Bucks came back from a 10% chance to beat the Thunder",
+"layout": 2
+},
+"games-2026-11-28-orl-was": {
+"day": "2026-12-18",
+"hash": "2a9b07cf3b",
+"head": "The Magic beat the Wizards 116\u201391",
+"layout": 2
+},
+"games-2026-11-28-phi-hou": {
+"day": "2026-12-18",
+"hash": "bf9acf6de6",
+"head": "The Rockets beat the 76ers 131\u201393",
 "layout": 2
 },
 "games-2026-11-29": {
@@ -293,10 +2009,112 @@
 "head": "The Warriors won after falling to a 14% chance against the Clippers",
 "layout": 2
 },
+"games-2026-11-29-atl-nyk": {
+"day": "2026-12-18",
+"hash": "47dc7bc24e",
+"head": "The Hawks beat the Knicks 132\u2013108",
+"layout": 2
+},
+"games-2026-11-29-bos-sas": {
+"day": "2026-12-18",
+"hash": "4ac368f28a",
+"head": "The Spurs beat the Celtics 126\u2013105",
+"layout": 2
+},
+"games-2026-11-29-den-tor": {
+"day": "2026-12-18",
+"hash": "672bd28ba1",
+"head": "The Raptors came back from an 18% chance to beat the Nuggets",
+"layout": 2
+},
+"games-2026-11-29-lac-gsw": {
+"day": "2026-12-18",
+"hash": "0f5435d41d",
+"head": "The Warriors came back from a 14% chance to beat the Clippers",
+"layout": 2
+},
+"games-2026-11-29-lal-mem": {
+"day": "2026-12-18",
+"hash": "b9c2a331fe",
+"head": "The Lakers beat the Grizzlies 103\u201395",
+"layout": 2
+},
+"games-2026-11-29-mia-cle": {
+"day": "2026-12-18",
+"hash": "eaa594bd19",
+"head": "The Heat came back from a 15% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-11-29-min-sac": {
+"day": "2026-12-18",
+"hash": "b8c31d8b12",
+"head": "The Timberwolves beat the Kings 116\u201398",
+"layout": 2
+},
+"games-2026-11-29-nop-por": {
+"day": "2026-12-18",
+"hash": "e65abefd6a",
+"head": "The Trail Blazers came back from a 14% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-11-29-orl-det": {
+"day": "2026-12-18",
+"hash": "e5b839c02f",
+"head": "The Magic came back from a 19% chance to beat the Pistons",
+"layout": 2
+},
+"games-2026-11-29-phx-uta": {
+"day": "2026-12-18",
+"hash": "4b2cdce92a",
+"head": "The Jazz came back from a 23% chance to beat the Suns",
+"layout": 2
+},
 "games-2026-11-30": {
 "day": "2026-12-18",
 "hash": "47d78a14fd",
 "head": "The Thunder won after falling to a 7% chance against the Nets",
+"layout": 2
+},
+"games-2026-11-30-bos-dal": {
+"day": "2026-12-18",
+"hash": "c58f29242e",
+"head": "The Celtics beat the Mavericks 125\u2013101",
+"layout": 2
+},
+"games-2026-11-30-den-det": {
+"day": "2026-12-18",
+"hash": "69a4237184",
+"head": "The Pistons beat the Nuggets 112\u201399",
+"layout": 2
+},
+"games-2026-11-30-lal-hou": {
+"day": "2026-12-18",
+"hash": "7cbbde69c2",
+"head": "The Rockets beat the Lakers 110\u2013105",
+"layout": 2
+},
+"games-2026-11-30-nop-sac": {
+"day": "2026-12-18",
+"hash": "75766e5775",
+"head": "The Pelicans beat the Kings 113\u2013105",
+"layout": 2
+},
+"games-2026-11-30-okc-bkn": {
+"day": "2026-12-18",
+"hash": "04fad8bbb2",
+"head": "The Thunder came back from a 7% chance to beat the Nets",
+"layout": 2
+},
+"games-2026-11-30-sas-mil": {
+"day": "2026-12-18",
+"hash": "f18bd70368",
+"head": "The Bucks came back from a 9% chance to beat the Spurs",
+"layout": 2
+},
+"games-2026-11-30-was-cha": {
+"day": "2026-12-18",
+"hash": "0c77b5ed17",
+"head": "The Hornets beat the Wizards 115\u2013103",
 "layout": 2
 },
 "games-2026-12-01": {
@@ -305,10 +2123,124 @@
 "head": "The Jazz won after falling to a 4% chance against the Warriors",
 "layout": 2
 },
+"games-2026-12-01-atl-mia": {
+"day": "2026-12-18",
+"hash": "b45b320742",
+"head": "The Heat beat the Hawks 105\u2013100",
+"layout": 2
+},
+"games-2026-12-01-ind-cle": {
+"day": "2026-12-18",
+"hash": "0aec94ed59",
+"head": "The Pacers came back from an 11% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-12-01-lac-phx": {
+"day": "2026-12-18",
+"hash": "ff52dd61ab",
+"head": "The Clippers beat the Suns as 33% underdogs",
+"layout": 2
+},
+"games-2026-12-01-mem-phi": {
+"day": "2026-12-18",
+"hash": "da9180c046",
+"head": "The 76ers came back from a 14% chance to beat the Grizzlies",
+"layout": 2
+},
+"games-2026-12-01-min-por": {
+"day": "2026-12-18",
+"hash": "31f73cbabe",
+"head": "The Timberwolves beat the Trail Blazers 113\u2013104",
+"layout": 2
+},
+"games-2026-12-01-nyk-chi": {
+"day": "2026-12-18",
+"hash": "85eb110d16",
+"head": "The Bulls came back from a 5% chance to beat the Knicks",
+"layout": 2
+},
+"games-2026-12-01-tor-hou": {
+"day": "2026-12-18",
+"hash": "6044cd27b1",
+"head": "The Rockets beat the Raptors 119\u2013114",
+"layout": 2
+},
+"games-2026-12-01-uta-gsw": {
+"day": "2026-12-18",
+"hash": "b9722c1396",
+"head": "The Jazz came back from a 4% chance to beat the Warriors",
+"layout": 2
+},
 "games-2026-12-02": {
 "day": "2026-12-18",
 "hash": "c617609244",
 "head": "The Timberwolves won after falling to a 6% chance against the Clippers",
+"layout": 2
+},
+"games-2026-12-02-bkn-okc": {
+"day": "2026-12-18",
+"hash": "6db5d4a1fb",
+"head": "The Nets came back from a 13% chance to beat the Thunder",
+"layout": 2
+},
+"games-2026-12-02-cha-bos": {
+"day": "2026-12-18",
+"hash": "4afe4f4e1d",
+"head": "The Celtics beat the Hornets 105\u201399",
+"layout": 2
+},
+"games-2026-12-02-den-phi": {
+"day": "2026-12-18",
+"hash": "c2d2e1b28f",
+"head": "The 76ers beat the Nuggets 119\u2013103",
+"layout": 2
+},
+"games-2026-12-02-ind-atl": {
+"day": "2026-12-18",
+"hash": "da3845e726",
+"head": "The Pacers came back from a 21% chance to beat the Hawks",
+"layout": 2
+},
+"games-2026-12-02-lal-nop": {
+"day": "2026-12-18",
+"hash": "745a552676",
+"head": "The Lakers came back from an 18% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-12-02-mem-det": {
+"day": "2026-12-18",
+"hash": "b9379ab3f7",
+"head": "The Pistons beat the Grizzlies 97\u201389",
+"layout": 2
+},
+"games-2026-12-02-min-lac": {
+"day": "2026-12-18",
+"hash": "d4e43eb4c1",
+"head": "The Timberwolves came back from a 6% chance to beat the Clippers",
+"layout": 2
+},
+"games-2026-12-02-nyk-mil": {
+"day": "2026-12-18",
+"hash": "9965174b2b",
+"head": "The Bucks came back from a 10% chance to beat the Knicks",
+"layout": 2
+},
+"games-2026-12-02-orl-dal": {
+"day": "2026-12-18",
+"hash": "64dc0b792d",
+"head": "The Magic came back from a 7% chance to beat the Mavericks",
+"layout": 2
+},
+"games-2026-12-02-sac-phx": {
+"day": "2026-12-18",
+"hash": "bbe25ef45a",
+"head": "The Suns beat the Kings 116\u2013101",
+"layout": 2
+},
+"games-2026-12-02-tor-sas": {
+"day": "2026-12-18",
+"hash": "0958efcbd2",
+"head": "The Spurs beat the Raptors 120\u2013109",
 "layout": 2
 },
 "games-2026-12-03": {
@@ -317,10 +2249,40 @@
 "head": "The Heat won after falling to a 22% chance against the Wizards",
 "layout": 2
 },
+"games-2026-12-03-cle-chi": {
+"day": "2026-12-18",
+"hash": "d30d9efc70",
+"head": "The Cavaliers beat the Bulls 116\u2013104",
+"layout": 2
+},
+"games-2026-12-03-uta-por": {
+"day": "2026-12-18",
+"hash": "01575e7cb4",
+"head": "The Trail Blazers beat the Jazz 118\u2013109",
+"layout": 2
+},
+"games-2026-12-03-was-mia": {
+"day": "2026-12-18",
+"hash": "9625e612d7",
+"head": "The Heat came back from a 22% chance to beat the Wizards",
+"layout": 2
+},
 "games-2026-12-04": {
 "day": "2026-12-18",
 "hash": "6796c25edc",
 "head": "The Hawks won after falling to a 16% chance against the 76ers",
+"layout": 2
+},
+"games-2026-12-04-phi-atl": {
+"day": "2026-12-18",
+"hash": "1920236ff0",
+"head": "The Hawks came back from a 16% chance to beat the 76ers",
+"layout": 2
+},
+"games-2026-12-04-sas-dal": {
+"day": "2026-12-18",
+"hash": "438ea1fef9",
+"head": "The Spurs beat the Mavericks 129\u2013122",
 "layout": 2
 },
 "games-2026-12-05": {
@@ -329,10 +2291,64 @@
 "head": "The Celtics won after falling to a 24% chance against the Pistons",
 "layout": 2
 },
+"games-2026-12-05-bos-det": {
+"day": "2026-12-18",
+"hash": "8d36ed8ada",
+"head": "The Celtics came back from a 24% chance to beat the Pistons",
+"layout": 2
+},
+"games-2026-12-05-mem-por": {
+"day": "2026-12-18",
+"hash": "ec04d20a43",
+"head": "The Grizzlies beat the Trail Blazers 102\u201388",
+"layout": 2
+},
 "games-2026-12-06": {
 "day": "2026-12-18",
 "hash": "cde9dbdef9",
 "head": "The Wizards won after falling to a 17% chance against the Knicks",
+"layout": 2
+},
+"games-2026-12-06-lac-min": {
+"day": "2026-12-18",
+"hash": "a0baf751e2",
+"head": "The Timberwolves beat the Clippers 105\u2013104",
+"layout": 2
+},
+"games-2026-12-06-lal-okc": {
+"day": "2026-12-18",
+"hash": "89ccd78809",
+"head": "The Lakers came back from a 21% chance to beat the Thunder",
+"layout": 2
+},
+"games-2026-12-06-mil-uta": {
+"day": "2026-12-18",
+"hash": "d3ba241186",
+"head": "The Jazz beat the Bucks 136\u2013109",
+"layout": 2
+},
+"games-2026-12-06-orl-cle": {
+"day": "2026-12-18",
+"hash": "c0c334c5a9",
+"head": "The Magic beat the Cavaliers 118\u2013105",
+"layout": 2
+},
+"games-2026-12-06-phx-hou": {
+"day": "2026-12-18",
+"hash": "eefc6e3d28",
+"head": "The Rockets beat the Suns 121\u2013110",
+"layout": 2
+},
+"games-2026-12-06-sac-den": {
+"day": "2026-12-18",
+"hash": "cc0bdba9bf",
+"head": "The Nuggets beat the Kings 115\u2013102",
+"layout": 2
+},
+"games-2026-12-06-was-nyk": {
+"day": "2026-12-18",
+"hash": "43e293dac4",
+"head": "The Wizards came back from a 17% chance to beat the Knicks",
 "layout": 2
 },
 "games-2026-12-07": {
@@ -341,10 +2357,46 @@
 "head": "The Warriors won after falling to a 13% chance against the Pelicans",
 "layout": 2
 },
+"games-2026-12-07-bkn-chi": {
+"day": "2026-12-18",
+"hash": "18b6ba4624",
+"head": "The Nets beat the Bulls 118\u201391",
+"layout": 2
+},
+"games-2026-12-07-cha-tor": {
+"day": "2026-12-18",
+"hash": "25b299f122",
+"head": "The Raptors beat the Hornets 117\u2013111",
+"layout": 2
+},
+"games-2026-12-07-gsw-nop": {
+"day": "2026-12-18",
+"hash": "44e97f940c",
+"head": "The Warriors came back from a 13% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-12-07-mia-ind": {
+"day": "2026-12-18",
+"hash": "71af4417f4",
+"head": "The Pacers beat the Heat 138\u2013110",
+"layout": 2
+},
 "games-2026-12-08": {
 "day": "2026-12-18",
 "hash": "530d5d6431",
 "head": "2 games, and the stretch that decided each",
+"layout": 2
+},
+"games-2026-12-08-bos-atl": {
+"day": "2026-12-18",
+"hash": "de0d8e52f2",
+"head": "The Celtics beat the Hawks 111\u201397",
+"layout": 2
+},
+"games-2026-12-08-sas-mem": {
+"day": "2026-12-18",
+"hash": "2eb97c4293",
+"head": "The Spurs beat the Grizzlies 109\u201391",
 "layout": 2
 },
 "games-2026-12-10": {
@@ -353,10 +2405,136 @@
 "head": "The Jazz won after falling to a 1% chance against the Lakers",
 "layout": 2
 },
+"games-2026-12-10-chi-orl": {
+"day": "2026-12-18",
+"hash": "4579daeb52",
+"head": "The Bulls came back from a 22% chance to beat the Magic",
+"layout": 2
+},
+"games-2026-12-10-cle-mia": {
+"day": "2026-12-18",
+"hash": "6b0387dddf",
+"head": "The Heat beat the Cavaliers 139\u201389",
+"layout": 2
+},
+"games-2026-12-10-den-gsw": {
+"day": "2026-12-18",
+"hash": "2c4f5e814f",
+"head": "The Warriors beat the Nuggets 142\u2013117",
+"layout": 2
+},
+"games-2026-12-10-det-phi": {
+"day": "2026-12-18",
+"hash": "75b8a42980",
+"head": "The Pistons beat the 76ers 110\u201393",
+"layout": 2
+},
+"games-2026-12-10-hou-lac": {
+"day": "2026-12-18",
+"hash": "7bbe799589",
+"head": "The Rockets beat the Clippers 127\u2013113",
+"layout": 2
+},
+"games-2026-12-10-ind-was": {
+"day": "2026-12-18",
+"hash": "616323b8e7",
+"head": "The Wizards came back from a 14% chance to beat the Pacers",
+"layout": 2
+},
+"games-2026-12-10-min-sac": {
+"day": "2026-12-18",
+"hash": "00c31740d2",
+"head": "The Kings came back from a 1% chance to beat the Timberwolves",
+"layout": 2
+},
+"games-2026-12-10-nop-bkn": {
+"day": "2026-12-18",
+"hash": "49cec918f0",
+"head": "The Nets beat the Pelicans 121\u2013116",
+"layout": 2
+},
+"games-2026-12-10-nyk-cha": {
+"day": "2026-12-18",
+"hash": "44ff3bdd2b",
+"head": "The Knicks came back from a 10% chance to beat the Hornets",
+"layout": 2
+},
+"games-2026-12-10-okc-phx": {
+"day": "2026-12-18",
+"hash": "856ae608a9",
+"head": "The Thunder beat the Suns 123\u2013104",
+"layout": 2
+},
+"games-2026-12-10-por-dal": {
+"day": "2026-12-18",
+"hash": "be086fe669",
+"head": "The Mavericks beat the Trail Blazers 129\u201395",
+"layout": 2
+},
+"games-2026-12-10-tor-mil": {
+"day": "2026-12-18",
+"hash": "72027b04e0",
+"head": "The Raptors beat the Bucks 130\u2013119",
+"layout": 2
+},
+"games-2026-12-10-uta-lal": {
+"day": "2026-12-18",
+"hash": "3c8ac8014f",
+"head": "The Jazz came back from a 1% chance to beat the Lakers",
+"layout": 2
+},
 "games-2026-12-12": {
 "day": "2026-12-18",
 "hash": "875c8e7aac",
 "head": "The Hornets won after falling to a 4% chance against the Wizards",
+"layout": 2
+},
+"games-2026-12-12-atl-por": {
+"day": "2026-12-18",
+"hash": "55ce2aa230",
+"head": "The Hawks came back from a 14% chance to beat the Trail Blazers",
+"layout": 2
+},
+"games-2026-12-12-cha-was": {
+"day": "2026-12-18",
+"hash": "96e6da9f41",
+"head": "The Hornets came back from a 4% chance to beat the Wizards",
+"layout": 2
+},
+"games-2026-12-12-den-uta": {
+"day": "2026-12-18",
+"hash": "7368df4c41",
+"head": "The Nuggets beat the Jazz 137\u2013123",
+"layout": 2
+},
+"games-2026-12-12-gsw-cle": {
+"day": "2026-12-18",
+"hash": "85d0119a48",
+"head": "The Warriors came back from a 20% chance to beat the Cavaliers",
+"layout": 2
+},
+"games-2026-12-12-mil-mem": {
+"day": "2026-12-18",
+"hash": "4164d85294",
+"head": "The Grizzlies beat the Bucks 136\u2013103",
+"layout": 2
+},
+"games-2026-12-12-min-phx": {
+"day": "2026-12-18",
+"hash": "e18b1eb02b",
+"head": "The Timberwolves beat the Suns 131\u2013119",
+"layout": 2
+},
+"games-2026-12-12-nyk-mia": {
+"day": "2026-12-18",
+"hash": "aeed4e6f61",
+"head": "The Heat beat the Knicks 104\u201398",
+"layout": 2
+},
+"games-2026-12-12-orl-phi": {
+"day": "2026-12-18",
+"hash": "7969692be5",
+"head": "The Magic beat the 76ers 118\u2013100",
 "layout": 2
 },
 "games-2026-12-13": {
@@ -365,10 +2543,112 @@
 "head": "The Bulls won after falling to an 11% chance against the Rockets",
 "layout": 2
 },
+"games-2026-12-13-bos-bkn": {
+"day": "2026-12-18",
+"hash": "f18ae4e1e1",
+"head": "The Celtics beat the Nets 115\u2013105",
+"layout": 2
+},
+"games-2026-12-13-det-ind": {
+"day": "2026-12-18",
+"hash": "8be127331c",
+"head": "The Pacers beat the Pistons 122\u2013108",
+"layout": 2
+},
+"games-2026-12-13-hou-chi": {
+"day": "2026-12-18",
+"hash": "9bcdf52853",
+"head": "The Bulls came back from an 11% chance to beat the Rockets",
+"layout": 2
+},
+"games-2026-12-13-lac-sas": {
+"day": "2026-12-18",
+"hash": "2002063d77",
+"head": "The Spurs came back from a 15% chance to beat the Clippers",
+"layout": 2
+},
+"games-2026-12-13-nop-sac": {
+"day": "2026-12-18",
+"hash": "4b818be1d2",
+"head": "The Pelicans beat the Kings 122\u2013110",
+"layout": 2
+},
+"games-2026-12-13-tor-okc": {
+"day": "2026-12-18",
+"hash": "ba3fe50ca9",
+"head": "The Thunder beat the Raptors 116\u2013110",
+"layout": 2
+},
 "games-2026-12-14": {
 "day": "2026-12-18",
 "hash": "ce70b7be61",
 "head": "The Nets won after falling to a 10% chance against the Pistons",
+"layout": 2
+},
+"games-2026-12-14-atl-phx": {
+"day": "2026-12-18",
+"hash": "2e47989104",
+"head": "The Suns beat the Hawks 124\u2013106",
+"layout": 2
+},
+"games-2026-12-14-bkn-det": {
+"day": "2026-12-18",
+"hash": "9a4d234cd9",
+"head": "The Nets came back from a 10% chance to beat the Pistons",
+"layout": 2
+},
+"games-2026-12-14-gsw-mem": {
+"day": "2026-12-18",
+"hash": "004be27043",
+"head": "The Grizzlies beat the Warriors 135\u2013129",
+"layout": 2
+},
+"games-2026-12-14-mia-chi": {
+"day": "2026-12-18",
+"hash": "0421cecfbe",
+"head": "The Heat beat the Bulls 125\u2013120",
+"layout": 2
+},
+"games-2026-12-14-mil-dal": {
+"day": "2026-12-18",
+"hash": "2f61cbb8bd",
+"head": "The Mavericks beat the Bucks 119\u2013104",
+"layout": 2
+},
+"games-2026-12-14-min-uta": {
+"day": "2026-12-18",
+"hash": "ff8b2fc0fb",
+"head": "The Timberwolves beat the Jazz 119\u2013115",
+"layout": 2
+},
+"games-2026-12-14-nop-lal": {
+"day": "2026-12-18",
+"hash": "dd4ce58337",
+"head": "The Lakers beat the Pelicans 111\u2013103",
+"layout": 2
+},
+"games-2026-12-14-nyk-hou": {
+"day": "2026-12-18",
+"hash": "667ef3b361",
+"head": "The Knicks beat the Rockets as 33% underdogs",
+"layout": 2
+},
+"games-2026-12-14-phi-orl": {
+"day": "2026-12-18",
+"hash": "acf5359434",
+"head": "The Magic beat the 76ers 133\u2013101",
+"layout": 2
+},
+"games-2026-12-14-tor-cha": {
+"day": "2026-12-18",
+"hash": "4a624203bf",
+"head": "The Hornets beat the Raptors 110\u201399",
+"layout": 2
+},
+"games-2026-12-14-was-bos": {
+"day": "2026-12-18",
+"hash": "6961287227",
+"head": "The Celtics beat the Wizards 134\u2013103",
 "layout": 2
 },
 "games-2026-12-15": {
@@ -377,10 +2657,100 @@
 "head": "The Nuggets won after falling to a 20% chance against the Trail Blazers",
 "layout": 2
 },
+"games-2026-12-15-den-por": {
+"day": "2026-12-18",
+"hash": "7518be496a",
+"head": "The Nuggets came back from a 20% chance to beat the Trail Blazers",
+"layout": 2
+},
+"games-2026-12-15-sas-cle": {
+"day": "2026-12-18",
+"hash": "71b7e3ad42",
+"head": "The Spurs beat the Cavaliers 117\u2013113",
+"layout": 2
+},
 "games-2026-12-16": {
 "day": "2026-12-18",
 "hash": "a588abc5b6",
 "head": "The Knicks won after falling to a 9% chance against the Pelicans",
+"layout": 2
+},
+"games-2026-12-16-cle-orl": {
+"day": "2026-12-18",
+"hash": "9001abf931",
+"head": "The Cavaliers beat the Magic 130\u2013112",
+"layout": 2
+},
+"games-2026-12-16-dal-bkn": {
+"day": "2026-12-18",
+"hash": "4a11b05b99",
+"head": "The Mavericks came back from a 20% chance to beat the Nets",
+"layout": 2
+},
+"games-2026-12-16-gsw-ind": {
+"day": "2026-12-18",
+"hash": "ff1640e681",
+"head": "The Pacers beat the Warriors 129\u2013106",
+"layout": 2
+},
+"games-2026-12-16-lac-cha": {
+"day": "2026-12-18",
+"hash": "56cf7fe950",
+"head": "The Hornets beat the Clippers 109\u201386",
+"layout": 2
+},
+"games-2026-12-16-lal-min": {
+"day": "2026-12-18",
+"hash": "058e5d4ea8",
+"head": "The Lakers beat the Timberwolves 121\u2013118",
+"layout": 2
+},
+"games-2026-12-16-mia-mem": {
+"day": "2026-12-18",
+"hash": "b3818ee1fb",
+"head": "The Grizzlies beat the Heat 113\u2013106",
+"layout": 2
+},
+"games-2026-12-16-mil-hou": {
+"day": "2026-12-18",
+"hash": "466d95a094",
+"head": "The Rockets beat the Bucks 122\u2013111",
+"layout": 2
+},
+"games-2026-12-16-nyk-nop": {
+"day": "2026-12-18",
+"hash": "323b94d94f",
+"head": "The Knicks came back from a 9% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-12-16-phx-det": {
+"day": "2026-12-18",
+"hash": "59994268a3",
+"head": "The Suns came back from a 19% chance to beat the Pistons",
+"layout": 2
+},
+"games-2026-12-16-sac-okc": {
+"day": "2026-12-18",
+"hash": "76552e0abb",
+"head": "The Thunder beat the Kings 113\u2013102",
+"layout": 2
+},
+"games-2026-12-16-sas-tor": {
+"day": "2026-12-18",
+"hash": "ae3cf1a335",
+"head": "The Spurs beat the Raptors 106\u201393",
+"layout": 2
+},
+"games-2026-12-16-uta-chi": {
+"day": "2026-12-18",
+"hash": "fe90be1821",
+"head": "The Bulls beat the Jazz 131\u201396",
+"layout": 2
+},
+"games-2026-12-16-was-bos": {
+"day": "2026-12-18",
+"hash": "0f34c5833c",
+"head": "The Celtics beat the Wizards 119\u2013114",
 "layout": 2
 },
 "games-2026-12-17": {
@@ -389,10 +2759,100 @@
 "head": "The Hawks won after falling to an 8% chance against the Nuggets",
 "layout": 2
 },
+"games-2026-12-17-atl-den": {
+"day": "2026-12-18",
+"hash": "347f66cdd8",
+"head": "The Hawks came back from an 8% chance to beat the Nuggets",
+"layout": 2
+},
+"games-2026-12-17-dal-phi": {
+"day": "2026-12-18",
+"hash": "8f64413016",
+"head": "The 76ers came back from a 25% chance to beat the Mavericks",
+"layout": 2
+},
+"games-2026-12-17-por-ind": {
+"day": "2026-12-18",
+"hash": "7baeeb05a7",
+"head": "The Trail Blazers beat the Pacers 108\u2013100",
+"layout": 2
+},
 "games-2026-12-18": {
 "day": "2026-12-18",
 "hash": "e025200c95",
 "head": "The Bulls won after falling to a 10% chance against the Spurs",
+"layout": 2
+},
+"games-2026-12-18-chi-sas": {
+"day": "2026-12-18",
+"hash": "22e72181ee",
+"head": "The Bulls came back from a 10% chance to beat the Spurs",
+"layout": 2
+},
+"games-2026-12-18-cle-det": {
+"day": "2026-12-18",
+"hash": "e64ceab992",
+"head": "The Pistons beat the Cavaliers 118\u2013109",
+"layout": 2
+},
+"games-2026-12-18-gsw-tor": {
+"day": "2026-12-18",
+"hash": "d5da8e98ee",
+"head": "The Raptors beat the Warriors 115\u2013112",
+"layout": 2
+},
+"games-2026-12-18-hou-mem": {
+"day": "2026-12-18",
+"hash": "629e16da63",
+"head": "The Rockets beat the Grizzlies 131\u2013104",
+"layout": 2
+},
+"games-2026-12-18-lac-mia": {
+"day": "2026-12-18",
+"hash": "b198ec95b4",
+"head": "The Heat beat the Clippers 117\u2013106",
+"layout": 2
+},
+"games-2026-12-18-lal-min": {
+"day": "2026-12-18",
+"hash": "d0a93e6111",
+"head": "The Lakers came back from a 21% chance to beat the Timberwolves",
+"layout": 2
+},
+"games-2026-12-18-nyk-was": {
+"day": "2026-12-18",
+"hash": "6d257b7cec",
+"head": "The Wizards beat the Knicks as 32% underdogs",
+"layout": 2
+},
+"games-2026-12-18-okc-cha": {
+"day": "2026-12-18",
+"hash": "45b08ceef6",
+"head": "The Hornets came back from a 19% chance to beat the Thunder",
+"layout": 2
+},
+"games-2026-12-18-orl-bkn": {
+"day": "2026-12-18",
+"hash": "aa07b01b64",
+"head": "The Magic beat the Nets 101\u201397",
+"layout": 2
+},
+"games-2026-12-18-phx-mil": {
+"day": "2026-12-18",
+"hash": "1f79c34ac8",
+"head": "The Suns beat the Bucks 119\u2013113",
+"layout": 2
+},
+"games-2026-12-18-sac-nop": {
+"day": "2026-12-18",
+"hash": "fb0be2d43a",
+"head": "The Kings came back from a 20% chance to beat the Pelicans",
+"layout": 2
+},
+"games-2026-12-18-uta-bos": {
+"day": "2026-12-18",
+"hash": "c7f16a7871",
+"head": "The Celtics beat the Jazz 144\u2013129",
 "layout": 2
 },
 "grizzlies": {
