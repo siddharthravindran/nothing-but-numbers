@@ -1,8 +1,8 @@
 {
 "76ers": {
-"day": "2026-12-18",
-"hash": "6eaf2c314e",
-"head": "The 76ers are projected 48\u201334",
+"day": "2026-12-19",
+"hash": "90e8f6cb46",
+"head": "The 76ers are projected 47\u201335",
 "layout": 2
 },
 "about": {
@@ -24,27 +24,27 @@
 "layout": 2
 },
 "bulls": {
-"day": "2026-12-18",
-"hash": "e6ad3b6d48",
-"head": "The Bulls are projected 34\u201348",
+"day": "2026-12-19",
+"hash": "bfe66133bd",
+"head": "The Bulls are projected 33\u201349",
 "layout": 2
 },
 "cavaliers": {
-"day": "2026-12-18",
-"hash": "e062eeb88d",
+"day": "2026-12-19",
+"hash": "cb35daa74e",
 "head": "The Cavaliers are projected 39\u201343",
 "layout": 2
 },
 "celtics": {
-"day": "2026-12-18",
-"hash": "d3fa0c4663",
+"day": "2026-12-19",
+"hash": "d2a7a2c41f",
 "head": "The Celtics are projected 58\u201324",
 "layout": 2
 },
 "clippers": {
-"day": "2026-12-18",
-"hash": "a50c4faa7b",
-"head": "The Clippers are projected 27\u201355",
+"day": "2026-12-19",
+"hash": "87d10672c2",
+"head": "The Clippers are projected 26\u201356",
 "layout": 2
 },
 "compare": {
@@ -2483,6 +2483,18 @@
 "head": "The Jazz came back from a 1% chance to beat the Lakers",
 "layout": 2
 },
+"games-2026-12-11": {
+"day": "2026-12-19",
+"hash": "17030a824b",
+"head": "1 game, and the stretch that decided each",
+"layout": 2
+},
+"games-2026-12-11-sas-bos": {
+"day": "2026-12-19",
+"hash": "d3e9f20c43",
+"head": "The Celtics beat the Spurs 94\u201384",
+"layout": 2
+},
 "games-2026-12-12": {
 "day": "2026-12-18",
 "hash": "875c8e7aac",
@@ -2855,21 +2867,51 @@
 "head": "The Celtics beat the Jazz 144\u2013129",
 "layout": 2
 },
+"games-2026-12-19": {
+"day": "2026-12-19",
+"hash": "edf66c6051",
+"head": "The Trail Blazers won after falling to a 5% chance against the Hornets",
+"layout": 2
+},
+"games-2026-12-19-chi-dal": {
+"day": "2026-12-19",
+"hash": "b3a966fe3c",
+"head": "The Mavericks beat the Bulls 128\u2013107",
+"layout": 2
+},
+"games-2026-12-19-lal-den": {
+"day": "2026-12-19",
+"hash": "dd6ff632ff",
+"head": "The Lakers beat the Nuggets 114\u2013106",
+"layout": 2
+},
+"games-2026-12-19-orl-atl": {
+"day": "2026-12-19",
+"hash": "764b0e438e",
+"head": "The Hawks beat the Magic 99\u201391",
+"layout": 2
+},
+"games-2026-12-19-por-cha": {
+"day": "2026-12-19",
+"hash": "66150bf86e",
+"head": "The Trail Blazers came back from a 5% chance to beat the Hornets",
+"layout": 2
+},
 "grizzlies": {
-"day": "2026-12-18",
-"hash": "ecefb822f2",
+"day": "2026-12-19",
+"hash": "2bcfe38b98",
 "head": "The Grizzlies are projected 46\u201336",
 "layout": 2
 },
 "hawks": {
-"day": "2026-12-18",
-"hash": "62a5947abd",
-"head": "The Hawks are projected 46\u201336",
+"day": "2026-12-19",
+"hash": "ae5f3c788a",
+"head": "The Hawks are projected 47\u201335",
 "layout": 2
 },
 "heat": {
-"day": "2026-12-18",
-"hash": "b35cba1e58",
+"day": "2026-12-19",
+"hash": "c51a536c4b",
 "head": "The Heat are projected 47\u201335",
 "layout": 2
 },
@@ -2880,8 +2922,8 @@
 "layout": 2
 },
 "index": {
-"day": "2026-12-18",
-"hash": "456936409d",
+"day": "2026-12-19",
+"hash": "546a16c9c6",
 "head": "Wembanyama is running away with MVP",
 "layout": 2
 },
@@ -2898,15 +2940,15 @@
 "layout": 2
 },
 "knicks": {
-"day": "2026-12-18",
-"hash": "44fd705913",
-"head": "The Knicks are projected 47\u201335",
+"day": "2026-12-19",
+"hash": "5d8eadb69c",
+"head": "The Knicks are projected 46\u201336",
 "layout": 2
 },
 "lakers": {
-"day": "2026-12-18",
-"hash": "0a62876c3a",
-"head": "The Lakers are projected 52\u201330",
+"day": "2026-12-19",
+"hash": "4326730140",
+"head": "The Lakers are projected 53\u201329",
 "layout": 2
 },
 "last-night": {
@@ -2916,14 +2958,14 @@
 "layout": 2
 },
 "latest-games": {
-"day": "2026-12-18",
-"hash": "ede7f92533",
-"head": "The Bulls won after falling to a 10% chance against the Spurs",
+"day": "2026-12-19",
+"hash": "140f117ce0",
+"head": "The Trail Blazers won after falling to a 5% chance against the Hornets",
 "layout": 2
 },
 "lineups": {
-"day": "2026-12-18",
-"hash": "4f54ed6762",
+"day": "2026-12-19",
+"hash": "8588ddb41f",
 "head": "Wembanyama and Fox top the NBA\u2019s pairs",
 "layout": 2
 },
@@ -2934,8 +2976,8 @@
 "layout": 2
 },
 "mavericks": {
-"day": "2026-12-18",
-"hash": "3a9088cc14",
+"day": "2026-12-19",
+"hash": "9de0c2f054",
 "head": "The Mavericks are projected 42\u201340",
 "layout": 2
 },
@@ -2952,9 +2994,9 @@
 "layout": 2
 },
 "nuggets": {
-"day": "2026-12-18",
-"hash": "37f8307594",
-"head": "The Nuggets are projected 43\u201339",
+"day": "2026-12-19",
+"hash": "1ff3bc99b3",
+"head": "The Nuggets are projected 44\u201338",
 "layout": 2
 },
 "pacers": {
@@ -2964,8 +3006,8 @@
 "layout": 2
 },
 "pelicans": {
-"day": "2026-12-18",
-"hash": "14c24c47ce",
+"day": "2026-12-19",
+"hash": "fd3d625964",
 "head": "The Pelicans are projected 26\u201356",
 "layout": 2
 },
@@ -2982,8 +3024,8 @@
 "layout": 2
 },
 "players": {
-"day": "2026-12-18",
-"hash": "af725735f2",
+"day": "2026-12-19",
+"hash": "3994047c72",
 "head": "Wembanyama has been the best player this season",
 "layout": 2
 },
@@ -6162,8 +6204,8 @@
 "layout": 2
 },
 "rockets": {
-"day": "2026-12-18",
-"hash": "8ee740506d",
+"day": "2026-12-19",
+"hash": "fdb7ddcc15",
 "head": "The Rockets are projected 56\u201326",
 "layout": 2
 },
@@ -6180,26 +6222,26 @@
 "layout": 2
 },
 "skills-catch-and-shoot": {
-"day": "2026-12-18",
-"hash": "2c4a28e60c",
+"day": "2026-12-19",
+"hash": "11e4cb2b81",
 "head": "Curry adds the most points on catch-and-shoot threes this season",
 "layout": 2
 },
 "skills-cutting": {
-"day": "2026-12-17",
-"hash": "934ac28b40",
+"day": "2026-12-19",
+"hash": "b7e2d87f22",
 "head": "Bitadze adds the most points on cuts this season",
 "layout": 2
 },
 "skills-defensive-playmaking": {
-"day": "2026-12-18",
-"hash": "041de19568",
+"day": "2026-12-19",
+"hash": "e8c63138ce",
 "head": "Daniels takes the ball away the most this season",
 "layout": 2
 },
 "skills-drives": {
-"day": "2026-12-18",
-"hash": "df1f065997",
+"day": "2026-12-19",
+"hash": "ed97c6c056",
 "head": "Mitchell adds the most points on drives this season",
 "layout": 2
 },
@@ -6216,62 +6258,62 @@
 "layout": 2
 },
 "skills-isolation": {
-"day": "2026-12-18",
-"hash": "e49671f710",
+"day": "2026-12-19",
+"hash": "63fb80d0ec",
 "head": "Harden adds the most points in isolation this season",
 "layout": 2
 },
 "skills-mid-range": {
-"day": "2026-12-18",
-"hash": "43cefd6ec4",
+"day": "2026-12-19",
+"hash": "06879bf629",
 "head": "Booker adds the most from mid-range this season",
 "layout": 2
 },
 "skills-offensive-rebounding": {
-"day": "2026-12-18",
-"hash": "beb20e063d",
+"day": "2026-12-19",
+"hash": "b49b00827e",
 "head": "Diabate grabs the biggest share of his team's misses this season",
 "layout": 2
 },
 "skills-pick-and-roll": {
-"day": "2026-12-18",
-"hash": "ec8c51fd3f",
+"day": "2026-12-19",
+"hash": "6725a1828e",
 "head": "Jerome adds the most points as a pick-and-roll ball handler this season",
 "layout": 2
 },
 "skills-post-ups": {
-"day": "2026-12-18",
-"hash": "e7a5b7beea",
+"day": "2026-12-19",
+"hash": "d6684a8700",
 "head": "Adebayo adds the most points in the post this season",
 "layout": 2
 },
 "skills-pull-up": {
-"day": "2026-12-18",
-"hash": "3f895fd949",
+"day": "2026-12-19",
+"hash": "d5ccf4a335",
 "head": "Spencer adds the most points on pull-up jumpers this season",
 "layout": 2
 },
 "skills-rim-protection": {
-"day": "2026-12-18",
-"hash": "8a9065f0b5",
+"day": "2026-12-19",
+"hash": "405f74ad16",
 "head": "Wembanyama saves the most points per shot at the rim this season",
 "layout": 2
 },
 "skills-roll-man": {
-"day": "2026-12-18",
-"hash": "9c43b8913d",
-"head": "Stewart adds the most points as a pick-and-roll screener this season",
+"day": "2026-12-19",
+"hash": "c38aae31cf",
+"head": "Wembanyama adds the most points as a pick-and-roll screener this season",
 "layout": 2
 },
 "skills-shot-making": {
-"day": "2026-12-18",
-"hash": "3737b863fb",
-"head": "Curry scores the most above expected on his shots this season",
+"day": "2026-12-19",
+"hash": "a96acc95f4",
+"head": "Don\u010di\u0107 scores the most above expected on his shots this season",
 "layout": 2
 },
 "skills-transition": {
-"day": "2026-12-18",
-"hash": "a8338b96a2",
+"day": "2026-12-19",
+"hash": "5a9547e34f",
 "head": "Grimes adds the most points in transition this season",
 "layout": 2
 },
@@ -6288,9 +6330,9 @@
 "layout": 2
 },
 "suns": {
-"day": "2026-12-18",
-"hash": "be934a6f7e",
-"head": "The Suns are projected 39\u201343",
+"day": "2026-12-19",
+"hash": "55c26711db",
+"head": "The Suns are projected 40\u201342",
 "layout": 2
 },
 "teams": {
@@ -6300,14 +6342,14 @@
 "layout": 2
 },
 "thunder": {
-"day": "2026-12-18",
-"hash": "7120b3f0a2",
+"day": "2026-12-19",
+"hash": "a3529dbc60",
 "head": "The Thunder are projected 46\u201336",
 "layout": 2
 },
 "timberwolves": {
-"day": "2026-12-18",
-"hash": "68aefe037a",
+"day": "2026-12-19",
+"hash": "1c022d4058",
 "head": "The Timberwolves are projected 51\u201331",
 "layout": 2
 },
@@ -6318,21 +6360,21 @@
 "layout": 2
 },
 "trail-blazers": {
-"day": "2026-12-18",
-"hash": "a7a93d1578",
+"day": "2026-12-19",
+"hash": "049ef25844",
 "head": "The Trail Blazers are projected 49\u201333",
 "layout": 2
 },
 "warriors": {
-"day": "2026-12-18",
-"hash": "46f4fff911",
+"day": "2026-12-19",
+"hash": "1a17893a58",
 "head": "The Warriors are projected 42\u201340",
 "layout": 2
 },
 "wizards": {
-"day": "2026-12-18",
-"hash": "ff3793b025",
-"head": "The Wizards are projected 31\u201351",
+"day": "2026-12-19",
+"hash": "c55ea58b98",
+"head": "The Wizards are projected 30\u201352",
 "layout": 2
 }
 }
