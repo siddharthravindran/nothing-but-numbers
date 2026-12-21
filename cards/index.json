@@ -2977,7 +2977,7 @@
 },
 "heat": {
 "day": "2026-12-20",
-"hash": "49149f1448",
+"hash": "67f0fb49c5",
 "head": "The Heat are projected 48\u201334",
 "layout": 2
 },
@@ -3036,9 +3036,9 @@
 "layout": 2
 },
 "magic": {
-"day": "2026-12-19",
-"hash": "8925a73a2c",
-"head": "The Magic are projected 42\u201340",
+"day": "2026-12-20",
+"hash": "acbab534c8",
+"head": "The Magic are projected 41\u201341",
 "layout": 2
 },
 "mavericks": {
@@ -5556,8 +5556,8 @@
 "layout": 2
 },
 "players-paolo-banchero": {
-"day": "2026-12-13",
-"hash": "6a5b79f89a",
+"day": "2026-12-20",
+"hash": "e11e415765",
 "head": "Paolo Banchero has the 11th costliest contract in the league for what he gives",
 "layout": 2
 },
@@ -6433,13 +6433,13 @@
 },
 "trail-blazers": {
 "day": "2026-12-20",
-"hash": "049ef25844",
+"hash": "6d721ff993",
 "head": "The Trail Blazers are projected 49\u201333",
 "layout": 2
 },
 "warriors": {
 "day": "2026-12-20",
-"hash": "2a7160167d",
+"hash": "18faab5ada",
 "head": "The Warriors are projected 43\u201339",
 "layout": 2
 },
