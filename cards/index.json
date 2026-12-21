@@ -1,7 +1,7 @@
 {
 "76ers": {
 "day": "2026-12-19",
-"hash": "8634fec054",
+"hash": "683f66770d",
 "head": "The 76ers are projected 48\u201334",
 "layout": 2
 },
@@ -25,7 +25,7 @@
 },
 "bulls": {
 "day": "2026-12-19",
-"hash": "2b9da270bb",
+"hash": "f49f14c9f6",
 "head": "The Bulls are projected 33\u201349",
 "layout": 2
 },
@@ -37,7 +37,7 @@
 },
 "celtics": {
 "day": "2026-12-19",
-"hash": "d3fa0c4663",
+"hash": "d5cbcb6408",
 "head": "The Celtics are projected 58\u201324",
 "layout": 2
 },
@@ -2971,7 +2971,7 @@
 },
 "magic": {
 "day": "2026-12-19",
-"hash": "b3631bb168",
+"hash": "8925a73a2c",
 "head": "The Magic are projected 42\u201340",
 "layout": 2
 },
@@ -2995,13 +2995,13 @@
 },
 "nuggets": {
 "day": "2026-12-19",
-"hash": "e5c6663106",
+"hash": "65550e60b7",
 "head": "The Nuggets are projected 44\u201338",
 "layout": 2
 },
 "pacers": {
 "day": "2026-12-19",
-"hash": "aa15862f24",
+"hash": "04a9597d30",
 "head": "The Pacers are projected 36\u201346",
 "layout": 2
 },
@@ -3013,7 +3013,7 @@
 },
 "pistons": {
 "day": "2026-12-19",
-"hash": "d879c11364",
+"hash": "9224539d48",
 "head": "The Pistons are projected 52\u201330",
 "layout": 2
 },
@@ -6199,13 +6199,13 @@
 },
 "raptors": {
 "day": "2026-12-19",
-"hash": "f5b7292b41",
+"hash": "cdabffeb0c",
 "head": "The Raptors are projected 41\u201341",
 "layout": 2
 },
 "rockets": {
 "day": "2026-12-19",
-"hash": "324894667a",
+"hash": "b7384577eb",
 "head": "The Rockets are projected 55\u201327",
 "layout": 2
 },
@@ -6319,8 +6319,8 @@
 },
 "spurs": {
 "day": "2026-12-19",
-"hash": "eefee32105",
-"head": "The Spurs are projected 60\u201322",
+"hash": "997e845dca",
+"head": "The Spurs are projected 61\u201321",
 "layout": 2
 },
 "standings": {
@@ -6349,7 +6349,7 @@
 },
 "timberwolves": {
 "day": "2026-12-19",
-"hash": "48fd13ddfa",
+"hash": "9bc6d47b70",
 "head": "The Timberwolves are projected 52\u201330",
 "layout": 2
 },
@@ -6367,13 +6367,13 @@
 },
 "warriors": {
 "day": "2026-12-19",
-"hash": "c6072ca9b0",
-"head": "The Warriors are projected 42\u201340",
+"hash": "18faab5ada",
+"head": "The Warriors are projected 43\u201339",
 "layout": 2
 },
 "wizards": {
 "day": "2026-12-19",
-"hash": "ca18bff704",
+"hash": "4f13089285",
 "head": "The Wizards are projected 30\u201352",
 "layout": 2
 }
