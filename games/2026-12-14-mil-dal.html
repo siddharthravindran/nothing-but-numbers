@@ -96,8 +96,9 @@ button.pill:hover{color:#EEF0F3;border-color:#3A3F48}
 .mark{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .heat{display:inline-block;padding:2px 6px;border-radius:4px;margin:-2px -6px -2px 0}
 .dsub{display:block;font-size:11px;line-height:1.25;font-weight:400;color:#7C828D;margin-top:1px;white-space:nowrap}
-.tap{cursor:pointer}.tap:hover{background:rgba(238,240,243,.025)}
-.more{all:unset;cursor:pointer;display:inline-block;width:18px;text-align:center;color:#7C828D}.more::before{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translate(-2px,-2px)}
+.taphint{margin:0;font-size:13px;color:#A3A8B2}.taphint span{display:inline-block;width:7px;height:7px;border:solid #A3A8B2;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);margin:0 9px 0 3px}
+.tap{cursor:pointer}.tap:hover{background:rgba(238,240,243,.06)}.tap:hover .more{color:#EEF0F3}
+.more{all:unset;cursor:pointer;display:inline-block;width:24px;text-align:center;color:#A3A8B2}.more::before{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
 .more[aria-expanded=true]{color:#EEF0F3}.more[aria-expanded=true]::before{transform:rotate(225deg) translate(-1px,-1px)}.more:focus-visible{outline:2px solid #6EA8FF;border-radius:4px}
 .pstat{grid-column:1/-1;display:grid;grid-template-columns:repeat(9,auto);justify-content:space-between;gap:8px;padding:10px 12px;margin-top:4px;background:#14161B;border-radius:8px;cursor:default}.pstat[hidden]{display:none}
 .pstat div{display:flex;flex-direction:column;gap:1px}.pstat b{font-size:15px !important;font-weight:600;color:#EEF0F3}.pstat span{font-size:11px;color:#7C828D}.pstat .allst{grid-column:1/-1;font-size:13px;color:#6EA8FF;padding-top:4px;justify-self:start}.pstat .allst:hover{text-decoration:underline}
@@ -107,8 +108,8 @@ button.sort{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:
 button.sort:hover{color:#EEF0F3}
 button.sort.on{color:var(--accent)}
 button.sort .arrow::after{content:"";}
-button.sort.on .arrow::after{content:"↓"}
-button.sort.on.up .arrow::after{content:"↑"}
+button.sort.on .arrow::after{content:"▼";font-size:8px}
+button.sort.on.up .arrow::after{content:"▲"}
 button.sort:focus-visible,button.pill:focus-visible{outline:2px solid #6EA8FF;outline-offset:2px}
 #herotrack b{color:#EEF0F3;font-weight:600}
 @media (max-width:600px){
