@@ -161,8 +161,8 @@ try { var gq = new URLSearchParams(location.search); if (gq.has("nocount")) loca
 </head>
 <body>
 <div class="page"><div style="height: 6px; margin: -40px -24px 0; background: #007AC1"></div><div style="height: 6px; margin: 0 -24px 30px; background: #EF3B24"></div><div class="wrap">
-<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div class="navr" style="display: flex; gap: 12px 24px; flex-wrap: wrap; align-items: center"><div class="navl"><a href="./">Awards</a><a href="latest-games.html">Games</a><span class="navdd"><a href="standings.html" aria-current="page" style="color: #EEF0F3">Teams<span class="ddc" aria-hidden="true">▾</span></a><span class="ddm" role="menu" aria-label="Teams pages"><a href="standings.html" role="menuitem">Projected standings</a><a href="ball-screens.html" role="menuitem">Ball-screen coverage</a><a href="play-types.html" role="menuitem">Play types</a><a href="shots.html" role="menuitem">Shot profile</a></span></span><span class="navdd"><a href="players.html">Players<span class="ddc" aria-hidden="true">▾</span></a><span class="ddm" role="menu" aria-label="Players pages"><a href="players.html" role="menuitem">All players</a><a href="compare.html" role="menuitem">Compare</a><a href="skills.html" role="menuitem">Skills</a><a href="contracts.html" role="menuitem">Contracts</a></span></span><a href="stats.html">Stats</a><a href="lineups.html">Lineups</a><a href="trade.html">Trades</a></div><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, teams" autocomplete="off"
-aria-label="Search players and teams" style="width: 190px; background: #14161B; border: 1px solid #23262D; border-radius: 8px; color: #EEF0F3;
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px"><a href="./" style="font-weight: 700; color: #EEF0F3; letter-spacing: -0.01em">Nothing But Numbers</a><div class="navr" style="display: flex; gap: 12px 24px; flex-wrap: wrap; align-items: center"><div class="navl"><a href="./">Awards</a><a href="latest-games.html">Games</a><span class="navdd"><a href="standings.html" aria-current="page" style="color: #EEF0F3">Teams<span class="ddc" aria-hidden="true">▾</span></a><span class="ddm" role="menu" aria-label="Teams pages"><a href="standings.html" role="menuitem">Projected standings</a><a href="ball-screens.html" role="menuitem">Ball-screen coverage</a><a href="play-types.html" role="menuitem">Play types</a><a href="shots.html" role="menuitem">Shot profile</a></span></span><span class="navdd"><a href="players.html">Players<span class="ddc" aria-hidden="true">▾</span></a><span class="ddm" role="menu" aria-label="Players pages"><a href="players.html" role="menuitem">All players</a><a href="compare.html" role="menuitem">Compare</a><a href="skills.html" role="menuitem">Skills</a><a href="contracts.html" role="menuitem">Contracts</a></span></span><a href="stats.html">Stats</a><a href="lineups.html">Lineups</a><a href="trade.html">Trades</a></div><div class="navs" style="position: relative"><input id="navq" type="search" placeholder="Search players, stats" autocomplete="off"
+aria-label="Search players, teams and stats" style="width: 190px; background: #14161B; border: 1px solid #23262D; border-radius: 8px; color: #EEF0F3;
 font: inherit; font-size: 13px; padding: 6px 10px"><div id="navr" style="display: none; position: absolute; right: 0; top: 36px; z-index: 30; min-width: 260px;
 background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px; flex-direction: column"></div></div>
 <script>(function () {
@@ -172,15 +172,17 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
   function show() {
     var v = fold(q.value.trim());
     if (!v) { box.style.display = "none"; return; }
-    hits = all.filter(function (x) { return fold(x[0]).split(/[ .'-]+/).some(function (w) { return w.indexOf(v) === 0; }) || fold(x[0]).indexOf(v) === 0; }).slice(0, 8);
+    var parts = v.split(/[ .'-]+/).filter(Boolean);           // every word typed starts a word of the name ("corner 3")
+    hits = all.filter(function (x) { var w = fold(x[0] + " " + (x[3] || "")).split(/[ .'-]+/);
+      return fold(x[0]).indexOf(v) === 0 || (parts.length && parts.every(function (p) { return w.some(function (y) { return y.indexOf(p) === 0; }); })); }).slice(0, 8);
     box.innerHTML = hits.length ? hits.map(function (x, i) { return '<a href="' + x[1] + '" style="padding: 7px 10px; border-radius: 6px; display: flex; justify-content: space-between; gap: 12px"' + (i ? '' : ' class="navhit"') + '><span style="color: #EEF0F3">' + x[0].replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</span><span style="color: #7C828D; font-size: 12px">' + (x[2] === "team" ? "team" : x[2]) + '</span></a>'; }).join("")
-      : '<span style="padding: 7px 10px; color: #7C828D">No player or team by that name</span>';
+      : '<span style="padding: 7px 10px; color: #7C828D">No player, team or stat by that name</span>';
     box.style.display = "flex";
   }
   q.addEventListener("focus", load);
   q.addEventListener("input", function () { load(); show(); });
   q.addEventListener("keydown", function (ev) { if (ev.key === "Enter" && hits.length) location.href = hits[0][1]; if (ev.key === "Escape") { q.value = ""; box.style.display = "none"; } });
-  document.addEventListener("click", function (ev) { if (!ev.target.closest(".navs")) box.style.display = "none"; });
+  document.addEventListener("click", function (ev) { if (!ev.target.closest(".navs") || ev.target.closest("#navr a")) box.style.display = "none"; });
 })();</script></div></nav><script>(function () { var l = document.querySelector(".navl"), a = l && l.querySelector('[aria-current]');
   if (a && l.scrollWidth > l.clientWidth && a.offsetLeft + a.offsetWidth - l.offsetLeft > l.clientWidth - 40) l.scrollLeft = a.offsetLeft - l.offsetLeft - 60; })();</script>
 <header class="hero" style="display: flex; flex-direction: column; gap: 14px">
