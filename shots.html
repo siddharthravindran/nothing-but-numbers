@@ -167,9 +167,22 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
     if (!v) { box.style.display = "none"; return; }
     var parts = v.split(/[ .'-]+/).filter(Boolean);           // every word typed starts a word of the name ("corner 3")
     hits = all.filter(function (x) { var w = fold(x[0] + " " + (x[3] || "")).split(/[ .'-]+/);
-      return fold(x[0]).indexOf(v) === 0 || (parts.length && parts.every(function (p) { return w.some(function (y) { return y.indexOf(p) === 0; }); })); }).slice(0, 8);
-    box.innerHTML = hits.length ? hits.map(function (x, i) { return '<a href="' + x[1] + '" style="padding: 7px 10px; border-radius: 6px; display: flex; justify-content: space-between; gap: 12px"' + (i ? '' : ' class="navhit"') + '><span style="color: #EEF0F3">' + x[0].replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</span><span style="color: #7C828D; font-size: 12px">' + (x[2] === "team" ? "team" : x[2]) + '</span></a>'; }).join("")
-      : '<span style="padding: 7px 10px; color: #7C828D">No player, team or stat by that name</span>';
+      return fold(x[0]).indexOf(v) === 0 || (parts.length && parts.every(function (p) { return w.some(function (y) { return y.indexOf(p) === 0; }); })); });
+    var exact = function (x) { return (" " + fold(x[3] || "") + " ").indexOf(" " + v + " ") >= 0 ? 0 : 1; };   // "steph" -> Curry first
+    hits = hits.map(function (x, i) { return [exact(x), i, x]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; })
+      .map(function (z) { return z[2]; }).slice(0, 8);
+    var near = false;
+    if (!hits.length && v.length >= 4) {                       // a typo ("jokich", "wembanyamma"): names one or two letters off
+      var ed = function (a, b) { var r = [], i, j, p; for (j = 0; j <= b.length; j++) r[j] = j;
+        for (i = 1; i <= a.length; i++) { p = r[0]; r[0] = i; for (j = 1; j <= b.length; j++) { var t = r[j]; r[j] = Math.min(r[j] + 1, r[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = t; } }
+        return r[b.length]; };
+      var best = all.map(function (x) { var w = fold(x[0]).split(/[ .'-]+/), d = 99;
+        parts.forEach(function (p) { if (p.length < 4) return; w.forEach(function (y) { d = Math.min(d, ed(p, y)); }); });
+        return [d, x]; }).filter(function (z) { return z[0] <= (v.length >= 7 ? 2 : 1); }).sort(function (a, b) { return a[0] - b[0]; });
+      hits = best.slice(0, 5).map(function (z) { return z[1]; }); near = hits.length > 0;
+    }
+    box.innerHTML = (near ? '<span style="padding: 4px 10px; color: #7C828D; font-size: 12px">Did you mean</span>' : "") + (hits.length ? hits.map(function (x, i) { return '<a href="' + x[1] + '" style="padding: 7px 10px; border-radius: 6px; display: flex; justify-content: space-between; gap: 12px"' + (i ? '' : ' class="navhit"') + '><span style="color: #EEF0F3">' + x[0].replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</span><span style="color: #7C828D; font-size: 12px">' + (x[2] === "team" ? "team" : x[2]) + '</span></a>'; }).join("")
+      : '<span style="padding: 7px 10px; color: #7C828D">No player, team or stat by that name</span>');
     box.style.display = "flex";
   }
   q.addEventListener("focus", load);
@@ -346,12 +359,15 @@ Shot locations and defender distance from NBA.com. Games through Dec 21.<div cla
     navigator.sendBeacon(EP+'/local', new Blob([b],{type:'text/plain'})); }catch(e){} }
   function start(t){ q.value=''; busy=true; grow(); body.classList.add('used'); body.classList.remove('ex'); say(t,'you');
     var wait=say('','bot'); wait.innerHTML='<span class="ask-dots"><span></span><span></span><span></span></span>'; body.scrollTop=body.scrollHeight; return wait; }
+  var chained=false;
   function done(){ busy=false; grow(); }
   function draw(wait,t,spec,through,choices){
     return answer().then(function(){ return window.NBNAsk.render(spec,{through:through,question:t}); }).then(function(r){
       wait.className='ask-msg bot ans'; wait.innerHTML=r.html;
       chips(wait,choices||[],'clarify'); chips(wait,r.options,'clarify',function(x){ return t+' (I mean '+x+')'; }); chips(wait,r.follow,'follow');
-      prev={question:t,spec:spec}; show(wait); done(); });
+      prev={question:t,spec:spec}; show(wait); done();
+      // a two-part question: the second part is asked next, by itself (once; its own answer can't chain another)
+      if(spec&&spec.second&&!chained){ chained=true; setTimeout(function(){ q.value=spec.second; send('second'); },350); } else chained=false; });
   }
   function local(t,spec,entry,choices){
     if(busy) return; var wait=start(t), t0=performance.now();
