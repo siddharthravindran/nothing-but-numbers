@@ -30,14 +30,14 @@
 "layout": 2
 },
 "cavaliers": {
-"day": "2026-12-21",
-"hash": "bd008a0b23",
+"day": "2026-12-22",
+"hash": "90f6960bff",
 "head": "The Cavaliers are projected 39\u201343",
 "layout": 2
 },
 "celtics": {
-"day": "2026-12-21",
-"hash": "9cbaba539e",
+"day": "2026-12-22",
+"hash": "59b16d0272",
 "head": "The Celtics are projected 58\u201324",
 "layout": 2
 },
@@ -3029,9 +3029,33 @@
 "head": "The Magic beat the Kings 136\u2013103",
 "layout": 2
 },
+"games-2026-12-22": {
+"day": "2026-12-22",
+"hash": "672a245a4c",
+"head": "The Wizards won after falling to an 18% chance against the Raptors",
+"layout": 2
+},
+"games-2026-12-22-dal-gsw": {
+"day": "2026-12-22",
+"hash": "b62aaa15ed",
+"head": "The Mavericks beat the Warriors 128\u2013118",
+"layout": 2
+},
+"games-2026-12-22-det-okc": {
+"day": "2026-12-22",
+"hash": "5e81b7d8c2",
+"head": "The Pistons beat the Thunder 127\u2013117",
+"layout": 2
+},
+"games-2026-12-22-tor-was": {
+"day": "2026-12-22",
+"hash": "c5d3aee99c",
+"head": "The Wizards came back from an 18% chance to beat the Raptors",
+"layout": 2
+},
 "grizzlies": {
-"day": "2026-12-21",
-"hash": "c325f646d6",
+"day": "2026-12-22",
+"hash": "f6a2476d90",
 "head": "The Grizzlies are projected 47\u201335",
 "layout": 2
 },
@@ -3048,21 +3072,21 @@
 "layout": 2
 },
 "hornets": {
-"day": "2026-12-21",
-"hash": "2c8e801a60",
+"day": "2026-12-22",
+"hash": "b4637c9cbf",
 "head": "The Hornets are projected 33\u201349",
 "layout": 2
 },
 "index": {
-"day": "2026-12-21",
-"hash": "0798640eca",
+"day": "2026-12-22",
+"hash": "caff6ad794",
 "head": "Wembanyama is running away with MVP",
 "layout": 2
 },
 "jazz": {
-"day": "2026-12-19",
-"hash": "df1eca7369",
-"head": "The Jazz are projected 27\u201355",
+"day": "2026-12-22",
+"hash": "599be614f8",
+"head": "The Jazz are projected 28\u201354",
 "layout": 2
 },
 "kings": {
@@ -3072,8 +3096,8 @@
 "layout": 2
 },
 "knicks": {
-"day": "2026-12-21",
-"hash": "0b2c63ac30",
+"day": "2026-12-22",
+"hash": "8322e84c08",
 "head": "The Knicks are projected 45\u201337",
 "layout": 2
 },
@@ -3090,14 +3114,14 @@
 "layout": 2
 },
 "latest-games": {
-"day": "2026-12-21",
-"hash": "a4c8d858a8",
-"head": "The Suns won after falling to a 7% chance against the Timberwolves",
+"day": "2026-12-22",
+"hash": "92fb285571",
+"head": "The Wizards won after falling to an 18% chance against the Raptors",
 "layout": 2
 },
 "lineups": {
-"day": "2026-12-21",
-"hash": "10654a3e04",
+"day": "2026-12-22",
+"hash": "0a0cb42d7e",
 "head": "Wembanyama and Fox top the NBA\u2019s pairs",
 "layout": 2
 },
@@ -3108,9 +3132,9 @@
 "layout": 2
 },
 "mavericks": {
-"day": "2026-12-21",
-"hash": "4fae31bc0e",
-"head": "The Mavericks are projected 43\u201339",
+"day": "2026-12-22",
+"hash": "52d90a8515",
+"head": "The Mavericks are projected 44\u201338",
 "layout": 2
 },
 "method": {
@@ -3126,8 +3150,8 @@
 "layout": 2
 },
 "nuggets": {
-"day": "2026-12-21",
-"hash": "0711e27df6",
+"day": "2026-12-22",
+"hash": "2746f5d0bd",
 "head": "The Nuggets are projected 45\u201337",
 "layout": 2
 },
@@ -3144,9 +3168,9 @@
 "layout": 2
 },
 "pistons": {
-"day": "2026-12-20",
-"hash": "40460c8579",
-"head": "The Pistons are projected 52\u201330",
+"day": "2026-12-22",
+"hash": "5de3c627e6",
+"head": "The Pistons are projected 53\u201329",
 "layout": 2
 },
 "play-types": {
@@ -3156,8 +3180,8 @@
 "layout": 2
 },
 "players": {
-"day": "2026-12-21",
-"hash": "dd97c83bba",
+"day": "2026-12-22",
+"hash": "d0f5955ac4",
 "head": "Wembanyama has been the best player this season",
 "layout": 2
 },
@@ -3210,9 +3234,9 @@
 "layout": 2
 },
 "players-adou-thiero": {
-"day": "2026-12-15",
-"hash": "202d249cfe",
-"head": "Adou Thiero has played 10 games for the Lakers this season",
+"day": "2026-12-22",
+"hash": "6ea2f9570c",
+"head": "Adou Thiero has played 12 games for the Lakers this season",
 "layout": 2
 },
 "players-aj-dybantsa": {
@@ -3252,15 +3276,15 @@
 "layout": 2
 },
 "players-alex-karaban": {
-"day": "2026-12-15",
-"hash": "8612829777",
-"head": "Alex Karaban has played 9 games for the Kings this season",
+"day": "2026-12-22",
+"hash": "efbdeaafa5",
+"head": "Alex Karaban has played 10 games for the Kings this season",
 "layout": 2
 },
 "players-alex-morales": {
-"day": "2026-12-15",
-"hash": "02339730fb",
-"head": "Alex Morales has played 12 games for the Magic this season",
+"day": "2026-12-22",
+"hash": "7976051035",
+"head": "Alex Morales has played 14 games for the Magic this season",
 "layout": 2
 },
 "players-alex-sarr": {
@@ -3288,9 +3312,9 @@
 "layout": 2
 },
 "players-alpha-diallo": {
-"day": "2026-12-15",
-"hash": "d80f0a0cdc",
-"head": "Alpha Diallo has played 9 games for the Nuggets this season",
+"day": "2026-12-22",
+"hash": "2572774c03",
+"head": "Alpha Diallo has played 10 games for the Nuggets this season",
 "layout": 2
 },
 "players-amari-williams": {
@@ -3378,9 +3402,9 @@
 "layout": 2
 },
 "players-baba-miller": {
-"day": "2026-12-15",
-"hash": "05941eae6e",
-"head": "Baba Miller has played 19 games for the Clippers this season",
+"day": "2026-12-22",
+"hash": "44a72fe545",
+"head": "Baba Miller rates -0.7, 192nd of 329 rotation players",
 "layout": 2
 },
 "players-bam-adebayo": {
@@ -3432,9 +3456,9 @@
 "layout": 2
 },
 "players-blake-wesley": {
-"day": "2026-12-15",
-"hash": "c67e0af964",
-"head": "Blake Wesley has played 2 games for the Clippers this season",
+"day": "2026-12-22",
+"hash": "f9bf57d3bb",
+"head": "Blake Wesley has played 4 games for the Pacers this season",
 "layout": 2
 },
 "players-bobby-portis-jr": {
@@ -3450,9 +3474,9 @@
 "layout": 2
 },
 "players-bogoljub-markovic": {
-"day": "2026-12-15",
-"hash": "59458e6b0f",
-"head": "Bogoljub Markovic has played 3 games for the Bucks this season",
+"day": "2026-12-22",
+"hash": "fa05cdd07a",
+"head": "Bogoljub Markovic has played 4 games for the Bucks this season",
 "layout": 2
 },
 "players-bones-hyland": {
@@ -3528,15 +3552,15 @@
 "layout": 2
 },
 "players-brooks-barnhizer": {
-"day": "2026-12-15",
-"hash": "683d038d41",
-"head": "Brooks Barnhizer has played 15 games for the Thunder this season",
+"day": "2026-12-22",
+"hash": "53011a5433",
+"head": "Brooks Barnhizer has played 19 games for the Thunder this season",
 "layout": 2
 },
 "players-bruce-thornton": {
-"day": "2026-12-15",
-"hash": "8e171a1f61",
-"head": "Bruce Thornton has played 14 games for the Rockets this season",
+"day": "2026-12-22",
+"hash": "5aa71af1f0",
+"head": "Bruce Thornton has played 15 games for the Rockets this season",
 "layout": 2
 },
 "players-bryce-hopkins": {
@@ -3588,9 +3612,9 @@
 "layout": 2
 },
 "players-cam-christie": {
-"day": "2026-12-15",
-"hash": "47207f8be8",
-"head": "Cam Christie has played 9 games for the Clippers this season",
+"day": "2026-12-22",
+"hash": "5fef3eb277",
+"head": "Cam Christie has played 11 games for the Clippers this season",
 "layout": 2
 },
 "players-cam-spencer": {
@@ -3618,9 +3642,9 @@
 "layout": 2
 },
 "players-cameron-carr": {
-"day": "2026-12-15",
-"hash": "e0ab4048b4",
-"head": "Cameron Carr has played 8 games for the Lakers this season",
+"day": "2026-12-22",
+"hash": "dbaceeaf03",
+"head": "Cameron Carr has played 9 games for the Lakers this season",
 "layout": 2
 },
 "players-cameron-johnson": {
@@ -3672,9 +3696,9 @@
 "layout": 2
 },
 "players-chaz-lanier": {
-"day": "2026-12-15",
-"hash": "b855aee12c",
-"head": "Chaz Lanier has played 14 games for the Pistons this season",
+"day": "2026-12-22",
+"hash": "f5d799efae",
+"head": "Chaz Lanier has played 16 games for the Pistons this season",
 "layout": 2
 },
 "players-chet-holmgren": {
@@ -3696,9 +3720,9 @@
 "layout": 2
 },
 "players-chris-youngblood": {
-"day": "2026-12-15",
-"hash": "3255d10159",
-"head": "Chris Youngblood has played 10 games for the Trail Blazers this season",
+"day": "2026-12-22",
+"hash": "d438282802",
+"head": "Chris Youngblood has played 11 games for the Trail Blazers this season",
 "layout": 2
 },
 "players-christian-anderson": {
@@ -3744,9 +3768,9 @@
 "layout": 2
 },
 "players-colin-castleton": {
-"day": "2026-12-15",
-"hash": "eff2dc45b0",
-"head": "Colin Castleton has played 5 games for the Magic this season",
+"day": "2026-12-22",
+"hash": "242d54458e",
+"head": "Colin Castleton has played 7 games for the Magic this season",
 "layout": 2
 },
 "players-collin-gillespie": {
@@ -3780,9 +3804,9 @@
 "layout": 2
 },
 "players-cormac-ryan": {
-"day": "2026-12-15",
-"hash": "0a124c20f5",
-"head": "Cormac Ryan has played 1 game for the Bucks this season",
+"day": "2026-12-22",
+"hash": "ebab4e18a0",
+"head": "Cormac Ryan has played 4 games for the Bucks this season",
 "layout": 2
 },
 "players-craig-porter-jr": {
@@ -3804,9 +3828,9 @@
 "layout": 2
 },
 "players-dailyn-swain": {
-"day": "2026-12-15",
-"hash": "22cf18f1ed",
-"head": "Dailyn Swain has played 7 games for the Bulls this season",
+"day": "2026-12-22",
+"hash": "104aefeb8a",
+"head": "Dailyn Swain has played 9 games for the Bulls this season",
 "layout": 2
 },
 "players-dalen-terry": {
@@ -3870,9 +3894,9 @@
 "layout": 2
 },
 "players-david-jones-garcia": {
-"day": "2026-12-15",
-"hash": "daf92935fc",
-"head": "David Jones Garcia has played 7 games for the Spurs this season",
+"day": "2026-12-22",
+"hash": "02e16d0070",
+"head": "David Jones Garcia has played 10 games for the Spurs this season",
 "layout": 2
 },
 "players-davion-mitchell": {
@@ -4080,9 +4104,9 @@
 "layout": 2
 },
 "players-duop-reath": {
-"day": "2026-12-15",
-"hash": "a50d4a3550",
-"head": "Duop Reath has played 8 games for the Suns this season",
+"day": "2026-12-22",
+"hash": "83e09c9395",
+"head": "Duop Reath has played 9 games for the Suns this season",
 "layout": 2
 },
 "players-dylan-cardwell": {
@@ -4110,9 +4134,9 @@
 "layout": 2
 },
 "players-ebuka-okorie": {
-"day": "2026-12-15",
-"hash": "8bb8f1d05e",
-"head": "Ebuka Okorie has played 8 games for the Pistons this season",
+"day": "2026-12-22",
+"hash": "ca5c52c4ef",
+"head": "Ebuka Okorie is under contract with the Pistons through 2029-30",
 "layout": 2
 },
 "players-egor-demin": {
@@ -4122,9 +4146,9 @@
 "layout": 2
 },
 "players-elijah-harkless": {
-"day": "2026-12-15",
-"hash": "92d7858410",
-"head": "Elijah Harkless has played 11 games for the Pistons this season",
+"day": "2026-12-22",
+"hash": "fc224db579",
+"head": "Elijah Harkless has played 12 games for the Pistons this season",
 "layout": 2
 },
 "players-emanuel-sharp": {
@@ -4218,15 +4242,15 @@
 "layout": 2
 },
 "players-graham-ike": {
-"day": "2026-12-15",
-"hash": "73dc8467e6",
-"head": "Graham Ike has played 15 games for the Warriors this season",
+"day": "2026-12-22",
+"hash": "f778dd5cc8",
+"head": "Graham Ike has played 17 games for the Warriors this season",
 "layout": 2
 },
 "players-grant-nelson": {
-"day": "2026-12-15",
-"hash": "e27be7d503",
-"head": "Grant Nelson has played 9 games for the Nets this season",
+"day": "2026-12-22",
+"hash": "830c6aedae",
+"head": "Grant Nelson has played 13 games for the Nets this season",
 "layout": 2
 },
 "players-grant-williams": {
@@ -4308,9 +4332,9 @@
 "layout": 2
 },
 "players-isaiah-crawford": {
-"day": "2026-12-15",
-"hash": "143831d417",
-"head": "Isaiah Crawford has played 16 games for the Rockets this season",
+"day": "2026-12-22",
+"hash": "90c69e7f7e",
+"head": "Isaiah Crawford has played 18 games for the Rockets this season",
 "layout": 2
 },
 "players-isaiah-evans": {
@@ -4356,9 +4380,9 @@
 "layout": 2
 },
 "players-ja-kobi-gillespie": {
-"day": "2026-12-15",
-"hash": "8610a36a2f",
-"head": "Ja'Kobi Gillespie has played 7 games for the Spurs this season",
+"day": "2026-12-22",
+"hash": "81fbd679ed",
+"head": "Ja'Kobi Gillespie has played 11 games for the Spurs this season",
 "layout": 2
 },
 "players-ja-morant": {
@@ -4380,9 +4404,9 @@
 "layout": 2
 },
 "players-jaden-akins": {
-"day": "2026-12-15",
-"hash": "b3291123d8",
-"head": "Jaden Akins has played 2 games for the Knicks this season",
+"day": "2026-12-22",
+"hash": "38d78a4091",
+"head": "Jaden Akins has played 3 games for the Knicks this season",
 "layout": 2
 },
 "players-jaden-bradley": {
@@ -4458,9 +4482,9 @@
 "layout": 2
 },
 "players-jalen-pickett": {
-"day": "2026-12-15",
-"hash": "9c404cf8dc",
-"head": "Jalen Pickett has played 6 games for the Clippers this season",
+"day": "2026-12-22",
+"hash": "6a1d085b1b",
+"head": "Jalen Pickett has played 8 games for the Clippers this season",
 "layout": 2
 },
 "players-jalen-slawson": {
@@ -4488,9 +4512,9 @@
 "layout": 2
 },
 "players-jalen-wilson": {
-"day": "2026-12-15",
-"hash": "952845ead4",
-"head": "Jalen Wilson has played 1 game for the Hawks this season",
+"day": "2026-12-22",
+"hash": "af2c7031c1",
+"head": "Jalen Wilson has played 2 games for the Hawks this season",
 "layout": 2
 },
 "players-jamal-cain": {
@@ -4524,9 +4548,9 @@
 "layout": 2
 },
 "players-james-wiseman": {
-"day": "2026-12-15",
-"hash": "11ae563c4a",
-"head": "James Wiseman has played 15 games for the Knicks this season",
+"day": "2026-12-22",
+"hash": "6fcb94336b",
+"head": "James Wiseman rates -2.2, 297th of 329 rotation players",
 "layout": 2
 },
 "players-jamison-battle": {
@@ -4722,15 +4746,15 @@
 "layout": 2
 },
 "players-john-ukomadu": {
-"day": "2026-12-15",
-"hash": "1f3f880bdc",
-"head": "John Ukomadu has played 1 game for the Wizards this season",
+"day": "2026-12-22",
+"hash": "272a012ef4",
+"head": "John Ukomadu has played 2 games for the Wizards this season",
 "layout": 2
 },
 "players-johni-broome": {
-"day": "2026-12-15",
-"hash": "520798cf15",
-"head": "Johni Broome has played 4 games for the Timberwolves this season",
+"day": "2026-12-22",
+"hash": "344f592bee",
+"head": "Johni Broome has played 7 games for the Timberwolves this season",
 "layout": 2
 },
 "players-johnny-furphy": {
@@ -4812,9 +4836,9 @@
 "layout": 2
 },
 "players-josh-dix": {
-"day": "2026-12-15",
-"hash": "18f71812ef",
-"head": "Josh Dix has played 11 games for the Thunder this season",
+"day": "2026-12-22",
+"hash": "6deddca125",
+"head": "Josh Dix has played 14 games for the Thunder this season",
 "layout": 2
 },
 "players-josh-giddey": {
@@ -4848,9 +4872,9 @@
 "layout": 2
 },
 "players-joshua-jefferson": {
-"day": "2026-12-15",
-"hash": "38bf234910",
-"head": "Joshua Jefferson has played 1 game for the Nets this season",
+"day": "2026-12-22",
+"hash": "d3f042b5e1",
+"head": "Joshua Jefferson has played 2 games for the Nets this season",
 "layout": 2
 },
 "players-jrue-holiday": {
@@ -5058,9 +5082,9 @@
 "layout": 2
 },
 "players-kobe-brown": {
-"day": "2026-12-15",
-"hash": "a31c7a7b3d",
-"head": "Kobe Brown has played 9 games for the Pacers this season",
+"day": "2026-12-22",
+"hash": "75eaa5998a",
+"head": "Kobe Brown has played 10 games for the Pacers this season",
 "layout": 2
 },
 "players-kobe-bufkin": {
@@ -5226,15 +5250,15 @@
 "layout": 2
 },
 "players-malachi-smith": {
-"day": "2026-12-15",
-"hash": "f2bbc52ec1",
-"head": "Malachi Smith has played 6 games for the Raptors this season",
+"day": "2026-12-22",
+"hash": "e2a0139868",
+"head": "Malachi Smith has played 10 games for the Raptors this season",
 "layout": 2
 },
 "players-malevy-leons": {
-"day": "2026-12-15",
-"hash": "64f5d5050c",
-"head": "Malevy Leons has played 13 games for the Warriors this season",
+"day": "2026-12-22",
+"hash": "1f5a9eb2c6",
+"head": "Malevy Leons has played 15 games for the Warriors this season",
 "layout": 2
 },
 "players-malik-dia": {
@@ -5250,9 +5274,9 @@
 "layout": 2
 },
 "players-maliq-brown": {
-"day": "2026-12-15",
-"hash": "bda1494160",
-"head": "Maliq Brown has played 2 games for the Spurs this season",
+"day": "2026-12-22",
+"hash": "e5768f108b",
+"head": "Maliq Brown has played 3 games for the Spurs this season",
 "layout": 2
 },
 "players-marcus-sasser": {
@@ -5460,9 +5484,9 @@
 "layout": 2
 },
 "players-nate-bittle": {
-"day": "2026-12-15",
-"hash": "8bdaf336f5",
-"head": "Nate Bittle has played 3 games for the Raptors this season",
+"day": "2026-12-22",
+"hash": "36d1e1a64a",
+"head": "Nate Bittle has played 6 games for the Raptors this season",
 "layout": 2
 },
 "players-naz-reid": {
@@ -5484,9 +5508,9 @@
 "layout": 2
 },
 "players-nick-martinelli": {
-"day": "2026-12-15",
-"hash": "be1c7a5851",
-"head": "Nick Martinelli has played 6 games for the Clippers this season",
+"day": "2026-12-22",
+"hash": "ff1afffe31",
+"head": "Nick Martinelli has played 9 games for the Clippers this season",
 "layout": 2
 },
 "players-nick-richards": {
@@ -5520,9 +5544,9 @@
 "layout": 2
 },
 "players-nikola-topic": {
-"day": "2026-12-15",
-"hash": "3678044084",
-"head": "Nikola Topic has played 5 games for the Thunder this season",
+"day": "2026-12-22",
+"hash": "803e92da83",
+"head": "Nikola Topic has played 9 games for the Thunder this season",
 "layout": 2
 },
 "players-nikola-vucevic": {
@@ -5562,9 +5586,9 @@
 "layout": 2
 },
 "players-norchad-omier": {
-"day": "2026-12-15",
-"hash": "9ca7aa27ec",
-"head": "Norchad Omier has played 10 games for the Cavaliers this season",
+"day": "2026-12-22",
+"hash": "cdac58febf",
+"head": "Norchad Omier has played 12 games for the Cavaliers this season",
 "layout": 2
 },
 "players-norman-powell": {
@@ -5622,9 +5646,9 @@
 "layout": 2
 },
 "players-pacome-dadiet": {
-"day": "2026-12-15",
-"hash": "8878b2f7e9",
-"head": "Pacome Dadiet has played 12 games for the Knicks this season",
+"day": "2026-12-22",
+"hash": "cc29c9019f",
+"head": "Pacome Dadiet has played 14 games for the Knicks this season",
 "layout": 2
 },
 "players-paolo-banchero": {
@@ -5646,9 +5670,9 @@
 "layout": 2
 },
 "players-pat-spencer": {
-"day": "2026-12-15",
-"hash": "a604cbbc2d",
-"head": "Pat Spencer has played 7 games for the Suns this season",
+"day": "2026-12-22",
+"hash": "81e4a1ca48",
+"head": "Pat Spencer has played 8 games for the Suns this season",
 "layout": 2
 },
 "players-patrick-williams": {
@@ -5736,9 +5760,9 @@
 "layout": 2
 },
 "players-rayj-dennis": {
-"day": "2026-12-15",
-"hash": "aa437e882a",
-"head": "RayJ Dennis has played 6 games for the Hawks this season",
+"day": "2026-12-22",
+"hash": "8c8bf64ca1",
+"head": "RayJ Dennis has played 8 games for the Hawks this season",
 "layout": 2
 },
 "players-reece-beekman": {
@@ -5982,9 +6006,9 @@
 "layout": 2
 },
 "players-tarris-reed-jr": {
-"day": "2026-12-15",
-"hash": "cfd83ba69d",
-"head": "Tarris Reed Jr. has played 16 games for the Spurs this season",
+"day": "2026-12-22",
+"hash": "0a9ba53a9d",
+"head": "Tarris Reed Jr. has played 20 games for the Spurs this season",
 "layout": 2
 },
 "players-taurean-prince": {
@@ -6048,9 +6072,9 @@
 "layout": 2
 },
 "players-tolu-smith": {
-"day": "2026-12-15",
-"hash": "bebf702b44",
-"head": "Tolu Smith has played 15 games for the Pistons this season",
+"day": "2026-12-22",
+"hash": "3df7062b2a",
+"head": "Tolu Smith has played 17 games for the Pistons this season",
 "layout": 2
 },
 "players-tony-bradley": {
@@ -6078,9 +6102,9 @@
 "layout": 2
 },
 "players-tre-donaldson": {
-"day": "2026-12-15",
-"hash": "c97e8cda24",
-"head": "Tre Donaldson has played 3 games for the Heat this season",
+"day": "2026-12-22",
+"hash": "23ec03b257",
+"head": "Tre Donaldson has played 4 games for the Heat this season",
 "layout": 2
 },
 "players-tre-johnson": {
@@ -6138,8 +6162,8 @@
 "layout": 2
 },
 "players-tristan-vukcevic": {
-"day": "2026-12-15",
-"hash": "2fe7596733",
+"day": "2026-12-22",
+"hash": "eaa98f79a5",
 "head": "Tristan Vukcevic is under contract with the Wizards through 2027-28",
 "layout": 2
 },
@@ -6150,9 +6174,9 @@
 "layout": 2
 },
 "players-tyler-bilodeau": {
-"day": "2026-12-15",
-"hash": "7a357adb11",
-"head": "Tyler Bilodeau has played 3 games for the Nets this season",
+"day": "2026-12-22",
+"hash": "a771658ac2",
+"head": "Tyler Bilodeau has played 4 games for the Nets this season",
 "layout": 2
 },
 "players-tyler-herro": {
@@ -6168,9 +6192,9 @@
 "layout": 2
 },
 "players-tyler-nickel": {
-"day": "2026-12-15",
-"hash": "c2e6fef8b1",
-"head": "Tyler Nickel has played 3 games for the Knicks this season",
+"day": "2026-12-22",
+"hash": "f56e658c2f",
+"head": "Tyler Nickel has played 4 games for the Knicks this season",
 "layout": 2
 },
 "players-tyrese-haliburton": {
@@ -6252,9 +6276,9 @@
 "layout": 2
 },
 "players-yang-hansen": {
-"day": "2026-12-15",
-"hash": "604e2005cf",
-"head": "Yang Hansen has played 11 games for the Trail Blazers this season",
+"day": "2026-12-22",
+"hash": "d3ad1e8a3c",
+"head": "Yang Hansen has played 12 games for the Trail Blazers this season",
 "layout": 2
 },
 "players-yanic-konan-niederhauser": {
@@ -6330,20 +6354,20 @@
 "layout": 2
 },
 "players-zyon-pullin": {
-"day": "2026-12-15",
-"hash": "68a84493dd",
-"head": "Zyon Pullin has played 12 games for the Timberwolves this season",
+"day": "2026-12-22",
+"hash": "12cbd1a81d",
+"head": "Zyon Pullin rates +0.5, 96th of 329 rotation players",
 "layout": 2
 },
 "raptors": {
-"day": "2026-12-21",
-"hash": "4acf84f5c4",
-"head": "The Raptors are projected 42\u201340",
+"day": "2026-12-22",
+"hash": "09ed5037bf",
+"head": "The Raptors are projected 41\u201341",
 "layout": 2
 },
 "rockets": {
-"day": "2026-12-21",
-"hash": "0f7bf3548a",
+"day": "2026-12-22",
+"hash": "b7384577eb",
 "head": "The Rockets are projected 55\u201327",
 "layout": 2
 },
@@ -6360,44 +6384,44 @@
 "layout": 2
 },
 "skills-catch-and-shoot": {
-"day": "2026-12-21",
-"hash": "788720b0f0",
+"day": "2026-12-22",
+"hash": "1950fb2f5d",
 "head": "Curry adds the most points on catch-and-shoot threes this season",
 "layout": 2
 },
 "skills-cutting": {
-"day": "2026-12-21",
-"hash": "7bb4383a31",
+"day": "2026-12-22",
+"hash": "f644b94853",
 "head": "Bitadze adds the most points on cuts this season",
 "layout": 2
 },
 "skills-defensive-playmaking": {
-"day": "2026-12-21",
-"hash": "e52b0b1a2e",
+"day": "2026-12-22",
+"hash": "58c44f9286",
 "head": "Daniels takes the ball away the most this season",
 "layout": 2
 },
 "skills-drives": {
-"day": "2026-12-21",
-"hash": "3a0d54baf5",
+"day": "2026-12-22",
+"hash": "bc2d45d836",
 "head": "Don\u010di\u0107 adds the most points on drives this season",
 "layout": 2
 },
 "skills-finishing": {
-"day": "2026-12-21",
-"hash": "cd327f85ee",
+"day": "2026-12-22",
+"hash": "3958dce1ee",
 "head": "Antetokounmpo adds the most points finishing at the rim this season",
 "layout": 2
 },
 "skills-gravity": {
-"day": "2026-12-20",
-"hash": "e52e31b698",
+"day": "2026-12-22",
+"hash": "089ad3da9b",
 "head": "Don\u010di\u0107 draws the most defensive attention this season",
 "layout": 2
 },
 "skills-isolation": {
-"day": "2026-12-21",
-"hash": "9082785b79",
+"day": "2026-12-22",
+"hash": "d88cf1152d",
 "head": "Harden adds the most points in isolation this season",
 "layout": 2
 },
@@ -6414,21 +6438,21 @@
 "layout": 2
 },
 "skills-pick-and-roll": {
-"day": "2026-12-21",
-"hash": "0023326701",
+"day": "2026-12-22",
+"hash": "d3c9fc5a20",
 "head": "Jerome adds the most points as a pick-and-roll ball handler this season",
 "layout": 2
 },
 "skills-post-ups": {
-"day": "2026-12-21",
-"hash": "340f23c3d8",
+"day": "2026-12-22",
+"hash": "115da47552",
 "head": "Adebayo adds the most points in the post this season",
 "layout": 2
 },
 "skills-pull-up": {
-"day": "2026-12-21",
-"hash": "ecfc0776e5",
-"head": "Booker adds the most points on pull-up jumpers this season",
+"day": "2026-12-22",
+"hash": "0f3b9a6ca0",
+"head": "Don\u010di\u0107 adds the most points on pull-up jumpers this season",
 "layout": 2
 },
 "skills-rim-protection": {
@@ -6438,26 +6462,26 @@
 "layout": 2
 },
 "skills-roll-man": {
-"day": "2026-12-21",
-"hash": "c304b43d98",
+"day": "2026-12-22",
+"hash": "f45d2571df",
 "head": "Wembanyama adds the most points as a pick-and-roll screener this season",
 "layout": 2
 },
 "skills-shot-making": {
-"day": "2026-12-21",
-"hash": "971634e7ab",
+"day": "2026-12-22",
+"hash": "a3ad3595bd",
 "head": "Curry scores the most above expected on his shots this season",
 "layout": 2
 },
 "skills-transition": {
-"day": "2026-12-21",
-"hash": "2c516c2890",
+"day": "2026-12-22",
+"hash": "faefb00e98",
 "head": "Grimes adds the most points in transition this season",
 "layout": 2
 },
 "spurs": {
-"day": "2026-12-21",
-"hash": "ef2d52c6e6",
+"day": "2026-12-22",
+"hash": "ed9cfbbe13",
 "head": "The Spurs are projected 61\u201321",
 "layout": 2
 },
@@ -6474,8 +6498,8 @@
 "layout": 2
 },
 "suns": {
-"day": "2026-12-21",
-"hash": "0f15c59b7a",
+"day": "2026-12-22",
+"hash": "b54503b5ef",
 "head": "The Suns are projected 41\u201341",
 "layout": 2
 },
@@ -6486,9 +6510,9 @@
 "layout": 2
 },
 "thunder": {
-"day": "2026-12-21",
-"hash": "0e16ec5ac3",
-"head": "The Thunder are projected 46\u201336",
+"day": "2026-12-22",
+"hash": "361ddd1ddd",
+"head": "The Thunder are projected 45\u201337",
 "layout": 2
 },
 "timberwolves": {
@@ -6510,15 +6534,15 @@
 "layout": 2
 },
 "warriors": {
-"day": "2026-12-20",
-"hash": "18faab5ada",
-"head": "The Warriors are projected 43\u201339",
+"day": "2026-12-22",
+"hash": "00c811e796",
+"head": "The Warriors are projected 42\u201340",
 "layout": 2
 },
 "wizards": {
-"day": "2026-12-20",
-"hash": "ca18bff704",
-"head": "The Wizards are projected 30\u201352",
+"day": "2026-12-22",
+"hash": "30e34f46d4",
+"head": "The Wizards are projected 31\u201351",
 "layout": 2
 }
 }
