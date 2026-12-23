@@ -538,6 +538,21 @@
   };
   FACT.contracts = async function (man, spec) {
     var all = await get("f/contracts.json"), list = pick(byTeam(all, spec, "TEAM"), "Player", spec);
+    // "who should the Pacers build around": the next three seasons, aging included, pay aside (team/trade_value.py)
+    if (spec.stat === "CORE_WINS_3" && !(spec.players || []).length) {
+      var core = list.filter(function (r) { return r.CORE_WINS_3 != null; }).sort(function (a, b) { return b.CORE_WINS_3 - a.CORE_WINS_3; }).slice(0, 8);
+      if (core.length) {
+        var rowsK = [];
+        for (var q = 0; q < core.length; q++) { var c = core[q]; rowsK.push([await nameLink(c.Player), esc(c.AGE != null ? Math.round(c.AGE) : "—"), esc(c.CORE_WINS_3.toFixed(1)), esc(c.RATING_IN_3 != null ? c.RATING_IN_3.toFixed(1) : "—"), esc(c.THROUGH || "—")]); }
+        var who = (spec.teams || []).length === 1 ? "for the " + esc(TEAMS[spec.teams[0]] || spec.teams[0]) : "of any player";
+        var k2 = core[1];
+        return { verdict: "<b>" + esc(core[0].Player) + "</b> projects to add the most wins for " + who + " over the next three seasons (" + esc(core[0].CORE_WINS_3.toFixed(1)) + ")" +
+            (k2 ? ", then " + esc(k2.Player) + " (" + esc(k2.CORE_WINS_3.toFixed(1)) + ")" : "") + ".",
+          html: table(["Player", "Age", "Wins, next 3 seasons", "Rating in 3 years", "Signed through"], rowsK) +
+            '<p class="ask-sub">Ask doesn\u2019t make roster calls. This is our contracts model\u2019s outlook: each player\u2019s level, how players his age tend to change, his likely minutes and how often he plays, over the next three seasons. Pay and contract length are left out; injured players count at their usual level.</p>',
+          source: "contracts.html", own: true };
+      }
+    }
     var cf = (spec.filters || []).filter(function (f) { return all.length && f.column in all[0]; });      // "past his rookie deal": SALARY_NOW_M >= 20
     if (cf.length) list = list.filter(function (r) { return cf.every(function (f) { return passes({ v: r }, f); }); });
     var named = (spec.players || []).length;
