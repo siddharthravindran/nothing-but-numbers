@@ -31,8 +31,8 @@
 },
 "cavaliers": {
 "day": "2026-12-22",
-"hash": "90f6960bff",
-"head": "The Cavaliers are projected 39\u201343",
+"hash": "d93a85403a",
+"head": "The Cavaliers are projected 40\u201342",
 "layout": 2
 },
 "celtics": {
@@ -3073,7 +3073,7 @@
 },
 "hornets": {
 "day": "2026-12-22",
-"hash": "b4637c9cbf",
+"hash": "2c8e801a60",
 "head": "The Hornets are projected 33\u201349",
 "layout": 2
 },
@@ -3156,8 +3156,8 @@
 "layout": 2
 },
 "pacers": {
-"day": "2026-12-21",
-"hash": "b5b829c43a",
+"day": "2026-12-22",
+"hash": "3ec01ccc3d",
 "head": "The Pacers are projected 37\u201345",
 "layout": 2
 },
@@ -6361,7 +6361,7 @@
 },
 "raptors": {
 "day": "2026-12-22",
-"hash": "09ed5037bf",
+"hash": "637fd23b7a",
 "head": "The Raptors are projected 41\u201341",
 "layout": 2
 },
