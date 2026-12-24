@@ -664,9 +664,9 @@ function calc() {
     ? `<span style="color:#F6AD55">This trade doesn’t work under the CBA.</span> <span style="font-size:16px;color:#A3A8B2">`
       + bad.map(([x, w]) => `The ${x.T.name} ${w}`).join(" ") + (three ? ` The values below are as if it were allowed.` : by < 5 ? ` If it were allowed, it’d be about even on value.`
         : ` If it were allowed, the ${win.T.name} would win it by ${fmt(by)} of value.`) + `</span>`
-    : three ? (by < 5 ? `About even for all three: nobody gains or loses more than ${near}.`
+    : three ? (by < 5 ? `About even for all three: nobody gains or loses more than ${near}. <span style="font-size:16px;color:#A3A8B2">We call anything under $5M a toss-up.</span>`
       : `The <b>${win.T.name}</b> gain the most value: <b>${fmt(win.net, 1)}</b>. <span style="font-size:16px;color:#A3A8B2">${rank.slice(1).map(x => `<span style="white-space:nowrap">${x.T.name} ${fmt(x.net, 1)}</span>`).join(", ")}.</span>`)
-    : by < 5 ? `About even: within ${near} either way.`
+    : by < 5 ? `About even: within ${near} either way. <span style="font-size:16px;color:#A3A8B2">We call anything under $5M a toss-up: our values aren’t that precise.</span>`
     : `The <b>${win.T.name}</b> win this trade by <b>${fmt(by)}</b> of value.`;
   showFix(sides, bad.length > 0, its, tm);
   const each = (x, way) => its.filter(i => i[way === "get" ? "d" : "s"] === x.s).map(i => [i, i.z.name
@@ -693,7 +693,7 @@ function calc() {
     return `<p class="sub" style="margin:0;line-height:1.5"><b style="color:#EEF0F3">${g.name}</b> has stepped away and isn’t expected back, so he counts for $0 of value. ${txt}${wait}</p>`;
   }).join("");
   const card = x => `<div class="card"><div class="sub">${x.T.name}</div>
-<div class="big num" style="color:${x.net >= 0 ? "#6EA8FF" : "#F6AD55"}">${fmt(x.net, 1)}</div>
+<div class="big num" style="color:${by < 5 ? "#EEF0F3" : x.net >= 0 ? "#6EA8FF" : "#F6AD55"}">${fmt(x.net, 1)}</div>
 <div class="kv"><span>Gets</span><b>${list(x, "get")}</b></div>
 <div class="kv"><span>Gives</span><b>${gives(x)}</b></div>
 <div class="kv"><span>Value in / out</span><b class="num">${fmt(sum(x.get, "val"), 1)} / ${fmt(sum(x.give, "val"), 1)}</b></div>
