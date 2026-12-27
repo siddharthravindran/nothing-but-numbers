@@ -11,6 +11,118 @@
 "head": "The NBA season, in numbers",
 "layout": 2
 },
+"awards-clutch": {
+"day": "2026-12-27",
+"hash": "ced87b7788",
+"head": "Williamson leads the Clutch Player odds. Grimes deserves it most",
+"layout": 2,
+"nums": [
+[
+15.0,
+false
+],
+[
+12.0,
+false
+]
+]
+},
+"awards-coy": {
+"day": "2026-12-27",
+"hash": "b3d2347582",
+"head": "Iisalo leads the Coach of the Year race and deserves it most",
+"layout": 2,
+"nums": [
+[
+39.0,
+false
+],
+[
+10.0,
+false
+]
+]
+},
+"awards-dpoy": {
+"day": "2026-12-27",
+"hash": "c09be5e3fc",
+"head": "Wembanyama leads the Defensive Player race and deserves it most",
+"layout": 2,
+"nums": [
+[
+79.0,
+false
+],
+[
+9.0,
+false
+]
+]
+},
+"awards-mip": {
+"day": "2026-12-27",
+"hash": "2623db8203",
+"head": "Mitchell leads the Most Improved odds. Flagg deserves it most",
+"layout": 2,
+"nums": [
+[
+20.0,
+false
+],
+[
+12.0,
+false
+]
+]
+},
+"awards-mvp": {
+"day": "2026-12-27",
+"hash": "239340dd2d",
+"head": "Wembanyama leads the MVP race and deserves it most",
+"layout": 2,
+"nums": [
+[
+81.0,
+false
+],
+[
+7.0,
+false
+]
+]
+},
+"awards-roy": {
+"day": "2026-12-27",
+"hash": "0ee163b246",
+"head": "Acuff leads the Rookie of the Year odds. Mara deserves it most",
+"layout": 2,
+"nums": [
+[
+37.0,
+false
+],
+[
+26.0,
+false
+]
+]
+},
+"awards-smoy": {
+"day": "2026-12-27",
+"hash": "7ba0f646a4",
+"head": "Spencer leads the Sixth Man odds. Hyland deserves it most",
+"layout": 2,
+"nums": [
+[
+84.0,
+false
+],
+[
+5.0,
+false
+]
+]
+},
 "ball-screens": {
 "day": "2026-12-17",
 "hash": "6e45643948",
