@@ -128,8 +128,7 @@ h1{font-size:40px}
 .tabs{flex-direction:column;flex-wrap:nowrap;gap:8px}
 .tabg{gap:8px}
 .tabl{flex:0 0 58px}
-.tabr{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 24px 2px 2px;margin:-2px 0;
-  -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.tabr{flex-wrap:wrap;row-gap:8px}.tabg{align-items:flex-start}.tabl{padding-top:7px}
 .tabr::-webkit-scrollbar{display:none}
 .chart{direction:rtl}.chart svg{min-width:600px;direction:ltr}
 .tbl .trow{gap:6px;font-size:13px}
@@ -202,7 +201,7 @@ background: #14161B; border: 1px solid #23262D; border-radius: 8px; padding: 6px
   if (a && l.scrollWidth > l.clientWidth && a.offsetLeft + a.offsetWidth - l.offsetLeft > l.clientWidth - 40) l.scrollLeft = a.offsetLeft - l.offsetLeft - 60; })();</script>
 <header class="hero" style="display: flex; flex-direction: column; gap: 14px">
 <div style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #7C828D"><a href="standings.html" style="color: #7C828D">Teams</a> · <span style="display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: linear-gradient(135deg, #F58426 55%, #006BB6 55%); margin-right: 6px; vertical-align: -1px"></span>Knicks · 2026-27 · games through Dec 25</div>
-<h1>The Knicks are projected 43–39</h1>
+<h1>The Knicks are projected 43–39<svg width="24" height="28" viewBox="0 0 24 28" role="img" aria-label="Defending champions" style="display: inline-block; vertical-align: -2px; margin-left: 12px"><title>Defending champions: they keep the trophy until they’re eliminated</title><circle cx="12" cy="6" r="4.5" fill="#F2C14E"/><path d="M6.5 11.5h11l-2 9h-7z" fill="#F2C14E"/><rect x="8" y="21.5" width="8" height="2.5" rx="1" fill="#E0B040"/><rect x="5.5" y="25" width="13" height="3" rx="1" fill="#C99A2E"/></svg></h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 720px; color: #A3A8B2">15–16 now, 6th in the East by projected record (range 37–50 wins). 77% to make the playoffs, 2% to win the title.</p>
 <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap"><button id="follow" class="pill" style="cursor:pointer;font-size:13px">★ Follow the Knicks</button>
 <script>
