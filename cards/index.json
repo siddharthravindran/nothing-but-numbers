@@ -49,6 +49,26 @@ false
 "head": "The NBA season, in numbers",
 "layout": 2
 },
+"awards-allstar-east": {
+"day": "2026-12-27",
+"hash": "5fc21fb8a1",
+"head": "Dyson Daniels, Ausar Thompson and Derrick White have earned East All-Star spots voters won\u2019t give them",
+"layout": 2,
+"nums": [
+[
+3.5,
+false
+],
+[
+3.2,
+false
+],
+[
+2.7,
+false
+]
+]
+},
 "awards-clutch": {
 "day": "2026-12-27",
 "hash": "b077645f4f",
