@@ -17355,6 +17355,26 @@ false
 ]
 ]
 },
+"share-wemby-roll-man": {
+"day": "2026-12-29",
+"hash": "4908f99e36",
+"head": "Wembanyama adds the most points as a pick-and-roll roll man",
+"layout": 2,
+"nums": [
+[
+1.32,
+false
+],
+[
+1.1,
+false
+],
+[
+135.0,
+false
+]
+]
+},
 "shots": {
 "day": "2026-12-21",
 "hash": "0ef871dae3",
