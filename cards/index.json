@@ -229,7 +229,7 @@ false
 },
 "bulls": {
 "day": "2026-12-28",
-"hash": "70193cae4b",
+"hash": "78f2894c5b",
 "head": "The Bulls are projected 34\u201348",
 "layout": 2,
 "nums": [
@@ -258,7 +258,7 @@ false
 false
 ],
 [
-13.0,
+14.0,
 false
 ],
 [
@@ -309,7 +309,7 @@ false
 },
 "celtics": {
 "day": "2026-12-28",
-"hash": "5a54bb241b",
+"hash": "c42efa6f32",
 "head": "The Celtics are projected 60\u201322",
 "layout": 2,
 "nums": [
@@ -342,23 +342,23 @@ false
 false
 ],
 [
-27.0,
+28.0,
 false
 ]
 ]
 },
 "clippers": {
-"day": "2026-12-27",
-"hash": "bfcb1411c5",
-"head": "The Clippers are projected 22\u201360",
+"day": "2026-12-28",
+"hash": "d77bfcdf84",
+"head": "The Clippers are projected 23\u201359",
 "layout": 2,
 "nums": [
 [
-22.0,
+23.0,
 false
 ],
 [
-60.0,
+59.0,
 false
 ],
 [
@@ -370,11 +370,11 @@ false
 false
 ],
 [
-22.0,
+23.0,
 false
 ],
 [
-60.0,
+59.0,
 false
 ],
 [
@@ -3845,7 +3845,7 @@ false
 },
 "grizzlies": {
 "day": "2026-12-28",
-"hash": "9eb1ab24b3",
+"hash": "02de0bf3b2",
 "head": "The Grizzlies are projected 48\u201334",
 "layout": 2,
 "nums": [
@@ -3874,18 +3874,18 @@ false
 false
 ],
 [
-80.0,
+77.0,
 false
 ],
 [
-2.0,
+1.0,
 false
 ]
 ]
 },
 "hawks": {
 "day": "2026-12-28",
-"hash": "92fe534d45",
+"hash": "347253fa20",
 "head": "The Hawks are projected 46\u201336",
 "layout": 2,
 "nums": [
@@ -3914,7 +3914,7 @@ false
 false
 ],
 [
-85.0,
+86.0,
 false
 ],
 [
@@ -3924,8 +3924,8 @@ false
 ]
 },
 "heat": {
-"day": "2026-12-27",
-"hash": "4207c91b9e",
+"day": "2026-12-28",
+"hash": "aa9a6a4ebb",
 "head": "The Heat are projected 44\u201338",
 "layout": 2,
 "nums": [
@@ -3954,7 +3954,7 @@ false
 false
 ],
 [
-77.0,
+78.0,
 false
 ],
 [
@@ -4024,8 +4024,8 @@ false
 ]
 },
 "jazz": {
-"day": "2026-12-27",
-"hash": "df66ae0b05",
+"day": "2026-12-28",
+"hash": "bab515397d",
 "head": "The Jazz are projected 29\u201353",
 "layout": 2,
 "nums": [
@@ -4144,8 +4144,8 @@ false
 ]
 },
 "lakers": {
-"day": "2026-12-27",
-"hash": "3b1c1040d5",
+"day": "2026-12-28",
+"hash": "dec70bdc06",
 "head": "The Lakers are projected 53\u201329",
 "layout": 2,
 "nums": [
@@ -4174,7 +4174,7 @@ false
 false
 ],
 [
-95.0,
+94.0,
 false
 ],
 [
@@ -4223,7 +4223,7 @@ false
 },
 "magic": {
 "day": "2026-12-28",
-"hash": "f31caca408",
+"hash": "088c1624ba",
 "head": "The Magic are projected 43\u201339",
 "layout": 2,
 "nums": [
@@ -4252,7 +4252,7 @@ false
 false
 ],
 [
-71.0,
+72.0,
 false
 ],
 [
@@ -4262,8 +4262,8 @@ false
 ]
 },
 "mavericks": {
-"day": "2026-12-27",
-"hash": "6fe5f01d8c",
+"day": "2026-12-28",
+"hash": "5cf92cfe0b",
 "head": "The Mavericks are projected 45\u201337",
 "layout": 2,
 "nums": [
@@ -4292,7 +4292,7 @@ false
 false
 ],
 [
-59.0,
+57.0,
 false
 ],
 [
@@ -4349,7 +4349,7 @@ false
 },
 "nuggets": {
 "day": "2026-12-28",
-"hash": "89e1baa037",
+"hash": "f2a5aba6b2",
 "head": "The Nuggets are projected 46\u201336",
 "layout": 2,
 "nums": [
@@ -4378,7 +4378,7 @@ false
 false
 ],
 [
-69.0,
+66.0,
 false
 ],
 [
@@ -4389,7 +4389,7 @@ false
 },
 "pacers": {
 "day": "2026-12-28",
-"hash": "813d670f6f",
+"hash": "98e2bf4d83",
 "head": "The Pacers are projected 38\u201344",
 "layout": 2,
 "nums": [
@@ -4418,7 +4418,7 @@ false
 false
 ],
 [
-36.0,
+37.0,
 false
 ],
 [
@@ -12126,10 +12126,24 @@ true
 ]
 },
 "players-kristaps-porzingis": {
-"day": "2026-12-20",
-"hash": "6908209b8e",
-"head": "Kristaps Porzi\u0146\u0123is is under contract with the Warriors through 2026-27",
-"layout": 2
+"day": "2026-12-28",
+"hash": "46ddb98d23",
+"head": "Kristaps Porzi\u0146\u0123is is under contract with the Wizards through 2026-27",
+"layout": 2,
+"nums": [
+[
+2026.0,
+false
+],
+[
+-27.0,
+false
+],
+[
+0.0,
+true
+]
+]
 },
 "players-kyle-anderson": {
 "day": "2026-12-28",
@@ -13468,10 +13482,24 @@ true
 ]
 },
 "players-moses-moody": {
-"day": "2026-12-20",
-"hash": "49403c7aef",
-"head": "Moses Moody is under contract with the Warriors through 2027-28",
-"layout": 2
+"day": "2026-12-28",
+"hash": "de4a12f877",
+"head": "Moses Moody is under contract with the Wizards through 2027-28",
+"layout": 2,
+"nums": [
+[
+2027.0,
+false
+],
+[
+-28.0,
+false
+],
+[
+-2.0,
+true
+]
+]
 },
 "players-mouhamed-gueye": {
 "day": "2026-12-27",
@@ -17189,7 +17217,7 @@ false
 },
 "raptors": {
 "day": "2026-12-28",
-"hash": "8fe4f146ce",
+"hash": "c800ccd9d9",
 "head": "The Raptors are projected 40\u201342",
 "layout": 2,
 "nums": [
@@ -17218,7 +17246,7 @@ false
 false
 ],
 [
-54.0,
+55.0,
 false
 ],
 [
@@ -17624,8 +17652,8 @@ false
 ]
 },
 "spurs": {
-"day": "2026-12-27",
-"hash": "38a8e6ef76",
+"day": "2026-12-28",
+"hash": "3d40a00f04",
 "head": "The Spurs are projected 62\u201320",
 "layout": 2,
 "nums": [
@@ -17658,7 +17686,7 @@ false
 false
 ],
 [
-26.0,
+25.0,
 false
 ]
 ]
@@ -17677,7 +17705,7 @@ false
 },
 "suns": {
 "day": "2026-12-28",
-"hash": "461907ff45",
+"hash": "7fb4d8e30d",
 "head": "The Suns are projected 40\u201342",
 "layout": 2,
 "nums": [
@@ -17706,7 +17734,7 @@ false
 false
 ],
 [
-26.0,
+22.0,
 false
 ],
 [
@@ -17723,7 +17751,7 @@ false
 },
 "thunder": {
 "day": "2026-12-28",
-"hash": "6a0db73515",
+"hash": "25580c6cbd",
 "head": "The Thunder are projected 48\u201334",
 "layout": 2,
 "nums": [
@@ -17752,7 +17780,7 @@ false
 false
 ],
 [
-86.0,
+82.0,
 false
 ],
 [
@@ -17763,7 +17791,7 @@ false
 },
 "timberwolves": {
 "day": "2026-12-28",
-"hash": "741e9d3b03",
+"hash": "d8758c440a",
 "head": "The Timberwolves are projected 51\u201331",
 "layout": 2,
 "nums": [
@@ -17792,11 +17820,11 @@ false
 false
 ],
 [
-93.0,
+91.0,
 false
 ],
 [
-5.0,
+4.0,
 false
 ]
 ]
@@ -17809,7 +17837,7 @@ false
 },
 "trail-blazers": {
 "day": "2026-12-28",
-"hash": "e224d1063a",
+"hash": "4e3d8db37d",
 "head": "The Trail Blazers are projected 45\u201337",
 "layout": 2,
 "nums": [
@@ -17838,7 +17866,7 @@ false
 false
 ],
 [
-63.0,
+60.0,
 false
 ],
 [
@@ -17849,16 +17877,16 @@ false
 },
 "warriors": {
 "day": "2026-12-28",
-"hash": "551ba5d940",
-"head": "The Warriors are projected 40\u201342",
+"hash": "3bacea0b66",
+"head": "The Warriors are projected 44\u201338",
 "layout": 2,
 "nums": [
 [
-40.0,
+44.0,
 false
 ],
 [
-42.0,
+38.0,
 false
 ],
 [
@@ -17870,15 +17898,15 @@ false
 false
 ],
 [
-40.0,
+44.0,
 false
 ],
 [
-42.0,
+38.0,
 false
 ],
 [
-31.0,
+53.0,
 false
 ],
 [
@@ -17889,16 +17917,16 @@ false
 },
 "wizards": {
 "day": "2026-12-28",
-"hash": "dfe196e18b",
-"head": "The Wizards are projected 31\u201351",
+"hash": "51e7afbbd7",
+"head": "The Wizards are projected 28\u201354",
 "layout": 2,
 "nums": [
 [
-31.0,
+28.0,
 false
 ],
 [
-51.0,
+54.0,
 false
 ],
 [
@@ -17910,15 +17938,15 @@ false
 false
 ],
 [
-31.0,
+28.0,
 false
 ],
 [
-51.0,
+54.0,
 false
 ],
 [
-4.0,
+1.0,
 false
 ],
 [
