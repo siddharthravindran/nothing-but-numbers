@@ -17295,6 +17295,42 @@ false
 ]
 ]
 },
+"share-davis-trade": {
+"day": "2026-12-29",
+"hash": "8970ece8b6",
+"head": "The Anthony Davis trade: Warriors projected wins 40.3 to 43.5",
+"layout": 2,
+"nums": [
+[
+40.3,
+false
+],
+[
+43.5,
+false
+],
+[
+40.3,
+false
+],
+[
+43.5,
+false
+],
+[
+31.0,
+false
+],
+[
+53.0,
+false
+],
+[
+1.49,
+false
+]
+]
+},
 "share-hot-cold": {
 "day": "2026-12-29",
 "hash": "0e25929f22",
