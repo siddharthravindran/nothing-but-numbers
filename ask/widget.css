@@ -8,6 +8,7 @@
 #ask-open{min-height:56px;padding:0 28px 0 23px;font-size:18px;white-space:nowrap}
 #ask-panel{display:none;position:absolute;right:0;bottom:0;width:384px;height:min(560px,80vh);background:#12141A;
  border:1px solid #2E323B;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.6);flex-direction:column;overflow:hidden}
+@media (min-width:1100px){#ask-panel{width:452px;height:min(680px,84vh)}}
 #ask-panel:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--ask),var(--ask2))}
 #ask-tab.open #ask-panel{display:flex;animation:askup .18s ease-out}
 #ask-tab.open #ask-open{display:none}
