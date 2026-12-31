@@ -1,8 +1,8 @@
 {
 "76ers": {
-"day": "2026-12-29",
-"hash": "d3adf81ae0",
-"head": "The 76ers are projected 49\u201333",
+"day": "2026-12-30",
+"hash": "63065935a4",
+"head": "The 76ers are projected 48\u201334",
 "layout": 2,
 "nums": [
 [
@@ -10,11 +10,11 @@
 false
 ],
 [
-49.0,
+48.0,
 false
 ],
 [
-33.0,
+34.0,
 false
 ],
 [
@@ -22,23 +22,23 @@ false
 false
 ],
 [
-11.0,
+12.0,
 false
 ],
 [
-49.0,
+48.0,
 false
 ],
 [
-33.0,
+34.0,
 false
 ],
 [
-96.0,
+95.0,
 false
 ],
 [
-2.0,
+1.0,
 false
 ]
 ]
@@ -50,8 +50,8 @@ false
 "layout": 2
 },
 "awards-allstar-east": {
-"day": "2026-12-29",
-"hash": "f18c04a2c9",
+"day": "2026-12-30",
+"hash": "f1dd8c7040",
 "head": "Bam Adebayo, Dyson Daniels and Ausar Thompson have earned East All-Star spots voters won\u2019t give them",
 "layout": 2,
 "nums": [
@@ -60,34 +60,34 @@ false
 false
 ],
 [
-3.8,
+3.9,
 false
 ],
 [
-3.2,
+3.3,
 false
 ]
 ]
 },
 "awards-clutch": {
-"day": "2026-12-29",
-"hash": "5731f40ca3",
+"day": "2026-12-30",
+"hash": "2e01b6d500",
 "head": "Williamson leads the Clutch Player odds. Grimes deserves it most",
 "layout": 2,
 "nums": [
 [
-14.0,
+12.0,
 false
 ],
 [
-11.0,
+10.0,
 false
 ]
 ]
 },
 "awards-coy": {
-"day": "2026-12-29",
-"hash": "dc31fd0e79",
+"day": "2026-12-30",
+"hash": "1fce1332ff",
 "head": "Iisalo leads the Coach of the Year race and deserves it most",
 "layout": 2,
 "nums": [
@@ -96,19 +96,19 @@ false
 false
 ],
 [
-14.0,
+15.0,
 false
 ]
 ]
 },
 "awards-dpoy": {
-"day": "2026-12-28",
-"hash": "745cefb2f8",
+"day": "2026-12-30",
+"hash": "51d0a3d4bb",
 "head": "Wembanyama leads the Defensive Player race and deserves it most",
 "layout": 2,
 "nums": [
 [
-75.0,
+78.0,
 false
 ],
 [
@@ -118,29 +118,29 @@ false
 ]
 },
 "awards-mip": {
-"day": "2026-12-29",
-"hash": "97ef06c29b",
+"day": "2026-12-30",
+"hash": "46bb4c8c30",
 "head": "Mitchell leads the Most Improved odds. Flagg deserves it most",
 "layout": 2,
 "nums": [
 [
-18.0,
+20.0,
 false
 ],
 [
-15.0,
+16.0,
 false
 ]
 ]
 },
 "awards-mvp": {
-"day": "2026-12-29",
-"hash": "4479986f41",
+"day": "2026-12-30",
+"hash": "2659213760",
 "head": "Wembanyama leads the MVP race and deserves it most",
 "layout": 2,
 "nums": [
 [
-77.0,
+80.0,
 false
 ],
 [
@@ -150,33 +150,33 @@ false
 ]
 },
 "awards-roy": {
-"day": "2026-12-29",
-"hash": "af741e5652",
+"day": "2026-12-30",
+"hash": "840493b327",
 "head": "Acuff leads the Rookie of the Year odds. Mara deserves it most",
 "layout": 2,
 "nums": [
 [
-38.0,
+36.0,
 false
 ],
 [
-30.0,
+35.0,
 false
 ]
 ]
 },
 "awards-smoy": {
-"day": "2026-12-29",
-"hash": "5e3dece3aa",
-"head": "Spencer leads the Sixth Man odds. Hyland deserves it most",
+"day": "2026-12-30",
+"hash": "d7cf47d678",
+"head": "Spencer leads the Sixth Man odds. Holiday deserves it most",
 "layout": 2,
 "nums": [
 [
-58.0,
+43.0,
 false
 ],
 [
-16.0,
+33.0,
 false
 ]
 ]
@@ -228,37 +228,37 @@ false
 ]
 },
 "bulls": {
-"day": "2026-12-29",
-"hash": "5fc0c5283d",
-"head": "The Bulls are projected 34\u201348",
+"day": "2026-12-30",
+"hash": "01a69f50b0",
+"head": "The Bulls are projected 33\u201349",
 "layout": 2,
 "nums": [
 [
-34.0,
+33.0,
 false
 ],
 [
-48.0,
-false
-],
-[
-13.0,
-false
-],
-[
-19.0,
-false
-],
-[
-34.0,
-false
-],
-[
-48.0,
+49.0,
 false
 ],
 [
 13.0,
+false
+],
+[
+20.0,
+false
+],
+[
+33.0,
+false
+],
+[
+49.0,
+false
+],
+[
+11.0,
 false
 ],
 [
@@ -268,8 +268,8 @@ false
 ]
 },
 "cavaliers": {
-"day": "2026-12-29",
-"hash": "8d84855f30",
+"day": "2026-12-30",
+"hash": "c5157a2c96",
 "head": "The Cavaliers are projected 40\u201342",
 "layout": 2,
 "nums": [
@@ -298,7 +298,7 @@ false
 false
 ],
 [
-58.0,
+56.0,
 false
 ],
 [
@@ -308,8 +308,8 @@ false
 ]
 },
 "celtics": {
-"day": "2026-12-29",
-"hash": "5a54bb241b",
+"day": "2026-12-30",
+"hash": "d4d2b2a00b",
 "head": "The Celtics are projected 60\u201322",
 "layout": 2,
 "nums": [
@@ -322,7 +322,7 @@ false
 false
 ],
 [
-24.0,
+25.0,
 false
 ],
 [
@@ -342,7 +342,7 @@ false
 false
 ],
 [
-27.0,
+28.0,
 false
 ]
 ]
@@ -3999,6 +3999,106 @@ false
 ]
 ]
 },
+"games-2026-12-30": {
+"day": "2026-12-30",
+"hash": "cabae23ef1",
+"head": "The Knicks beat the Jazz after falling to a 21% chance",
+"layout": 2,
+"nums": [
+[
+21.0,
+false
+]
+]
+},
+"games-2026-12-30-bos-chi": {
+"day": "2026-12-30",
+"hash": "ad130b34ad",
+"head": "The Celtics beat the Bulls 115\u2013100",
+"layout": 2,
+"nums": [
+[
+115.0,
+false
+],
+[
+100.0,
+false
+]
+]
+},
+"games-2026-12-30-hou-gsw": {
+"day": "2026-12-30",
+"hash": "f0877d9f66",
+"head": "The Warriors came back from a 21% chance to beat the Rockets",
+"layout": 2,
+"nums": [
+[
+21.0,
+false
+]
+]
+},
+"games-2026-12-30-nop-det": {
+"day": "2026-12-30",
+"hash": "8033a7cf26",
+"head": "The Pistons beat the Pelicans 115\u201397",
+"layout": 2,
+"nums": [
+[
+115.0,
+false
+],
+[
+97.0,
+false
+]
+]
+},
+"games-2026-12-30-nyk-uta": {
+"day": "2026-12-30",
+"hash": "420fd17531",
+"head": "The Knicks came back from a 21% chance to beat the Jazz",
+"layout": 2,
+"nums": [
+[
+21.0,
+false
+]
+]
+},
+"games-2026-12-30-phi-phx": {
+"day": "2026-12-30",
+"hash": "e421a2ee82",
+"head": "The Suns came back from a 24% chance to beat the 76ers",
+"layout": 2,
+"nums": [
+[
+24.0,
+false
+],
+[
+76.0,
+false
+]
+]
+},
+"games-2026-12-30-was-tor": {
+"day": "2026-12-30",
+"hash": "9c4164fa05",
+"head": "The Raptors beat the Wizards 113\u2013100",
+"layout": 2,
+"nums": [
+[
+113.0,
+false
+],
+[
+100.0,
+false
+]
+]
+},
 "grizzlies": {
 "day": "2026-12-29",
 "hash": "4b6cf3e54e",
@@ -4080,17 +4180,17 @@ false
 ]
 },
 "heat": {
-"day": "2026-12-29",
-"hash": "f121415a39",
-"head": "The Heat are projected 44\u201338",
+"day": "2026-12-30",
+"hash": "3884d595f1",
+"head": "The Heat are projected 43\u201339",
 "layout": 2,
 "nums": [
 [
-44.0,
+43.0,
 false
 ],
 [
-38.0,
+39.0,
 false
 ],
 [
@@ -4102,11 +4202,11 @@ false
 false
 ],
 [
-44.0,
+43.0,
 false
 ],
 [
-38.0,
+39.0,
 false
 ],
 [
@@ -4160,13 +4260,13 @@ false
 ]
 },
 "index": {
-"day": "2026-12-29",
-"hash": "d7a83a62a5",
+"day": "2026-12-30",
+"hash": "7c463b85b1",
 "head": "Wembanyama is running away with MVP",
 "layout": 2,
 "nums": [
 [
-77.0,
+80.0,
 false
 ],
 [
@@ -4180,17 +4280,17 @@ false
 ]
 },
 "jazz": {
-"day": "2026-12-28",
-"hash": "bab515397d",
-"head": "The Jazz are projected 29\u201353",
+"day": "2026-12-30",
+"hash": "e2744b104b",
+"head": "The Jazz are projected 28\u201354",
 "layout": 2,
 "nums": [
 [
-29.0,
+28.0,
 false
 ],
 [
-53.0,
+54.0,
 false
 ],
 [
@@ -4198,15 +4298,15 @@ false
 false
 ],
 [
-24.0,
+25.0,
 false
 ],
 [
-29.0,
+28.0,
 false
 ],
 [
-53.0,
+54.0,
 false
 ],
 [
@@ -4260,8 +4360,8 @@ false
 ]
 },
 "knicks": {
-"day": "2026-12-27",
-"hash": "edd9234724",
+"day": "2026-12-30",
+"hash": "0fa452fddb",
 "head": "The Knicks are projected 44\u201338",
 "layout": 2,
 "nums": [
@@ -4274,7 +4374,7 @@ false
 false
 ],
 [
-16.0,
+17.0,
 false
 ],
 [
@@ -4290,7 +4390,7 @@ false
 false
 ],
 [
-80.0,
+82.0,
 false
 ],
 [
@@ -4300,8 +4400,8 @@ false
 ]
 },
 "lakers": {
-"day": "2026-12-29",
-"hash": "81dcf173db",
+"day": "2026-12-30",
+"hash": "55cb8a22b8",
 "head": "The Lakers are projected 54\u201328",
 "layout": 2,
 "nums": [
@@ -4330,7 +4430,7 @@ false
 false
 ],
 [
-97.0,
+96.0,
 false
 ],
 [
@@ -4346,25 +4446,25 @@ false
 "layout": 2
 },
 "latest-games": {
-"day": "2026-12-29",
-"hash": "3e93d7b2b5",
-"head": "The Pacers beat the Clippers after falling to a 1% chance",
+"day": "2026-12-30",
+"hash": "1a4c5c059e",
+"head": "The Knicks beat the Jazz after falling to a 21% chance",
 "layout": 2,
 "nums": [
 [
-1.0,
+21.0,
 false
 ]
 ]
 },
 "lineups": {
-"day": "2026-12-29",
-"hash": "43b299c3a5",
+"day": "2026-12-30",
+"hash": "3032579720",
 "head": "Wembanyama and Fox top the NBA\u2019s pairs",
 "layout": 2,
 "nums": [
 [
-17.9,
+17.8,
 false
 ],
 [
@@ -4372,14 +4472,14 @@ false
 false
 ],
 [
-16.0,
+15.9,
 false
 ]
 ]
 },
 "magic": {
-"day": "2026-12-29",
-"hash": "932954bc0a",
+"day": "2026-12-30",
+"hash": "9e13c92589",
 "head": "The Magic are projected 42\u201340",
 "layout": 2,
 "nums": [
@@ -4408,7 +4508,7 @@ false
 false
 ],
 [
-64.0,
+63.0,
 false
 ],
 [
@@ -4418,8 +4518,8 @@ false
 ]
 },
 "mavericks": {
-"day": "2026-12-29",
-"hash": "7e7f203874",
+"day": "2026-12-30",
+"hash": "558eb711a0",
 "head": "The Mavericks are projected 46\u201336",
 "layout": 2,
 "nums": [
@@ -4448,7 +4548,7 @@ false
 false
 ],
 [
-62.0,
+60.0,
 false
 ],
 [
@@ -4504,8 +4604,8 @@ false
 ]
 },
 "nuggets": {
-"day": "2026-12-29",
-"hash": "ed10d9f467",
+"day": "2026-12-30",
+"hash": "47c0daf4da",
 "head": "The Nuggets are projected 46\u201336",
 "layout": 2,
 "nums": [
@@ -4534,7 +4634,7 @@ false
 false
 ],
 [
-65.0,
+64.0,
 false
 ],
 [
@@ -4584,8 +4684,8 @@ false
 ]
 },
 "pelicans": {
-"day": "2026-12-28",
-"hash": "16c56787cd",
+"day": "2026-12-30",
+"hash": "10b4614825",
 "head": "The Pelicans are projected 23\u201359",
 "layout": 2,
 "nums": [
@@ -4602,7 +4702,7 @@ false
 false
 ],
 [
-26.0,
+27.0,
 false
 ],
 [
@@ -4624,21 +4724,21 @@ false
 ]
 },
 "pistons": {
-"day": "2026-12-27",
-"hash": "6a4de314d8",
-"head": "The Pistons are projected 52\u201330",
+"day": "2026-12-30",
+"hash": "5a27f36308",
+"head": "The Pistons are projected 53\u201329",
 "layout": 2,
 "nums": [
 [
-52.0,
+53.0,
 false
 ],
 [
-30.0,
+29.0,
 false
 ],
 [
-19.0,
+20.0,
 false
 ],
 [
@@ -4646,11 +4746,11 @@ false
 false
 ],
 [
-52.0,
+53.0,
 false
 ],
 [
-30.0,
+29.0,
 false
 ],
 [
@@ -4670,13 +4770,13 @@ false
 "layout": 2
 },
 "players": {
-"day": "2026-12-29",
-"hash": "c1f78ac0b1",
+"day": "2026-12-30",
+"hash": "7f647e726c",
 "head": "Wembanyama has been the best player this season",
 "layout": 2,
 "nums": [
 [
-18.7,
+18.5,
 false
 ],
 [
@@ -4702,25 +4802,25 @@ false
 "layout": 2
 },
 "players-aaron-gordon": {
-"day": "2026-12-29",
-"hash": "29351ab228",
-"head": "Aaron Gordon has the 21st costliest contract in the league for what he gives",
+"day": "2026-12-30",
+"hash": "9b79166364",
+"head": "Aaron Gordon has the 19th costliest contract in the league for what he gives",
 "layout": 2,
 "nums": [
 [
-21.0,
+19.0,
 false
 ],
 [
--0.2,
+-0.3,
 false
 ],
 [
-1.1,
+1.0,
 false
 ],
 [
--51.0,
+-52.0,
 true
 ]
 ]
@@ -4758,9 +4858,9 @@ true
 ]
 },
 "players-aaron-wiggins": {
-"day": "2026-12-29",
-"hash": "38b6782975",
-"head": "Aaron Wiggins rates -0.9, 225th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "76429a8e1d",
+"head": "Aaron Wiggins rates -0.9, 222nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -4768,11 +4868,11 @@ true
 false
 ],
 [
-225.0,
+222.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -4790,9 +4890,9 @@ true
 ]
 },
 "players-ace-bailey": {
-"day": "2026-12-29",
-"hash": "9cb29fbb77",
-"head": "Ace Bailey rates -0.9, 221st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "93e24a9053",
+"head": "Ace Bailey rates -0.9, 219th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -4800,11 +4900,11 @@ true
 false
 ],
 [
-221.0,
+219.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -4816,7 +4916,7 @@ false
 false
 ],
 [
-41.0,
+40.0,
 true
 ]
 ]
@@ -4850,9 +4950,9 @@ true
 ]
 },
 "players-adem-bona": {
-"day": "2026-12-29",
-"hash": "65c326e877",
-"head": "Adem Bona rates -0.5, 177th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "8eb00602d8",
+"head": "Adem Bona rates -0.5, 167th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -4860,11 +4960,11 @@ true
 false
 ],
 [
-177.0,
+167.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -4872,11 +4972,11 @@ false
 false
 ],
 [
-0.4,
+0.5,
 false
 ],
 [
-23.0,
+24.0,
 true
 ]
 ]
@@ -4974,25 +5074,25 @@ true
 ]
 },
 "players-ajay-mitchell": {
-"day": "2026-12-29",
-"hash": "e2471e7902",
-"head": "Ajay Mitchell rates +1.1, 65th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "0cda488884",
+"head": "Ajay Mitchell rates +1.0, 63rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.1,
+1.0,
 false
 ],
 [
-65.0,
+63.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-1.1,
+1.0,
 false
 ],
 [
@@ -5006,25 +5106,25 @@ true
 ]
 },
 "players-al-horford": {
-"day": "2026-12-29",
-"hash": "10c6b37739",
-"head": "Al Horford rates -0.1, 132nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "177be7852d",
+"head": "Al Horford rates -0.2, 144th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.1,
+-0.2,
 false
 ],
 [
-132.0,
+144.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.1,
+-0.2,
 false
 ],
 [
@@ -5070,16 +5170,28 @@ true
 ]
 },
 "players-alex-karaban": {
-"day": "2026-12-22",
-"hash": "efbdeaafa5",
-"head": "Alex Karaban has played 10 games for the Kings this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "f92307b56f",
+"head": "Alex Karaban has played 11 games for the Kings this season",
+"layout": 2,
+"nums": [
+[
+11.0,
+false
+]
+]
 },
 "players-alex-morales": {
-"day": "2026-12-22",
-"hash": "7976051035",
-"head": "Alex Morales has played 14 games for the Magic this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "d1d5ebffb0",
+"head": "Alex Morales has played 17 games for the Magic this season",
+"layout": 2,
+"nums": [
+[
+17.0,
+false
+]
+]
 },
 "players-alex-sarr": {
 "day": "2026-12-29",
@@ -5146,25 +5258,25 @@ true
 ]
 },
 "players-allen-graves": {
-"day": "2026-12-29",
-"hash": "e930f2273c",
-"head": "Allen Graves rates -0.9, 219th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "f3dcb0a237",
+"head": "Allen Graves rates -0.8, 209th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.9,
+-0.8,
 false
 ],
 [
-219.0,
+209.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.9,
+-0.8,
 false
 ],
 [
@@ -5172,11 +5284,11 @@ false
 false
 ],
 [
-15.0,
+18.0,
 false
 ],
 [
-88.0,
+92.0,
 true
 ]
 ]
@@ -5210,10 +5322,16 @@ true
 ]
 },
 "players-alpha-diallo": {
-"day": "2026-12-22",
-"hash": "2572774c03",
-"head": "Alpha Diallo has played 10 games for the Nuggets this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "fb3440a997",
+"head": "Alpha Diallo has played 13 games for the Nuggets this season",
+"layout": 2,
+"nums": [
+[
+13.0,
+false
+]
+]
 },
 "players-amari-williams": {
 "day": "2026-12-15",
@@ -5250,41 +5368,9 @@ true
 ]
 },
 "players-andre-drummond": {
-"day": "2026-12-29",
-"hash": "8be9d00d35",
-"head": "Andre Drummond rates -0.7, 204th of 336 rotation players",
-"layout": 2,
-"nums": [
-[
--0.7,
-false
-],
-[
-204.0,
-false
-],
-[
-336.0,
-false
-],
-[
--0.7,
-false
-],
-[
-0.3,
-false
-],
-[
-6.6,
-true
-]
-]
-},
-"players-andrew-nembhard": {
-"day": "2026-12-29",
-"hash": "700ea33ee6",
-"head": "Andrew Nembhard rates -0.7, 201st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "2b83ee5925",
+"head": "Andre Drummond rates -0.7, 201st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -5296,7 +5382,39 @@ false
 false
 ],
 [
-336.0,
+335.0,
+false
+],
+[
+-0.7,
+false
+],
+[
+0.3,
+false
+],
+[
+6.5,
+true
+]
+]
+},
+"players-andrew-nembhard": {
+"day": "2026-12-30",
+"hash": "bceb9ed353",
+"head": "Andrew Nembhard rates -0.7, 200th of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+-0.7,
+false
+],
+[
+200.0,
+false
+],
+[
+335.0,
 false
 ],
 [
@@ -5414,13 +5532,13 @@ true
 ]
 },
 "players-anthony-davis": {
-"day": "2026-12-27",
-"hash": "540eb53856",
-"head": "Anthony Davis is on track for All-Star (68%)",
+"day": "2026-12-30",
+"hash": "cebd72b81c",
+"head": "Anthony Davis is on track for All-Star (66%)",
 "layout": 2,
 "nums": [
 [
-68.0,
+66.0,
 false
 ],
 [
@@ -5428,15 +5546,15 @@ false
 false
 ],
 [
-2.5,
+2.4,
 false
 ],
 [
-68.0,
+66.0,
 false
 ],
 [
--49.0,
+-50.0,
 true
 ]
 ]
@@ -5484,13 +5602,13 @@ true
 ]
 },
 "players-ausar-thompson": {
-"day": "2026-12-27",
-"hash": "63035e2b1e",
-"head": "Ausar Thompson is on track for All-Defensive (87%)",
+"day": "2026-12-30",
+"hash": "3dcd1cd438",
+"head": "Ausar Thompson is on track for All-Defensive (85%)",
 "layout": 2,
 "nums": [
 [
-87.0,
+85.0,
 false
 ],
 [
@@ -5498,15 +5616,15 @@ false
 false
 ],
 [
-2.8,
+2.9,
 false
 ],
 [
-87.0,
+85.0,
 false
 ],
 [
-216.0,
+218.0,
 true
 ]
 ]
@@ -5540,25 +5658,25 @@ true
 ]
 },
 "players-ayo-dosunmu": {
-"day": "2026-12-29",
-"hash": "443fd68432",
-"head": "Ayo Dosunmu rates -0.5, 178th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b08e13f28d",
+"head": "Ayo Dosunmu rates -0.6, 184th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.5,
+-0.6,
 false
 ],
 [
-178.0,
+184.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.5,
+-0.6,
 false
 ],
 [
@@ -5566,35 +5684,35 @@ false
 false
 ],
 [
-8.0,
+7.0,
 false
 ],
 [
--34.0,
+-35.0,
 true
 ]
 ]
 },
 "players-baba-miller": {
-"day": "2026-12-29",
-"hash": "5afe57495d",
-"head": "Baba Miller rates -0.6, 191st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e7b171f05a",
+"head": "Baba Miller rates -0.4, 159th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.6,
+-0.4,
 false
 ],
 [
-191.0,
+159.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.6,
+-0.4,
 false
 ],
 [
@@ -5606,7 +5724,7 @@ false
 false
 ],
 [
-39.0,
+44.0,
 true
 ]
 ]
@@ -5640,17 +5758,17 @@ true
 ]
 },
 "players-baylor-scheierman": {
-"day": "2026-12-27",
-"hash": "aa0c80f778",
-"head": "Baylor Scheierman rates -0.2, 137th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "d4ce051c57",
+"head": "Baylor Scheierman rates -0.1, 133rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.2,
+-0.1,
 false
 ],
 [
-137.0,
+133.0,
 false
 ],
 [
@@ -5658,15 +5776,15 @@ false
 false
 ],
 [
--0.2,
+-0.1,
 false
 ],
 [
-0.8,
+0.9,
 false
 ],
 [
-39.0,
+41.0,
 true
 ]
 ]
@@ -5698,16 +5816,44 @@ true
 ]
 },
 "players-ben-simmons": {
-"day": "2026-12-13",
-"hash": "c278f901e5",
+"day": "2026-12-30",
+"hash": "d23a574182",
 "head": "Ben Simmons is under contract with the Kings through 2026-27",
-"layout": 2
+"layout": 2,
+"nums": [
+[
+2026.0,
+false
+],
+[
+-27.0,
+false
+],
+[
+5.1,
+true
+]
+]
 },
 "players-bennedict-mathurin": {
-"day": "2026-12-20",
-"hash": "8071757b30",
-"head": "Bennedict Mathurin is under contract with the Pelicans through 2027-28",
-"layout": 2
+"day": "2026-12-30",
+"hash": "e840addd64",
+"head": "Bennedict Mathurin is under contract with the Pelicans through 2026-27",
+"layout": 2,
+"nums": [
+[
+2026.0,
+false
+],
+[
+-27.0,
+false
+],
+[
+-0.1,
+true
+]
+]
 },
 "players-bennett-stirtz": {
 "day": "2026-12-27",
@@ -5738,9 +5884,9 @@ true
 ]
 },
 "players-bilal-coulibaly": {
-"day": "2026-12-29",
-"hash": "0e2184950f",
-"head": "Bilal Coulibaly rates -1.8, 285th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "0f58252747",
+"head": "Bilal Coulibaly rates -1.8, 282nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -5748,11 +5894,11 @@ true
 false
 ],
 [
-285.0,
+282.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -5764,7 +5910,7 @@ false
 false
 ],
 [
-0.4,
+0.6,
 true
 ]
 ]
@@ -5790,25 +5936,25 @@ true
 ]
 },
 "players-bobby-portis-jr": {
-"day": "2026-12-29",
-"hash": "9314e4a078",
-"head": "Bobby Portis Jr. rates 0.0, 128th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "fec229181c",
+"head": "Bobby Portis Jr. rates -0.1, 132nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.0,
+-0.1,
 false
 ],
 [
-128.0,
+132.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-0.0,
+-0.1,
 false
 ],
 [
@@ -5822,55 +5968,17 @@ true
 ]
 },
 "players-bogdan-bogdanovic": {
-"day": "2026-12-29",
-"hash": "cecf57a862",
-"head": "Bogdan Bogdanovi\u0107 rates -2.3, 312th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "4f501c5887",
+"head": "Bogdan Bogdanovi\u0107 rates -1.9, 289th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--2.3,
+-1.9,
 false
 ],
 [
-312.0,
-false
-],
-[
-336.0,
-false
-],
-[
--2.3,
-false
-],
-[
-0.0,
-false
-],
-[
-1.6,
-true
-]
-]
-},
-"players-bogoljub-markovic": {
-"day": "2026-12-22",
-"hash": "fa05cdd07a",
-"head": "Bogoljub Markovic has played 4 games for the Bucks this season",
-"layout": 2
-},
-"players-bones-hyland": {
-"day": "2026-12-28",
-"hash": "731f98152f",
-"head": "Bones Hyland rates +2.0, 31st of 335 rotation players",
-"layout": 2,
-"nums": [
-[
-2.0,
-false
-],
-[
-31.0,
+289.0,
 false
 ],
 [
@@ -5878,7 +5986,51 @@ false
 false
 ],
 [
-2.0,
+-1.9,
+false
+],
+[
+0.1,
+false
+],
+[
+2.3,
+true
+]
+]
+},
+"players-bogoljub-markovic": {
+"day": "2026-12-30",
+"hash": "159a93f310",
+"head": "Bogoljub Markovic has played 6 games for the Bucks this season",
+"layout": 2,
+"nums": [
+[
+6.0,
+false
+]
+]
+},
+"players-bones-hyland": {
+"day": "2026-12-30",
+"hash": "446c6e4f27",
+"head": "Bones Hyland rates +1.9, 30th of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+1.9,
+false
+],
+[
+30.0,
+false
+],
+[
+335.0,
+false
+],
+[
+1.9,
 false
 ],
 [
@@ -5886,7 +6038,7 @@ false
 false
 ],
 [
-3.0,
+2.0,
 false
 ],
 [
@@ -5896,17 +6048,17 @@ true
 ]
 },
 "players-braden-smith": {
-"day": "2026-12-28",
-"hash": "032ca8fd6d",
-"head": "Braden Smith rates -1.7, 275th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "b6f1a2f265",
+"head": "Braden Smith rates -1.8, 281st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.7,
+-1.8,
 false
 ],
 [
-275.0,
+281.0,
 false
 ],
 [
@@ -5914,7 +6066,7 @@ false
 false
 ],
 [
--1.7,
+-1.8,
 false
 ],
 [
@@ -5964,13 +6116,13 @@ true
 ]
 },
 "players-brandin-podziemski": {
-"day": "2026-12-27",
-"hash": "b0707ffa2e",
-"head": "Brandin Podziemski has the 14th most valuable contract in the league",
+"day": "2026-12-30",
+"hash": "d8fdc063d1",
+"head": "Brandin Podziemski has the 15th most valuable contract in the league",
 "layout": 2,
 "nums": [
 [
-14.0,
+15.0,
 false
 ],
 [
@@ -5978,7 +6130,7 @@ false
 false
 ],
 [
-2.0,
+2.1,
 false
 ],
 [
@@ -5986,19 +6138,19 @@ false
 false
 ],
 [
-141.0,
+143.0,
 true
 ]
 ]
 },
 "players-brandon-ingram": {
-"day": "2026-12-28",
-"hash": "3b163d181d",
-"head": "Brandon Ingram has the 19th costliest contract in the league for what he gives",
+"day": "2026-12-30",
+"hash": "f1e0dc6bdc",
+"head": "Brandon Ingram has the 21st costliest contract in the league for what he gives",
 "layout": 2,
 "nums": [
 [
-19.0,
+21.0,
 false
 ],
 [
@@ -6044,17 +6196,17 @@ true
 ]
 },
 "players-brandon-williams": {
-"day": "2026-12-28",
-"hash": "6cdabd1648",
-"head": "Brandon Williams rates +1.6, 37th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "3ab5d5ba78",
+"head": "Brandon Williams rates +1.5, 42nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.6,
+1.5,
 false
 ],
 [
-37.0,
+42.0,
 false
 ],
 [
@@ -6062,7 +6214,7 @@ false
 false
 ],
 [
-1.6,
+1.5,
 false
 ],
 [
@@ -6076,13 +6228,13 @@ true
 ]
 },
 "players-brayden-burries": {
-"day": "2026-12-29",
-"hash": "569f17578e",
-"head": "Brayden Burries is on track for All-Rookie (82%)",
+"day": "2026-12-30",
+"hash": "f756f05639",
+"head": "Brayden Burries is on track for All-Rookie (83%)",
 "layout": 2,
 "nums": [
 [
-82.0,
+83.0,
 false
 ],
 [
@@ -6094,11 +6246,11 @@ false
 false
 ],
 [
-82.0,
+83.0,
 false
 ],
 [
-110.0,
+111.0,
 true
 ]
 ]
@@ -6142,9 +6294,9 @@ true
 "layout": 2
 },
 "players-brook-lopez": {
-"day": "2026-12-29",
-"hash": "d6fbd75a76",
-"head": "Brook Lopez rates -0.1, 130th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "12d927c13e",
+"head": "Brook Lopez rates -0.1, 137th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -6152,11 +6304,11 @@ true
 false
 ],
 [
-130.0,
+137.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -6164,7 +6316,7 @@ false
 false
 ],
 [
-1.2,
+1.1,
 false
 ],
 [
@@ -6186,10 +6338,16 @@ false
 ]
 },
 "players-bruce-thornton": {
-"day": "2026-12-22",
-"hash": "5aa71af1f0",
-"head": "Bruce Thornton has played 15 games for the Rockets this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "302ad44352",
+"head": "Bruce Thornton has played 16 games for the Rockets this season",
+"layout": 2,
+"nums": [
+[
+16.0,
+false
+]
+]
 },
 "players-bryce-hopkins": {
 "day": "2026-12-25",
@@ -6198,61 +6356,61 @@ false
 "layout": 2
 },
 "players-bryce-mcgowens": {
-"day": "2026-12-29",
-"hash": "bddda8b7df",
-"head": "Bryce McGowens rates -0.9, 224th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1b548c8eab",
+"head": "Bryce McGowens rates -1.2, 246th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.9,
+-1.2,
 false
 ],
 [
-224.0,
+246.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.9,
+-1.2,
 false
 ],
 [
-0.3,
+0.2,
 false
 ],
 [
-10.0,
+8.5,
 true
 ]
 ]
 },
 "players-bub-carrington": {
-"day": "2026-12-29",
-"hash": "43beeee238",
-"head": "Bub Carrington rates -3.5, 334th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e5934ebd40",
+"head": "Bub Carrington rates -3.2, 330th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--3.5,
+-3.2,
 false
 ],
 [
-334.0,
+330.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--3.5,
+-3.2,
 false
 ],
 [
--0.3,
+-0.2,
 false
 ],
 [
@@ -6262,17 +6420,17 @@ true
 ]
 },
 "players-buddy-hield": {
-"day": "2026-12-28",
-"hash": "e36e8655a7",
-"head": "Buddy Hield rates +0.5, 99th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "6ed367c6d0",
+"head": "Buddy Hield rates +0.4, 102nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.5,
+0.4,
 false
 ],
 [
-99.0,
+102.0,
 false
 ],
 [
@@ -6280,22 +6438,22 @@ false
 false
 ],
 [
-0.5,
+0.4,
 false
 ],
 [
-1.0,
+1.1,
 false
 ],
 [
-2.0,
+3.0,
 true
 ]
 ]
 },
 "players-cade-cunningham": {
-"day": "2026-12-29",
-"hash": "cabf429744",
+"day": "2026-12-30",
+"hash": "b78b101503",
 "head": "Cade Cunningham is under contract with the Pistons through 2029-30",
 "layout": 2,
 "nums": [
@@ -6308,11 +6466,7 @@ false
 false
 ],
 [
-1.0,
-false
-],
-[
--3.0,
+-5.0,
 true
 ]
 ]
@@ -6324,25 +6478,25 @@ true
 "layout": 2
 },
 "players-caleb-martin": {
-"day": "2026-12-29",
-"hash": "33ad5c61a9",
-"head": "Caleb Martin rates -0.2, 140th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b8088b78a1",
+"head": "Caleb Martin rates -0.3, 147th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.2,
+-0.3,
 false
 ],
 [
-140.0,
+147.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.2,
+-0.3,
 false
 ],
 [
@@ -6350,14 +6504,14 @@ false
 false
 ],
 [
--2.0,
+-3.0,
 true
 ]
 ]
 },
 "players-caleb-wilson": {
-"day": "2026-12-29",
-"hash": "cad400285f",
+"day": "2026-12-30",
+"hash": "e40c8a5478",
 "head": "Caleb Wilson is under contract with the Bulls through 2029-30",
 "layout": 2,
 "nums": [
@@ -6370,11 +6524,11 @@ false
 false
 ],
 [
-27.0,
+15.0,
 false
 ],
 [
-52.0,
+28.0,
 true
 ]
 ]
@@ -6392,17 +6546,17 @@ false
 ]
 },
 "players-cam-spencer": {
-"day": "2026-12-29",
-"hash": "c55ebb8a3c",
-"head": "Cam Spencer is the Sixth Man of the Year favorite at 58%",
+"day": "2026-12-30",
+"hash": "a58869d26b",
+"head": "Cam Spencer is the Sixth Man of the Year favorite at 43%",
 "layout": 2,
 "nums": [
 [
-58.0,
+43.0,
 false
 ],
 [
-1.8,
+1.7,
 false
 ],
 [
@@ -6410,11 +6564,11 @@ false
 false
 ],
 [
-58.0,
+43.0,
 false
 ],
 [
-119.0,
+117.0,
 true
 ]
 ]
@@ -6452,25 +6606,21 @@ false
 ]
 },
 "players-cameron-boozer": {
-"day": "2026-12-29",
-"hash": "1a9d80b370",
-"head": "Cameron Boozer has an 11% chance at Rookie of the Year, 3rd in the race",
+"day": "2026-12-30",
+"hash": "fbb640a9f5",
+"head": "Cameron Boozer is on track for All-Rookie (100%)",
 "layout": 2,
 "nums": [
 [
-11.0,
+100.0,
 false
 ],
 [
-3.0,
+0.6,
 false
 ],
 [
-0.7,
-false
-],
-[
-1.2,
+1.1,
 false
 ],
 [
@@ -6478,7 +6628,7 @@ false
 false
 ],
 [
-172.0,
+165.0,
 true
 ]
 ]
@@ -6496,9 +6646,9 @@ false
 ]
 },
 "players-cameron-johnson": {
-"day": "2026-12-29",
-"hash": "2dc6372097",
-"head": "Cameron Johnson rates 0.0, 122nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "39bc6491c0",
+"head": "Cameron Johnson rates 0.0, 125th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -6506,11 +6656,11 @@ false
 false
 ],
 [
-122.0,
+125.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -6560,17 +6710,17 @@ false
 ]
 },
 "players-carter-bryant": {
-"day": "2026-12-27",
-"hash": "adbd805670",
-"head": "Carter Bryant rates -1.2, 246th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "d7b5fc739b",
+"head": "Carter Bryant rates -1.1, 238th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.2,
+-1.1,
 false
 ],
 [
-246.0,
+238.0,
 false
 ],
 [
@@ -6578,15 +6728,15 @@ false
 false
 ],
 [
--1.2,
+-1.1,
 false
 ],
 [
-0.4,
+0.5,
 false
 ],
 [
-26.0,
+29.0,
 true
 ]
 ]
@@ -6700,10 +6850,16 @@ true
 ]
 },
 "players-chaz-lanier": {
-"day": "2026-12-22",
-"hash": "f5d799efae",
-"head": "Chaz Lanier has played 16 games for the Pistons this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "6d2e142f6f",
+"head": "Chaz Lanier has played 19 games for the Pistons this season",
+"layout": 2,
+"nums": [
+[
+19.0,
+false
+]
+]
 },
 "players-chet-holmgren": {
 "day": "2026-12-27",
@@ -6842,9 +6998,9 @@ true
 "layout": 2
 },
 "players-coby-white": {
-"day": "2026-12-27",
-"hash": "42cf85a912",
-"head": "Coby White rates +0.7, 85th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "34d601b718",
+"head": "Coby White rates +0.7, 84th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -6852,7 +7008,7 @@ true
 false
 ],
 [
-85.0,
+84.0,
 false
 ],
 [
@@ -6868,7 +7024,7 @@ false
 false
 ],
 [
--19.0,
+-23.0,
 true
 ]
 ]
@@ -6886,39 +7042,45 @@ true
 "layout": 2
 },
 "players-colin-castleton": {
-"day": "2026-12-22",
-"hash": "242d54458e",
-"head": "Colin Castleton has played 7 games for the Magic this season",
-"layout": 2
-},
-"players-collin-gillespie": {
-"day": "2026-12-29",
-"hash": "80123dcc41",
-"head": "Collin Gillespie rates +0.4, 106th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b2b0690ecd",
+"head": "Colin Castleton has played 10 games for the Magic this season",
 "layout": 2,
 "nums": [
 [
-0.4,
+10.0,
+false
+]
+]
+},
+"players-collin-gillespie": {
+"day": "2026-12-30",
+"hash": "bdaca7c930",
+"head": "Collin Gillespie rates +0.6, 95th of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+0.6,
 false
 ],
 [
-106.0,
+95.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-0.4,
+0.6,
 false
 ],
 [
-1.2,
+1.3,
 false
 ],
 [
-63.0,
+66.0,
 true
 ]
 ]
@@ -7044,31 +7206,37 @@ true
 ]
 },
 "players-cormac-ryan": {
-"day": "2026-12-22",
-"hash": "ebab4e18a0",
-"head": "Cormac Ryan has played 4 games for the Bucks this season",
-"layout": 2
-},
-"players-craig-porter-jr": {
-"day": "2026-12-29",
-"hash": "fe3deb2124",
-"head": "Craig Porter Jr. rates -1.1, 241st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "6ebbc13b8d",
+"head": "Cormac Ryan has played 6 games for the Bucks this season",
 "layout": 2,
 "nums": [
 [
--1.1,
+6.0,
+false
+]
+]
+},
+"players-craig-porter-jr": {
+"day": "2026-12-30",
+"hash": "9d1c73e2c9",
+"head": "Craig Porter Jr. rates -1.2, 242nd of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+-1.2,
 false
 ],
 [
-241.0,
+242.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.1,
+-1.2,
 false
 ],
 [
@@ -7134,10 +7302,16 @@ true
 ]
 },
 "players-dailyn-swain": {
-"day": "2026-12-22",
-"hash": "104aefeb8a",
-"head": "Dailyn Swain has played 9 games for the Bulls this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "9a5f916c53",
+"head": "Dailyn Swain has played 10 games for the Bulls this season",
+"layout": 2,
+"nums": [
+[
+10.0,
+false
+]
+]
 },
 "players-dalen-terry": {
 "day": "2026-12-15",
@@ -7194,57 +7368,21 @@ true
 ]
 },
 "players-daniel-gafford": {
-"day": "2026-12-29",
-"hash": "1f2d48bee6",
-"head": "Daniel Gafford rates +1.1, 60th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "5567eda8c8",
+"head": "Daniel Gafford rates +1.0, 67th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.1,
+1.0,
 false
 ],
 [
-60.0,
+67.0,
 false
 ],
 [
-336.0,
-false
-],
-[
-1.1,
-false
-],
-[
-1.8,
-false
-],
-[
-20.0,
-true
-]
-]
-},
-"players-daniss-jenkins": {
-"day": "2026-12-29",
-"hash": "b868501f11",
-"head": "Daniss Jenkins rates -0.8, 212th of 336 rotation players",
-"layout": 2,
-"nums": [
-[
--0.8,
-false
-],
-[
-212.0,
-false
-],
-[
-336.0,
-false
-],
-[
--0.8,
+335.0,
 false
 ],
 [
@@ -7252,39 +7390,75 @@ false
 false
 ],
 [
-29.0,
+1.7,
+false
+],
+[
+17.0,
+true
+]
+]
+},
+"players-daniss-jenkins": {
+"day": "2026-12-30",
+"hash": "154e6bee7c",
+"head": "Daniss Jenkins rates -0.6, 193rd of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+-0.6,
+false
+],
+[
+193.0,
+false
+],
+[
+335.0,
+false
+],
+[
+-0.6,
+false
+],
+[
+1.2,
+false
+],
+[
+31.0,
 true
 ]
 ]
 },
 "players-danny-wolf": {
-"day": "2026-12-29",
-"hash": "f307621acc",
-"head": "Danny Wolf rates -1.0, 232nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "f64da6c4f8",
+"head": "Danny Wolf rates -1.2, 243rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.0,
+-1.2,
 false
 ],
 [
-232.0,
+243.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.0,
+-1.2,
 false
 ],
 [
-0.6,
+0.5,
 false
 ],
 [
-48.0,
+44.0,
 true
 ]
 ]
@@ -7380,10 +7554,16 @@ true
 ]
 },
 "players-david-jones-garcia": {
-"day": "2026-12-22",
-"hash": "02e16d0070",
-"head": "David Jones Garcia has played 10 games for the Spurs this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "1058311860",
+"head": "David Jones Garcia has played 11 games for the Spurs this season",
+"layout": 2,
+"nums": [
+[
+11.0,
+false
+]
+]
 },
 "players-davion-mitchell": {
 "day": "2026-12-28",
@@ -7414,45 +7594,45 @@ true
 ]
 },
 "players-day-ron-sharpe": {
-"day": "2026-12-29",
-"hash": "f65f48d8bd",
-"head": "Day'Ron Sharpe rates +1.1, 63rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "9e458f1e17",
+"head": "Day'Ron Sharpe rates +1.0, 66th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.1,
+1.0,
 false
 ],
 [
-63.0,
+66.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-1.1,
+1.0,
 false
 ],
 [
-1.9,
+1.8,
 false
 ],
 [
-41.0,
+39.0,
 true
 ]
 ]
 },
 "players-de-aaron-fox": {
-"day": "2026-12-29",
-"hash": "caec9bb121",
-"head": "De'Aaron Fox has the 2nd costliest contract in the league for what he gives",
+"day": "2026-12-30",
+"hash": "9e2d773b3d",
+"head": "De'Aaron Fox has the 3rd costliest contract in the league for what he gives",
 "layout": 2,
 "nums": [
 [
-2.0,
+3.0,
 false
 ],
 [
@@ -7534,25 +7714,25 @@ true
 ]
 },
 "players-dean-wade": {
-"day": "2026-12-29",
-"hash": "a6e4b1af16",
-"head": "Dean Wade rates -0.5, 165th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "422b801a48",
+"head": "Dean Wade rates -0.4, 158th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.5,
+-0.4,
 false
 ],
 [
-165.0,
+158.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.5,
+-0.4,
 false
 ],
 [
@@ -7560,7 +7740,7 @@ false
 false
 ],
 [
-12.0,
+13.0,
 true
 ]
 ]
@@ -7618,25 +7798,25 @@ true
 ]
 },
 "players-dejounte-murray": {
-"day": "2026-12-29",
-"hash": "e2975bfd3e",
-"head": "Dejounte Murray has the 23rd costliest contract in the league for what he gives",
+"day": "2026-12-30",
+"hash": "8a579fbcdf",
+"head": "Dejounte Murray has the 22nd costliest contract in the league for what he gives",
 "layout": 2,
 "nums": [
 [
-23.0,
+22.0,
 false
 ],
 [
--1.7,
+-1.8,
 false
 ],
 [
-0.3,
+0.2,
 false
 ],
 [
--50.0,
+-51.0,
 true
 ]
 ]
@@ -7698,40 +7878,40 @@ true
 ]
 },
 "players-dennis-schroder": {
-"day": "2026-12-29",
-"hash": "20819d4acd",
-"head": "Dennis Schr\u00f6der rates -1.6, 269th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "85f1e81750",
+"head": "Dennis Schr\u00f6der rates -1.7, 273rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.6,
+-1.7,
 false
 ],
 [
-269.0,
+273.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.6,
+-1.7,
 false
 ],
 [
-0.3,
+0.2,
 false
 ],
 [
--6.5,
+-6.6,
 true
 ]
 ]
 },
 "players-dereck-lively-ii": {
-"day": "2026-12-27",
-"hash": "13550d7b09",
+"day": "2026-12-30",
+"hash": "de5ec3fd47",
 "head": "Dereck Lively II is under contract with the Mavericks through 2026-27",
 "layout": 2,
 "nums": [
@@ -7744,39 +7924,39 @@ false
 false
 ],
 [
-1.3,
+1.5,
 true
 ]
 ]
 },
 "players-derik-queen": {
-"day": "2026-12-29",
-"hash": "65d5ccf181",
-"head": "Derik Queen rates -0.2, 139th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1339e3166a",
+"head": "Derik Queen rates 0.0, 129th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.2,
+0.0,
 false
 ],
 [
-139.0,
+129.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.2,
+0.0,
 false
 ],
 [
-1.0,
+1.1,
 false
 ],
 [
-73.0,
+75.0,
 true
 ]
 ]
@@ -7846,9 +8026,9 @@ true
 ]
 },
 "players-desmond-bane": {
-"day": "2026-12-29",
-"hash": "2f687f58d8",
-"head": "Desmond Bane rates +0.8, 76th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "ab6f06bf93",
+"head": "Desmond Bane rates +0.8, 77th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -7856,11 +8036,11 @@ true
 false
 ],
 [
-76.0,
+77.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -7868,11 +8048,11 @@ false
 false
 ],
 [
-2.2,
+2.1,
 false
 ],
 [
-5.0,
+4.0,
 false
 ],
 [
@@ -8130,17 +8310,17 @@ true
 "layout": 2
 },
 "players-draymond-green": {
-"day": "2026-12-27",
-"hash": "199fb284cb",
-"head": "Draymond Green rates -2.2, 300th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "aa0f091da6",
+"head": "Draymond Green rates -2.1, 305th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--2.2,
+-2.1,
 false
 ],
 [
-300.0,
+305.0,
 false
 ],
 [
@@ -8148,7 +8328,7 @@ false
 false
 ],
 [
--2.2,
+-2.1,
 false
 ],
 [
@@ -8172,15 +8352,21 @@ true
 "layout": 2
 },
 "players-drew-timme": {
-"day": "2026-12-15",
-"hash": "8cb90e5e5f",
-"head": "Drew Timme has played 1 game for the Suns this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "0537f29d3e",
+"head": "Drew Timme has played 2 games for the Suns this season",
+"layout": 2,
+"nums": [
+[
+2.0,
+false
+]
+]
 },
 "players-dru-smith": {
-"day": "2026-12-29",
-"hash": "6623045df4",
-"head": "Dru Smith rates -0.7, 202nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "a454bbf921",
+"head": "Dru Smith rates -0.7, 198th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -8188,11 +8374,11 @@ true
 false
 ],
 [
-202.0,
+198.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -8210,9 +8396,9 @@ true
 ]
 },
 "players-duncan-robinson": {
-"day": "2026-12-28",
-"hash": "0b9d8962dd",
-"head": "Duncan Robinson rates 0.0, 128th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "38d22553a9",
+"head": "Duncan Robinson rates 0.0, 124th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -8220,7 +8406,7 @@ true
 false
 ],
 [
-128.0,
+124.0,
 false
 ],
 [
@@ -8242,23 +8428,29 @@ true
 ]
 },
 "players-duop-reath": {
-"day": "2026-12-22",
-"hash": "83e09c9395",
-"head": "Duop Reath has played 9 games for the Suns this season",
-"layout": 2
-},
-"players-dylan-cardwell": {
-"day": "2026-12-27",
-"hash": "e646d4992a",
-"head": "Dylan Cardwell rates -1.3, 248th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "b35ba7d1bf",
+"head": "Duop Reath has played 10 games for the Suns this season",
 "layout": 2,
 "nums": [
 [
--1.3,
+10.0,
+false
+]
+]
+},
+"players-dylan-cardwell": {
+"day": "2026-12-30",
+"hash": "e157b35ef0",
+"head": "Dylan Cardwell rates -1.0, 231st of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+-1.0,
 false
 ],
 [
-248.0,
+231.0,
 false
 ],
 [
@@ -8266,7 +8458,7 @@ false
 false
 ],
 [
--1.3,
+-1.0,
 false
 ],
 [
@@ -8274,23 +8466,23 @@ false
 false
 ],
 [
-22.0,
+36.0,
 true
 ]
 ]
 },
 "players-dylan-harper": {
-"day": "2026-12-28",
-"hash": "237abd74be",
-"head": "Dylan Harper is in the mix for All-Star (31%)",
+"day": "2026-12-30",
+"hash": "15d6feae9f",
+"head": "Dylan Harper is in the mix for All-Star (32%)",
 "layout": 2,
 "nums": [
 [
-31.0,
+32.0,
 false
 ],
 [
-2.3,
+2.1,
 false
 ],
 [
@@ -8298,43 +8490,39 @@ false
 false
 ],
 [
-31.0,
+32.0,
 false
 ],
 [
-161.0,
+157.0,
 true
 ]
 ]
 },
 "players-dyson-daniels": {
-"day": "2026-12-29",
-"hash": "bc53dba8e3",
-"head": "Dyson Daniels has a 10% chance at Defensive Player of the Year, 2nd in the race",
+"day": "2026-12-30",
+"hash": "b656ce6af7",
+"head": "Dyson Daniels is on track for All-Defensive (88%)",
 "layout": 2,
 "nums": [
 [
-10.0,
+88.0,
 false
 ],
 [
-2.0,
+3.3,
 false
 ],
 [
-3.2,
+3.8,
 false
 ],
 [
-3.7,
+88.0,
 false
 ],
 [
-86.0,
-false
-],
-[
-212.0,
+214.0,
 true
 ]
 ]
@@ -8346,15 +8534,29 @@ true
 "layout": 2
 },
 "players-ebuka-okorie": {
-"day": "2026-12-22",
-"hash": "ca5c52c4ef",
+"day": "2026-12-30",
+"hash": "3f338d7ca3",
 "head": "Ebuka Okorie is under contract with the Pistons through 2029-30",
-"layout": 2
+"layout": 2,
+"nums": [
+[
+2029.0,
+false
+],
+[
+-30.0,
+false
+],
+[
+39.0,
+true
+]
+]
 },
 "players-egor-demin": {
-"day": "2026-12-29",
-"hash": "156d8a05cb",
-"head": "Egor Demin rates -1.8, 279th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "cbc5e22545",
+"head": "Egor Demin rates -1.8, 283rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -8362,11 +8564,11 @@ true
 false
 ],
 [
-279.0,
+283.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -8378,7 +8580,7 @@ false
 false
 ],
 [
-25.0,
+24.0,
 true
 ]
 ]
@@ -8396,33 +8598,33 @@ false
 ]
 },
 "players-emanuel-sharp": {
-"day": "2026-12-29",
-"hash": "69fe326aaa",
-"head": "Emanuel Sharp rates -3.1, 328th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "3b4e5d3b48",
+"head": "Emanuel Sharp rates -3.2, 329th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--3.1,
+-3.2,
 false
 ],
 [
-328.0,
+329.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--3.1,
+-3.2,
 false
 ],
 [
--0.2,
+-0.3,
 false
 ],
 [
--1.7,
+-2.7,
 true
 ]
 ]
@@ -8468,13 +8670,13 @@ true
 "layout": 2
 },
 "players-franz-wagner": {
-"day": "2026-12-28",
-"hash": "3a37ebc6c4",
-"head": "Franz Wagner is on track for All-Star (58%)",
+"day": "2026-12-30",
+"hash": "e6cb7aa866",
+"head": "Franz Wagner is in the mix for All-Star (38%)",
 "layout": 2,
 "nums": [
 [
-58.0,
+38.0,
 false
 ],
 [
@@ -8486,11 +8688,11 @@ false
 false
 ],
 [
-58.0,
+38.0,
 false
 ],
 [
-25.0,
+23.0,
 true
 ]
 ]
@@ -8558,9 +8760,9 @@ true
 "layout": 2
 },
 "players-gary-payton-ii": {
-"day": "2026-12-29",
-"hash": "222b6bbb0f",
-"head": "Gary Payton II rates -0.6, 185th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "ee955a2457",
+"head": "Gary Payton II rates -0.6, 190th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -8568,11 +8770,11 @@ true
 false
 ],
 [
-185.0,
+190.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -8688,9 +8890,9 @@ true
 ]
 },
 "players-goga-bitadze": {
-"day": "2026-12-27",
-"hash": "9c15843cc4",
-"head": "Goga Bitadze rates +0.9, 74th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "c4e08e9e50",
+"head": "Goga Bitadze rates +0.9, 72nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -8698,7 +8900,7 @@ true
 false
 ],
 [
-74.0,
+72.0,
 false
 ],
 [
@@ -8714,31 +8916,31 @@ false
 false
 ],
 [
-5.4,
+4.4,
 true
 ]
 ]
 },
 "players-gradey-dick": {
-"day": "2026-12-29",
-"hash": "4f952e6ddc",
-"head": "Gradey Dick rates -1.9, 288th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e547c9ca7d",
+"head": "Gradey Dick rates -2.1, 302nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.9,
+-2.1,
 false
 ],
 [
-288.0,
+302.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.9,
+-2.1,
 false
 ],
 [
@@ -8746,7 +8948,7 @@ false
 false
 ],
 [
--1.2,
+-1.9,
 true
 ]
 ]
@@ -8764,25 +8966,25 @@ false
 ]
 },
 "players-grant-nelson": {
-"day": "2026-12-29",
-"hash": "6d2766f3b0",
-"head": "Grant Nelson rates -0.5, 173rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "2c2a7273dd",
+"head": "Grant Nelson rates -0.6, 189th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.5,
+-0.6,
 false
 ],
 [
-173.0,
+189.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.5,
+-0.6,
 false
 ],
 [
@@ -8792,25 +8994,25 @@ false
 ]
 },
 "players-grant-williams": {
-"day": "2026-12-29",
-"hash": "b6e3cce8b6",
-"head": "Grant Williams rates -1.3, 251st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "6aba0264f0",
+"head": "Grant Williams rates -1.4, 254th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.3,
+-1.4,
 false
 ],
 [
-251.0,
+254.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.3,
+-1.4,
 false
 ],
 [
@@ -8818,7 +9020,7 @@ false
 false
 ],
 [
--4.9,
+-5.1,
 true
 ]
 ]
@@ -8856,33 +9058,33 @@ true
 ]
 },
 "players-gui-santos": {
-"day": "2026-12-29",
-"hash": "6a6d474bb4",
-"head": "Gui Santos rates -0.1, 138th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "d3f2667786",
+"head": "Gui Santos rates -0.2, 142nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.1,
+-0.2,
 false
 ],
 [
-138.0,
+142.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.1,
+-0.2,
 false
 ],
 [
-0.9,
+1.0,
 false
 ],
 [
-36.0,
+35.0,
 true
 ]
 ]
@@ -8908,17 +9110,17 @@ true
 ]
 },
 "players-harrison-barnes": {
-"day": "2026-12-27",
-"hash": "31b9d4df70",
-"head": "Harrison Barnes rates -1.4, 257th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "4cc5cfb345",
+"head": "Harrison Barnes rates -1.5, 261st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.4,
+-1.5,
 false
 ],
 [
-257.0,
+261.0,
 false
 ],
 [
@@ -8926,7 +9128,7 @@ false
 false
 ],
 [
--1.4,
+-1.5,
 false
 ],
 [
@@ -8934,7 +9136,7 @@ false
 false
 ],
 [
-3.0,
+2.0,
 true
 ]
 ]
@@ -8976,25 +9178,25 @@ true
 ]
 },
 "players-hugo-gonzalez": {
-"day": "2026-12-29",
-"hash": "6ddc87e91c",
-"head": "Hugo Gonzalez rates -1.8, 284th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "2ace218e26",
+"head": "Hugo Gonzalez rates -1.6, 265th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.8,
+-1.6,
 false
 ],
 [
-284.0,
+265.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.8,
+-1.6,
 false
 ],
 [
@@ -9002,15 +9204,15 @@ false
 false
 ],
 [
-48.0,
+51.0,
 true
 ]
 ]
 },
 "players-immanuel-quickley": {
-"day": "2026-12-29",
-"hash": "72e02e072b",
-"head": "Immanuel Quickley rates +2.3, 21st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "2fd12d083a",
+"head": "Immanuel Quickley rates +2.3, 23rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9018,11 +9220,11 @@ true
 false
 ],
 [
-21.0,
+23.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -9034,11 +9236,11 @@ false
 false
 ],
 [
-3.0,
+2.0,
 false
 ],
 [
-40.0,
+37.0,
 true
 ]
 ]
@@ -9056,25 +9258,25 @@ false
 ]
 },
 "players-isaac-okoro": {
-"day": "2026-12-29",
-"hash": "da34880f52",
-"head": "Isaac Okoro rates -2.1, 305th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b2f1018003",
+"head": "Isaac Okoro rates -2.0, 292nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--2.1,
+-2.0,
 false
 ],
 [
-305.0,
+292.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--2.1,
+-2.0,
 false
 ],
 [
@@ -9086,23 +9288,23 @@ false
 false
 ],
 [
--6.1,
+-5.6,
 true
 ]
 ]
 },
 "players-isaiah-collier": {
-"day": "2026-12-28",
-"hash": "4230a00b32",
-"head": "Isaiah Collier rates -0.6, 184th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "575b4b549b",
+"head": "Isaiah Collier rates -0.8, 215th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.6,
+-0.8,
 false
 ],
 [
-184.0,
+215.0,
 false
 ],
 [
@@ -9110,41 +9312,47 @@ false
 false
 ],
 [
--0.6,
+-0.8,
 false
 ],
 [
-0.4,
+0.3,
 false
 ],
 [
-22.0,
+20.0,
 true
 ]
 ]
 },
 "players-isaiah-crawford": {
-"day": "2026-12-22",
-"hash": "90c69e7f7e",
-"head": "Isaiah Crawford has played 18 games for the Rockets this season",
-"layout": 2
-},
-"players-isaiah-evans": {
-"day": "2026-12-27",
-"hash": "8cdbdaebe0",
-"head": "Isaiah Evans has played 10 games for the Timberwolves this season",
+"day": "2026-12-30",
+"hash": "8bce048106",
+"head": "Isaiah Crawford has played 22 games for the Rockets this season",
 "layout": 2,
 "nums": [
 [
-10.0,
+22.0,
+false
+]
+]
+},
+"players-isaiah-evans": {
+"day": "2026-12-30",
+"hash": "d3dcb2e75d",
+"head": "Isaiah Evans has played 11 games for the Timberwolves this season",
+"layout": 2,
+"nums": [
+[
+11.0,
 false
 ]
 ]
 },
 "players-isaiah-hartenstein": {
-"day": "2026-12-29",
-"hash": "ad0285a893",
-"head": "Isaiah Hartenstein rates +1.1, 62nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "9f806ad141",
+"head": "Isaiah Hartenstein rates +1.1, 60th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9152,11 +9360,11 @@ false
 false
 ],
 [
-62.0,
+60.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -9168,7 +9376,7 @@ false
 false
 ],
 [
-3.0,
+4.0,
 false
 ],
 [
@@ -9178,9 +9386,9 @@ true
 ]
 },
 "players-isaiah-jackson": {
-"day": "2026-12-27",
-"hash": "e68780e1bf",
-"head": "Isaiah Jackson rates +0.9, 70th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "fb8f2273ef",
+"head": "Isaiah Jackson rates +0.9, 71st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9188,7 +9396,7 @@ true
 false
 ],
 [
-70.0,
+71.0,
 false
 ],
 [
@@ -9210,25 +9418,21 @@ true
 ]
 },
 "players-isaiah-joe": {
-"day": "2026-12-29",
-"hash": "f60ea6322a",
-"head": "Isaiah Joe rates +0.8, 77th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "a1dcf14d0b",
+"head": "Isaiah Joe rates +1.2, 59th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.8,
+1.2,
 false
 ],
 [
-77.0,
+59.0,
 false
 ],
 [
-336.0,
-false
-],
-[
-0.8,
+335.0,
 false
 ],
 [
@@ -9236,15 +9440,19 @@ false
 false
 ],
 [
-35.0,
+1.4,
+false
+],
+[
+39.0,
 true
 ]
 ]
 },
 "players-isaiah-stewart": {
-"day": "2026-12-29",
-"hash": "b81a0086fc",
-"head": "Isaiah Stewart rates -0.5, 179th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "7328a6992b",
+"head": "Isaiah Stewart rates -0.5, 170th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9252,11 +9460,11 @@ true
 false
 ],
 [
-179.0,
+170.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -9264,19 +9472,19 @@ false
 false
 ],
 [
-0.6,
+0.7,
 false
 ],
 [
-1.0,
+2.0,
 true
 ]
 ]
 },
 "players-ivica-zubac": {
-"day": "2026-12-29",
-"hash": "96ce7b7034",
-"head": "Ivica Zubac rates -0.5, 176th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e6b7e6a12c",
+"head": "Ivica Zubac rates -0.5, 181st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9284,11 +9492,11 @@ true
 false
 ],
 [
-176.0,
+181.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -9342,10 +9550,16 @@ true
 ]
 },
 "players-ja-kobi-gillespie": {
-"day": "2026-12-22",
-"hash": "81fbd679ed",
-"head": "Ja'Kobi Gillespie has played 11 games for the Spurs this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "531333e95d",
+"head": "Ja'Kobi Gillespie has played 15 games for the Spurs this season",
+"layout": 2,
+"nums": [
+[
+15.0,
+false
+]
+]
 },
 "players-ja-morant": {
 "day": "2026-12-29",
@@ -9408,25 +9622,25 @@ true
 ]
 },
 "players-jabari-walker": {
-"day": "2026-12-29",
-"hash": "c48c944b3d",
-"head": "Jabari Walker rates -1.0, 233rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "aef314f0fa",
+"head": "Jabari Walker rates -1.3, 250th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.0,
+-1.3,
 false
 ],
 [
-233.0,
+250.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.0,
+-1.3,
 false
 ],
 [
@@ -9434,7 +9648,7 @@ false
 false
 ],
 [
-9.4,
+8.4,
 true
 ]
 ]
@@ -9576,9 +9790,9 @@ true
 ]
 },
 "players-jake-laravia": {
-"day": "2026-12-29",
-"hash": "dd686c3f4f",
-"head": "Jake LaRavia rates -0.6, 193rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "244cbc9e30",
+"head": "Jake LaRavia rates -0.6, 183rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9586,11 +9800,11 @@ true
 false
 ],
 [
-193.0,
+183.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -9598,47 +9812,47 @@ false
 false
 ],
 [
-0.9,
+1.0,
 false
 ],
 [
-2.0,
+3.0,
 false
 ],
 [
-15.0,
+16.0,
 true
 ]
 ]
 },
 "players-jakob-poeltl": {
-"day": "2026-12-29",
-"hash": "4902f75414",
-"head": "Jakob Poeltl rates +0.4, 101st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "287e0960c3",
+"head": "Jakob Poeltl rates +0.5, 99th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.4,
+0.5,
 false
 ],
 [
-101.0,
+99.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-0.4,
+0.5,
 false
 ],
 [
-1.3,
+1.4,
 false
 ],
 [
--16.0,
+-15.0,
 true
 ]
 ]
@@ -9752,10 +9966,16 @@ true
 ]
 },
 "players-jalen-pickett": {
-"day": "2026-12-22",
-"hash": "6a1d085b1b",
-"head": "Jalen Pickett has played 8 games for the Clippers this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "5506e93a63",
+"head": "Jalen Pickett has played 12 games for the Clippers this season",
+"layout": 2,
+"nums": [
+[
+12.0,
+false
+]
+]
 },
 "players-jalen-slawson": {
 "day": "2026-12-29",
@@ -9786,9 +10006,9 @@ false
 ]
 },
 "players-jalen-smith": {
-"day": "2026-12-27",
-"hash": "b685b38efc",
-"head": "Jalen Smith rates -0.5, 172nd of 335 rotation players",
+"day": "2026-12-30",
+"hash": "c7d6875907",
+"head": "Jalen Smith rates -0.5, 168th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9796,7 +10016,7 @@ false
 false
 ],
 [
-172.0,
+168.0,
 false
 ],
 [
@@ -9818,37 +10038,37 @@ true
 ]
 },
 "players-jalen-suggs": {
-"day": "2026-12-29",
-"hash": "b2ec6c67bb",
-"head": "Jalen Suggs rates +0.4, 105th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "308d1a776c",
+"head": "Jalen Suggs rates +0.3, 111th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.4,
+0.3,
 false
 ],
 [
-105.0,
+111.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-0.4,
+0.3,
 false
 ],
 [
-1.3,
+1.2,
 false
 ],
 [
-17.0,
+18.0,
 false
 ],
 [
-5.0,
+2.0,
 true
 ]
 ]
@@ -9870,10 +10090,16 @@ true
 ]
 },
 "players-jalen-wilson": {
-"day": "2026-12-22",
-"hash": "af2c7031c1",
-"head": "Jalen Wilson has played 2 games for the Hawks this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "9b045fe51a",
+"head": "Jalen Wilson has played 4 games for the Hawks this season",
+"layout": 2,
+"nums": [
+[
+4.0,
+false
+]
+]
 },
 "players-jamal-cain": {
 "day": "2026-12-27",
@@ -9968,8 +10194,8 @@ true
 ]
 },
 "players-jamaree-bouyea": {
-"day": "2026-12-27",
-"hash": "8bf1644c00",
+"day": "2026-12-30",
+"hash": "2d6e8d349f",
 "head": "Jamaree Bouyea is under contract with the Suns through 2026-27",
 "layout": 2,
 "nums": [
@@ -9982,15 +10208,15 @@ false
 false
 ],
 [
-2.9,
+2.7,
 true
 ]
 ]
 },
 "players-james-harden": {
-"day": "2026-12-29",
-"hash": "bc97d01b5d",
-"head": "James Harden rates +0.6, 89th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "6ee04b1a7d",
+"head": "James Harden rates +0.6, 91st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -9998,11 +10224,11 @@ true
 false
 ],
 [
-89.0,
+91.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -10010,7 +10236,7 @@ false
 false
 ],
 [
-2.1,
+2.0,
 false
 ],
 [
@@ -10024,25 +10250,25 @@ true
 ]
 },
 "players-james-wiseman": {
-"day": "2026-12-29",
-"hash": "8981e4c41c",
-"head": "James Wiseman rates -2.7, 320th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "571c54acad",
+"head": "James Wiseman rates -2.5, 314th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--2.7,
+-2.5,
 false
 ],
 [
-320.0,
+314.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--2.7,
+-2.5,
 false
 ],
 [
@@ -10050,39 +10276,39 @@ false
 false
 ],
 [
--0.6,
+-0.5,
 true
 ]
 ]
 },
 "players-jamison-battle": {
-"day": "2026-12-29",
-"hash": "9001025902",
-"head": "Jamison Battle rates -1.5, 262nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b6916716d6",
+"head": "Jamison Battle rates -1.4, 253rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.5,
+-1.4,
 false
 ],
 [
-262.0,
+253.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.5,
+-1.4,
 false
 ],
 [
-0.3,
+0.4,
 false
 ],
 [
-7.5,
+8.7,
 true
 ]
 ]
@@ -10120,25 +10346,25 @@ true
 ]
 },
 "players-jared-mccain": {
-"day": "2026-12-29",
-"hash": "9b23405a06",
-"head": "Jared McCain rates -0.1, 133rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b2455e32f6",
+"head": "Jared McCain rates -0.2, 138th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.1,
+-0.2,
 false
 ],
 [
-133.0,
+138.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.1,
+-0.2,
 false
 ],
 [
@@ -10146,7 +10372,7 @@ false
 false
 ],
 [
-46.0,
+45.0,
 true
 ]
 ]
@@ -10170,17 +10396,17 @@ true
 "layout": 2
 },
 "players-jarred-vanderbilt": {
-"day": "2026-12-27",
-"hash": "8398638a5c",
-"head": "Jarred Vanderbilt rates -1.0, 235th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "fafbabd0c9",
+"head": "Jarred Vanderbilt rates -1.1, 237th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.0,
+-1.1,
 false
 ],
 [
-235.0,
+237.0,
 false
 ],
 [
@@ -10188,7 +10414,7 @@ false
 false
 ],
 [
--1.0,
+-1.1,
 false
 ],
 [
@@ -10196,7 +10422,7 @@ false
 false
 ],
 [
--11.0,
+-12.0,
 true
 ]
 ]
@@ -10270,25 +10496,25 @@ true
 ]
 },
 "players-javon-small": {
-"day": "2026-12-29",
-"hash": "7b27ded03f",
-"head": "Javon Small rates -0.4, 163rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1a22eda759",
+"head": "Javon Small rates -0.5, 169th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.4,
+-0.5,
 false
 ],
 [
-163.0,
+169.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.4,
+-0.5,
 false
 ],
 [
@@ -10298,25 +10524,25 @@ false
 ]
 },
 "players-javonte-green": {
-"day": "2026-12-29",
-"hash": "a94a506565",
-"head": "Javonte Green rates -0.7, 197th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "8fff9929a4",
+"head": "Javonte Green rates -0.8, 213th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.7,
+-0.8,
 false
 ],
 [
-197.0,
+213.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.7,
+-0.8,
 false
 ],
 [
@@ -10362,9 +10588,9 @@ true
 ]
 },
 "players-jay-huff": {
-"day": "2026-12-29",
-"hash": "3e63cfe8ad",
-"head": "Jay Huff rates -0.8, 209th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "55a8eb7ce2",
+"head": "Jay Huff rates -0.8, 216th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -10372,11 +10598,11 @@ true
 false
 ],
 [
-209.0,
+216.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -10384,7 +10610,7 @@ false
 false
 ],
 [
-0.4,
+0.3,
 false
 ],
 [
@@ -10502,9 +10728,9 @@ true
 "layout": 2
 },
 "players-jaylon-tyson": {
-"day": "2026-12-29",
-"hash": "af12d329d8",
-"head": "Jaylon Tyson rates -2.7, 322nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "8ed440015b",
+"head": "Jaylon Tyson rates -2.7, 323rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -10512,11 +10738,11 @@ true
 false
 ],
 [
-322.0,
+323.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -10590,25 +10816,25 @@ true
 ]
 },
 "players-jerami-grant": {
-"day": "2026-12-29",
-"hash": "f88d7516ff",
-"head": "Jerami Grant rates -0.3, 154th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "82fa9e959b",
+"head": "Jerami Grant rates -0.4, 155th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.3,
+-0.4,
 false
 ],
 [
-154.0,
+155.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.3,
+-0.4,
 false
 ],
 [
@@ -10622,33 +10848,33 @@ true
 ]
 },
 "players-jeremiah-fears": {
-"day": "2026-12-29",
-"hash": "6e754816ea",
-"head": "Jeremiah Fears rates -1.3, 250th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "9d2693434d",
+"head": "Jeremiah Fears rates -1.4, 257th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.3,
+-1.4,
 false
 ],
 [
-250.0,
+257.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.3,
+-1.4,
 false
 ],
 [
-0.8,
+0.7,
 false
 ],
 [
-43.0,
+38.0,
 true
 ]
 ]
@@ -10692,9 +10918,9 @@ true
 "layout": 2
 },
 "players-jevon-carter": {
-"day": "2026-12-29",
-"hash": "c52522e701",
-"head": "Jevon Carter rates +0.1, 121st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b5fe58d451",
+"head": "Jevon Carter rates +0.1, 120th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -10702,11 +10928,11 @@ true
 false
 ],
 [
-121.0,
+120.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -10714,7 +10940,7 @@ false
 false
 ],
 [
-0.6,
+0.5,
 false
 ],
 [
@@ -10776,25 +11002,25 @@ true
 ]
 },
 "players-jock-landale": {
-"day": "2026-12-29",
-"hash": "05494bccb1",
-"head": "Jock Landale rates -0.5, 169th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1d0ca2e1df",
+"head": "Jock Landale rates -0.4, 154th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.5,
+-0.4,
 false
 ],
 [
-169.0,
+154.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.5,
+-0.4,
 false
 ],
 [
@@ -10802,43 +11028,43 @@ false
 false
 ],
 [
--4.1,
+-4.0,
 true
 ]
 ]
 },
 "players-joel-embiid": {
-"day": "2026-12-27",
-"hash": "21ef81218c",
-"head": "Joel Embiid is in the mix for All-Star (39%)",
+"day": "2026-12-30",
+"hash": "bd956c6700",
+"head": "Joel Embiid is in the mix for All-Star (36%)",
 "layout": 2,
 "nums": [
 [
-39.0,
+36.0,
 false
 ],
 [
-1.0,
+1.3,
 false
 ],
 [
-1.5,
+1.7,
 false
 ],
 [
-39.0,
+36.0,
 false
 ],
 [
--107.0,
+-103.0,
 true
 ]
 ]
 },
 "players-john-collins": {
-"day": "2026-12-27",
-"hash": "ea1cb0b391",
-"head": "John Collins rates -1.3, 250th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "add3acf199",
+"head": "John Collins rates -1.3, 247th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -10846,7 +11072,7 @@ true
 false
 ],
 [
-250.0,
+247.0,
 false
 ],
 [
@@ -10880,16 +11106,28 @@ true
 "layout": 2
 },
 "players-john-ukomadu": {
-"day": "2026-12-22",
-"hash": "272a012ef4",
-"head": "John Ukomadu has played 2 games for the Wizards this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "1db88c591c",
+"head": "John Ukomadu has played 5 games for the Wizards this season",
+"layout": 2,
+"nums": [
+[
+5.0,
+false
+]
+]
 },
 "players-johni-broome": {
-"day": "2026-12-22",
-"hash": "344f592bee",
-"head": "Johni Broome has played 7 games for the Timberwolves this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "316be2316e",
+"head": "Johni Broome has played 10 games for the Timberwolves this season",
+"layout": 2,
+"nums": [
+[
+10.0,
+false
+]
+]
 },
 "players-johnny-furphy": {
 "day": "2026-12-28",
@@ -10938,9 +11176,9 @@ true
 ]
 },
 "players-jonathan-kuminga": {
-"day": "2026-12-29",
-"hash": "fd24d60a8f",
-"head": "Jonathan Kuminga rates -0.5, 171st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "385cda4d0a",
+"head": "Jonathan Kuminga rates -0.5, 176th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -10948,11 +11186,11 @@ true
 false
 ],
 [
-171.0,
+176.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11000,9 +11238,9 @@ true
 ]
 },
 "players-jordan-goodwin": {
-"day": "2026-12-29",
-"hash": "7b955dbd3b",
-"head": "Jordan Goodwin rates +1.5, 42nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "152992accc",
+"head": "Jordan Goodwin rates +1.5, 38th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11010,15 +11248,11 @@ true
 false
 ],
 [
-42.0,
+38.0,
 false
 ],
 [
-336.0,
-false
-],
-[
-1.5,
+335.0,
 false
 ],
 [
@@ -11026,7 +11260,11 @@ false
 false
 ],
 [
-55.0,
+1.6,
+false
+],
+[
+56.0,
 true
 ]
 ]
@@ -11060,9 +11298,9 @@ false
 ]
 },
 "players-jordan-mclaughlin": {
-"day": "2026-12-29",
-"hash": "1c179c0a7c",
-"head": "Jordan McLaughlin rates +0.6, 90th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "a513dddd76",
+"head": "Jordan McLaughlin rates +0.6, 93rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11070,11 +11308,11 @@ false
 false
 ],
 [
-90.0,
+93.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11098,25 +11336,25 @@ true
 "layout": 2
 },
 "players-jordan-poole": {
-"day": "2026-12-29",
-"hash": "2022b1d704",
-"head": "Jordan Poole rates -1.0, 229th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "f18b047dd6",
+"head": "Jordan Poole rates -0.9, 220th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.0,
+-0.9,
 false
 ],
 [
-229.0,
+220.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.0,
+-0.9,
 false
 ],
 [
@@ -11162,9 +11400,9 @@ true
 ]
 },
 "players-jose-alvarado": {
-"day": "2026-12-29",
-"hash": "deba188f26",
-"head": "Jose Alvarado rates -1.0, 230th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "96eaf3ae96",
+"head": "Jose Alvarado rates -1.0, 232nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11172,11 +11410,11 @@ true
 false
 ],
 [
-230.0,
+232.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11188,31 +11426,31 @@ false
 false
 ],
 [
-13.0,
+12.0,
 true
 ]
 ]
 },
 "players-josh-dix": {
-"day": "2026-12-29",
-"hash": "f045badea0",
-"head": "Josh Dix rates -2.8, 325th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "3abbb1ebeb",
+"head": "Josh Dix rates -2.7, 321st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--2.8,
+-2.7,
 false
 ],
 [
-325.0,
+321.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--2.8,
+-2.7,
 false
 ],
 [
@@ -11222,9 +11460,9 @@ false
 ]
 },
 "players-josh-giddey": {
-"day": "2026-12-29",
-"hash": "162cf71a90",
-"head": "Josh Giddey rates -0.8, 214th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "3e238d11de",
+"head": "Josh Giddey rates -0.8, 205th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11232,11 +11470,11 @@ false
 false
 ],
 [
-214.0,
+205.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11254,8 +11492,8 @@ true
 ]
 },
 "players-josh-green": {
-"day": "2026-12-27",
-"hash": "081c77780a",
+"day": "2026-12-30",
+"hash": "6bbe18b208",
 "head": "Josh Green rates -2.3, 310th of 335 rotation players",
 "layout": 2,
 "nums": [
@@ -11280,15 +11518,15 @@ false
 false
 ],
 [
--12.0,
+-11.0,
 true
 ]
 ]
 },
 "players-josh-hart": {
-"day": "2026-12-29",
-"hash": "5b51978640",
-"head": "Josh Hart rates +0.6, 93rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "270014197b",
+"head": "Josh Hart rates +0.6, 90th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11296,11 +11534,11 @@ true
 false
 ],
 [
-93.0,
+90.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11374,10 +11612,16 @@ true
 ]
 },
 "players-joshua-jefferson": {
-"day": "2026-12-22",
-"hash": "d3f042b5e1",
-"head": "Joshua Jefferson has played 2 games for the Nets this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "cb89c57b1c",
+"head": "Joshua Jefferson has played 6 games for the Nets this season",
+"layout": 2,
+"nums": [
+[
+6.0,
+false
+]
+]
 },
 "players-jrue-holiday": {
 "day": "2026-12-29",
@@ -11412,9 +11656,9 @@ true
 ]
 },
 "players-julian-champagnie": {
-"day": "2026-12-29",
-"hash": "ecc3d58f38",
-"head": "Julian Champagnie rates +0.5, 98th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "6f4f34844f",
+"head": "Julian Champagnie rates +0.5, 101st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11422,11 +11666,11 @@ true
 false
 ],
 [
-98.0,
+101.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11434,7 +11678,7 @@ false
 false
 ],
 [
-1.9,
+1.8,
 false
 ],
 [
@@ -11442,7 +11686,7 @@ false
 false
 ],
 [
-77.0,
+76.0,
 true
 ]
 ]
@@ -11460,8 +11704,8 @@ true
 "layout": 2
 },
 "players-julian-strawther": {
-"day": "2026-12-27",
-"hash": "3e13e01411",
+"day": "2026-12-30",
+"hash": "1c6db99d86",
 "head": "Julian Strawther is under contract with the Nuggets through 2026-27",
 "layout": 2,
 "nums": [
@@ -11474,23 +11718,23 @@ false
 false
 ],
 [
-12.0,
+10.0,
 true
 ]
 ]
 },
 "players-julius-randle": {
-"day": "2026-12-28",
-"hash": "b2ea27d4dc",
-"head": "Julius Randle rates +0.1, 123rd of 335 rotation players",
+"day": "2026-12-30",
+"hash": "2f165bfe6b",
+"head": "Julius Randle rates 0.0, 122nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.1,
+0.0,
 false
 ],
 [
-123.0,
+122.0,
 false
 ],
 [
@@ -11498,7 +11742,7 @@ false
 false
 ],
 [
-0.1,
+0.0,
 false
 ],
 [
@@ -11528,8 +11772,8 @@ true
 "layout": 2
 },
 "players-jusuf-nurkic": {
-"day": "2026-12-27",
-"hash": "a150e59813",
+"day": "2026-12-30",
+"hash": "7e259f5d90",
 "head": "Jusuf Nurkic is under contract with the Jazz through 2027-28",
 "layout": 2,
 "nums": [
@@ -11542,7 +11786,7 @@ false
 false
 ],
 [
-11.0,
+10.0,
 true
 ]
 ]
@@ -11560,8 +11804,8 @@ true
 "layout": 2
 },
 "players-karl-anthony-towns": {
-"day": "2026-12-27",
-"hash": "d5f26ef457",
+"day": "2026-12-30",
+"hash": "b81db2729f",
 "head": "Karl-Anthony Towns is on track for All-NBA (83%)",
 "layout": 2,
 "nums": [
@@ -11570,59 +11814,59 @@ true
 false
 ],
 [
-3.9,
+3.8,
 false
 ],
 [
-4.0,
+4.1,
 false
 ],
 [
-84.0,
+86.0,
 false
 ],
 [
-26.0,
+44.0,
 true
 ]
 ]
 },
 "players-karlo-matkovic": {
-"day": "2026-12-29",
-"hash": "9c8d90ba6d",
-"head": "Karlo Matkovic rates -1.8, 280th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e711e30ce2",
+"head": "Karlo Matkovic rates -1.6, 269th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.8,
+-1.6,
 false
 ],
 [
-280.0,
+269.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.8,
+-1.6,
 false
 ],
 [
-0.1,
+0.2,
 false
 ],
 [
-6.8,
+7.1,
 true
 ]
 ]
 },
 "players-kasparas-jakucionis": {
-"day": "2026-12-29",
-"hash": "7af1a032e8",
-"head": "Kasparas Jakucionis rates -0.7, 199th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "ae538a8626",
+"head": "Kasparas Jakucionis rates -0.7, 204th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11630,11 +11874,11 @@ true
 false
 ],
 [
-199.0,
+204.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11720,9 +11964,9 @@ true
 ]
 },
 "players-kel-el-ware": {
-"day": "2026-12-29",
-"hash": "f1e7b517b5",
-"head": "Kel'el Ware rates -0.5, 174th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "7195f5de6f",
+"head": "Kel'el Ware rates -0.5, 172nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11730,11 +11974,11 @@ true
 false
 ],
 [
-174.0,
+172.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11752,9 +11996,9 @@ true
 ]
 },
 "players-keldon-johnson": {
-"day": "2026-12-27",
-"hash": "93183fbacd",
-"head": "Keldon Johnson rates -0.5, 168th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "3764f4788f",
+"head": "Keldon Johnson rates -0.5, 177th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11762,7 +12006,7 @@ true
 false
 ],
 [
-168.0,
+177.0,
 false
 ],
 [
@@ -11816,25 +12060,25 @@ true
 ]
 },
 "players-kenrich-williams": {
-"day": "2026-12-29",
-"hash": "b19e76e0b3",
-"head": "Kenrich Williams rates -0.4, 159th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "84ff16801f",
+"head": "Kenrich Williams rates -0.5, 164th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.4,
+-0.5,
 false
 ],
 [
-159.0,
+164.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.4,
+-0.5,
 false
 ],
 [
@@ -11848,9 +12092,9 @@ true
 ]
 },
 "players-kentavious-caldwell-pope": {
-"day": "2026-12-29",
-"hash": "d6131a24a8",
-"head": "Kentavious Caldwell-Pope rates -2.7, 323rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "a8cde06b28",
+"head": "Kentavious Caldwell-Pope rates -2.7, 320th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11858,11 +12102,11 @@ true
 false
 ],
 [
-323.0,
+320.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11870,7 +12114,7 @@ false
 false
 ],
 [
--0.2,
+-0.1,
 false
 ],
 [
@@ -11880,9 +12124,9 @@ true
 ]
 },
 "players-keon-ellis": {
-"day": "2026-12-29",
-"hash": "fa81554c52",
-"head": "Keon Ellis rates -1.8, 283rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "58d6093e70",
+"head": "Keon Ellis rates -1.8, 279th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -11890,11 +12134,11 @@ true
 false
 ],
 [
-283.0,
+279.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -11906,7 +12150,7 @@ false
 false
 ],
 [
-2.0,
+3.0,
 true
 ]
 ]
@@ -11918,13 +12162,13 @@ true
 "layout": 2
 },
 "players-kevin-durant": {
-"day": "2026-12-29",
-"hash": "86fa8654d0",
-"head": "Kevin Durant is on track for All-Star (58%)",
+"day": "2026-12-30",
+"hash": "21e4a41c12",
+"head": "Kevin Durant is on track for All-Star (53%)",
 "layout": 2,
 "nums": [
 [
-58.0,
+53.0,
 false
 ],
 [
@@ -11936,7 +12180,7 @@ false
 false
 ],
 [
-58.0,
+53.0,
 false
 ],
 [
@@ -12018,17 +12262,17 @@ true
 ]
 },
 "players-keyonte-george": {
-"day": "2026-12-28",
-"hash": "b2cc0dd2a3",
-"head": "Keyonte George rates -0.9, 216th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "525cc3e90e",
+"head": "Keyonte George rates -0.8, 208th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.9,
+-0.8,
 false
 ],
 [
-216.0,
+208.0,
 false
 ],
 [
@@ -12036,11 +12280,11 @@ false
 false
 ],
 [
--0.9,
+-0.8,
 false
 ],
 [
-1.1,
+1.2,
 false
 ],
 [
@@ -12048,7 +12292,7 @@ false
 false
 ],
 [
-0.0,
+3.0,
 true
 ]
 ]
@@ -12066,17 +12310,17 @@ false
 ]
 },
 "players-khaman-maluach": {
-"day": "2026-12-28",
-"hash": "615872dc60",
-"head": "Khaman Maluach rates +0.7, 88th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "36ce22122f",
+"head": "Khaman Maluach rates +0.8, 76th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.7,
+0.8,
 false
 ],
 [
-88.0,
+76.0,
 false
 ],
 [
@@ -12084,15 +12328,15 @@ false
 false
 ],
 [
-0.7,
+0.8,
 false
 ],
 [
-1.3,
+1.4,
 false
 ],
 [
-82.0,
+86.0,
 true
 ]
 ]
@@ -12130,13 +12374,13 @@ true
 ]
 },
 "players-kingston-flemings": {
-"day": "2026-12-29",
-"hash": "dc5509b59f",
-"head": "Kingston Flemings is in the mix for All-Rookie (31%)",
+"day": "2026-12-30",
+"hash": "9ade99b9a7",
+"head": "Kingston Flemings is in the mix for All-Rookie (30%)",
 "layout": 2,
 "nums": [
 [
-31.0,
+30.0,
 false
 ],
 [
@@ -12148,23 +12392,23 @@ false
 false
 ],
 [
-31.0,
+30.0,
 false
 ],
 [
-71.0,
+68.0,
 true
 ]
 ]
 },
 "players-klay-thompson": {
-"day": "2026-12-27",
-"hash": "a1a0467805",
-"head": "Klay Thompson rates +0.6, 88th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "90c119d60c",
+"head": "Klay Thompson rates +0.7, 88th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.6,
+0.7,
 false
 ],
 [
@@ -12176,7 +12420,7 @@ false
 false
 ],
 [
-0.6,
+0.7,
 false
 ],
 [
@@ -12196,10 +12440,16 @@ true
 "layout": 2
 },
 "players-kobe-brown": {
-"day": "2026-12-22",
-"hash": "75eaa5998a",
-"head": "Kobe Brown has played 10 games for the Pacers this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "98e2b76748",
+"head": "Kobe Brown has played 11 games for the Pacers this season",
+"layout": 2,
+"nums": [
+[
+11.0,
+false
+]
+]
 },
 "players-kobe-bufkin": {
 "day": "2026-12-15",
@@ -12260,9 +12510,9 @@ true
 ]
 },
 "players-kris-dunn": {
-"day": "2026-12-29",
-"hash": "450271e4ae",
-"head": "Kris Dunn rates -0.1, 135th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b671d11ce5",
+"head": "Kris Dunn rates -0.1, 135th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12274,7 +12524,7 @@ false
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -12384,9 +12634,9 @@ true
 ]
 },
 "players-kyle-kuzma": {
-"day": "2026-12-29",
-"hash": "a840a27d0c",
-"head": "Kyle Kuzma rates -1.5, 261st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "b542c1fe22",
+"head": "Kyle Kuzma rates -1.5, 263rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12394,11 +12644,11 @@ true
 false
 ],
 [
-261.0,
+263.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -12416,9 +12666,9 @@ true
 ]
 },
 "players-kyrie-irving": {
-"day": "2026-12-29",
-"hash": "03d83eb15f",
-"head": "Kyrie Irving rates +1.4, 52nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "f5f73ce1de",
+"head": "Kyrie Irving rates +1.4, 51st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12426,11 +12676,11 @@ true
 false
 ],
 [
-52.0,
+51.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -12442,19 +12692,19 @@ false
 false
 ],
 [
-4.0,
+3.0,
 false
 ],
 [
--35.0,
+-36.0,
 true
 ]
 ]
 },
 "players-kyshawn-george": {
-"day": "2026-12-28",
-"hash": "60ed310d83",
-"head": "Kyshawn George rates -0.5, 167th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "dd156a3b01",
+"head": "Kyshawn George rates -0.5, 171st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12462,7 +12712,7 @@ true
 false
 ],
 [
-167.0,
+171.0,
 false
 ],
 [
@@ -12494,9 +12744,9 @@ true
 "layout": 2
 },
 "players-lamelo-ball": {
-"day": "2026-12-29",
-"hash": "0fa2d59d90",
-"head": "LaMelo Ball rates +1.3, 54th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "bc21ffdece",
+"head": "LaMelo Ball rates +1.3, 52nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12504,11 +12754,11 @@ true
 false
 ],
 [
-54.0,
+52.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -12530,17 +12780,17 @@ true
 ]
 },
 "players-landry-shamet": {
-"day": "2026-12-28",
-"hash": "dcfa572c07",
-"head": "Landry Shamet rates -0.3, 148th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "bc04c6681b",
+"head": "Landry Shamet rates -0.1, 136th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.3,
+-0.1,
 false
 ],
 [
-148.0,
+136.0,
 false
 ],
 [
@@ -12548,11 +12798,11 @@ false
 false
 ],
 [
--0.3,
+-0.1,
 false
 ],
 [
-1.1,
+1.2,
 false
 ],
 [
@@ -12560,31 +12810,31 @@ false
 false
 ],
 [
-33.0,
+36.0,
 true
 ]
 ]
 },
 "players-larry-nance-jr": {
-"day": "2026-12-29",
-"hash": "22f722226f",
-"head": "Larry Nance Jr. rates -0.9, 222nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "a572ddd829",
+"head": "Larry Nance Jr. rates -1.1, 236th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.9,
+-1.1,
 false
 ],
 [
-222.0,
+236.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.9,
+-1.1,
 false
 ],
 [
@@ -12592,7 +12842,7 @@ false
 false
 ],
 [
-2.7,
+2.5,
 true
 ]
 ]
@@ -12684,17 +12934,17 @@ true
 ]
 },
 "players-leonard-miller": {
-"day": "2026-12-27",
-"hash": "bb07007483",
-"head": "Leonard Miller rates -1.1, 238th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "2148ea8db5",
+"head": "Leonard Miller rates -1.0, 234th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.1,
+-1.0,
 false
 ],
 [
-238.0,
+234.0,
 false
 ],
 [
@@ -12702,7 +12952,7 @@ false
 false
 ],
 [
--1.1,
+-1.0,
 false
 ],
 [
@@ -12722,25 +12972,25 @@ true
 "layout": 2
 },
 "players-lj-cryer": {
-"day": "2026-12-29",
-"hash": "0789c96741",
-"head": "LJ Cryer rates -0.4, 162nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "cb869a05d0",
+"head": "LJ Cryer rates -0.3, 149th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.4,
+-0.3,
 false
 ],
 [
-162.0,
+149.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.4,
+-0.3,
 false
 ],
 [
@@ -12750,17 +13000,17 @@ false
 ]
 },
 "players-luguentz-dort": {
-"day": "2026-12-28",
-"hash": "3039bcb58c",
-"head": "Luguentz Dort rates -1.0, 230th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "bc6702c9e6",
+"head": "Luguentz Dort rates -0.9, 223rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.0,
+-0.9,
 false
 ],
 [
-230.0,
+223.0,
 false
 ],
 [
@@ -12768,7 +13018,7 @@ false
 false
 ],
 [
--1.0,
+-0.9,
 false
 ],
 [
@@ -12786,8 +13036,8 @@ true
 ]
 },
 "players-luka-doncic": {
-"day": "2026-12-27",
-"hash": "e5aa530a56",
+"day": "2026-12-30",
+"hash": "40127d6da5",
 "head": "Luka Don\u010di\u0107 is on track for All-NBA (72%)",
 "layout": 2,
 "nums": [
@@ -12796,11 +13046,11 @@ true
 false
 ],
 [
-5.4,
+5.6,
 false
 ],
 [
-4.5,
+4.8,
 false
 ],
 [
@@ -12808,15 +13058,15 @@ false
 false
 ],
 [
-147.0,
+155.0,
 true
 ]
 ]
 },
 "players-luka-garza": {
-"day": "2026-12-29",
-"hash": "5a28f1ba45",
-"head": "Luka Garza rates +1.1, 61st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1a1e79c9e8",
+"head": "Luka Garza rates +1.1, 61st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12828,7 +13078,7 @@ false
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -12840,7 +13090,7 @@ false
 false
 ],
 [
-24.0,
+25.0,
 true
 ]
 ]
@@ -12878,9 +13128,9 @@ true
 ]
 },
 "players-luke-kornet": {
-"day": "2026-12-29",
-"hash": "d9dabd3df3",
-"head": "Luke Kornet rates -1.0, 231st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "8aa941c05a",
+"head": "Luke Kornet rates -1.0, 228th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12888,11 +13138,11 @@ true
 false
 ],
 [
-231.0,
+228.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -12910,16 +13160,28 @@ true
 ]
 },
 "players-malachi-smith": {
-"day": "2026-12-22",
-"hash": "e2a0139868",
-"head": "Malachi Smith has played 10 games for the Raptors this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "81f1ab9284",
+"head": "Malachi Smith has played 13 games for the Raptors this season",
+"layout": 2,
+"nums": [
+[
+13.0,
+false
+]
+]
 },
 "players-malevy-leons": {
-"day": "2026-12-22",
-"hash": "1f5a9eb2c6",
-"head": "Malevy Leons has played 15 games for the Warriors this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "77d33742e0",
+"head": "Malevy Leons has played 17 games for the Warriors this season",
+"layout": 2,
+"nums": [
+[
+17.0,
+false
+]
+]
 },
 "players-malik-dia": {
 "day": "2026-12-15",
@@ -12928,17 +13190,17 @@ true
 "layout": 2
 },
 "players-malik-monk": {
-"day": "2026-12-28",
-"hash": "eea8d53ecb",
-"head": "Malik Monk rates -1.8, 278th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "fe1b2a1220",
+"head": "Malik Monk rates -1.7, 270th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.8,
+-1.7,
 false
 ],
 [
-278.0,
+270.0,
 false
 ],
 [
@@ -12946,7 +13208,7 @@ false
 false
 ],
 [
--1.8,
+-1.7,
 false
 ],
 [
@@ -12966,9 +13228,9 @@ true
 "layout": 2
 },
 "players-marcus-sasser": {
-"day": "2026-12-27",
-"hash": "0f8c2eec74",
-"head": "Marcus Sasser rates -3.1, 329th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "8b8a86a746",
+"head": "Marcus Sasser rates -3.1, 327th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -12976,7 +13238,7 @@ true
 false
 ],
 [
-329.0,
+327.0,
 false
 ],
 [
@@ -12998,29 +13260,29 @@ true
 ]
 },
 "players-marcus-smart": {
-"day": "2026-12-29",
-"hash": "732f0027cc",
-"head": "Marcus Smart rates -0.5, 164th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e46d1621ca",
+"head": "Marcus Smart rates -0.4, 163rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.5,
+-0.4,
 false
 ],
 [
-164.0,
+163.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.5,
+-0.4,
 false
 ],
 [
-0.7,
+0.8,
 false
 ],
 [
@@ -13030,9 +13292,9 @@ true
 ]
 },
 "players-mario-hezonja": {
-"day": "2026-12-28",
-"hash": "06393b4f5b",
-"head": "Mario Hezonja rates -1.2, 242nd of 335 rotation players",
+"day": "2026-12-30",
+"hash": "8fd8ad31ec",
+"head": "Mario Hezonja rates -1.2, 241st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -13040,7 +13302,7 @@ true
 false
 ],
 [
-242.0,
+241.0,
 false
 ],
 [
@@ -13082,25 +13344,25 @@ true
 ]
 },
 "players-marvin-bagley-iii": {
-"day": "2026-12-29",
-"hash": "fbdccb21ed",
-"head": "Marvin Bagley III rates -1.2, 243rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "5f174460fe",
+"head": "Marvin Bagley III rates -1.1, 240th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.2,
+-1.1,
 false
 ],
 [
-243.0,
+240.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.2,
+-1.1,
 false
 ],
 [
@@ -13126,33 +13388,33 @@ false
 ]
 },
 "players-matas-buzelis": {
-"day": "2026-12-29",
-"hash": "a48d91af16",
-"head": "Matas Buzelis rates -1.3, 248th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "9a4db42d5f",
+"head": "Matas Buzelis rates -1.1, 239th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.3,
+-1.1,
 false
 ],
 [
-248.0,
+239.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.3,
+-1.1,
 false
 ],
 [
-0.7,
+0.8,
 false
 ],
 [
-39.0,
+42.0,
 true
 ]
 ]
@@ -13194,9 +13456,9 @@ true
 ]
 },
 "players-max-christie": {
-"day": "2026-12-29",
-"hash": "cbcd3acba3",
-"head": "Max Christie rates -1.7, 273rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "7c041296f7",
+"head": "Max Christie rates -1.7, 277th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -13204,11 +13466,11 @@ true
 false
 ],
 [
-273.0,
+277.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -13278,9 +13540,9 @@ true
 ]
 },
 "players-meleek-thomas": {
-"day": "2026-12-29",
-"hash": "b6cdb3280c",
-"head": "Meleek Thomas rates -1.3, 254th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "ebaa85ea0e",
+"head": "Meleek Thomas rates -1.3, 251st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -13288,11 +13550,11 @@ true
 false
 ],
 [
-254.0,
+251.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -13362,25 +13624,25 @@ true
 ]
 },
 "players-michael-porter-jr": {
-"day": "2026-12-29",
-"hash": "0c31da3e83",
-"head": "Michael Porter Jr. rates -0.6, 184th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "fcd304ee3c",
+"head": "Michael Porter Jr. rates -0.5, 173rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.6,
+-0.5,
 false
 ],
 [
-184.0,
+173.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.6,
+-0.5,
 false
 ],
 [
@@ -13478,37 +13740,37 @@ true
 ]
 },
 "players-miles-bridges": {
-"day": "2026-12-29",
-"hash": "8e6f5413ad",
-"head": "Miles Bridges rates +1.0, 68th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "3302c0552a",
+"head": "Miles Bridges rates +1.1, 62nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.0,
+1.1,
 false
 ],
 [
-68.0,
+62.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-1.0,
+1.1,
 false
 ],
 [
-2.1,
+2.3,
 false
 ],
 [
-1.0,
+2.0,
 false
 ],
 [
-8.0,
+9.0,
 true
 ]
 ]
@@ -13546,49 +13808,17 @@ true
 ]
 },
 "players-mitchell-robinson": {
-"day": "2026-12-29",
-"hash": "1143c36a24",
-"head": "Mitchell Robinson rates +0.2, 118th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "c25f4a1903",
+"head": "Mitchell Robinson rates +0.4, 104th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.2,
+0.4,
 false
 ],
 [
-118.0,
-false
-],
-[
-336.0,
-false
-],
-[
-0.2,
-false
-],
-[
-0.8,
-false
-],
-[
-19.0,
-true
-]
-]
-},
-"players-mo-bamba": {
-"day": "2026-12-28",
-"hash": "efd751b6fc",
-"head": "Mo Bamba rates +0.5, 100th of 335 rotation players",
-"layout": 2,
-"nums": [
-[
-0.5,
-false
-],
-[
-100.0,
+104.0,
 false
 ],
 [
@@ -13596,11 +13826,43 @@ false
 false
 ],
 [
-0.5,
+0.4,
 false
 ],
 [
-0.6,
+0.9,
+false
+],
+[
+22.0,
+true
+]
+]
+},
+"players-mo-bamba": {
+"day": "2026-12-30",
+"hash": "8bcbe8ddb2",
+"head": "Mo Bamba rates +0.4, 105th of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+0.4,
+false
+],
+[
+105.0,
+false
+],
+[
+335.0,
+false
+],
+[
+0.4,
+false
+],
+[
+0.7,
 false
 ],
 [
@@ -13610,29 +13872,17 @@ true
 ]
 },
 "players-mohamed-diawara": {
-"day": "2026-12-27",
-"hash": "25320f0a46",
-"head": "Mohamed Diawara rates -2.1, 296th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "fafc09f68c",
+"head": "Mohamed Diawara is under contract with the Knicks through 2029-30",
 "layout": 2,
 "nums": [
 [
--2.1,
+2029.0,
 false
 ],
 [
-296.0,
-false
-],
-[
-335.0,
-false
-],
-[
--2.1,
-false
-],
-[
-0.0,
+-30.0,
 false
 ],
 [
@@ -13670,25 +13920,25 @@ true
 ]
 },
 "players-moritz-wagner": {
-"day": "2026-12-29",
-"hash": "413f6fba0c",
-"head": "Moritz Wagner rates -2.0, 292nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "fb8152b37a",
+"head": "Moritz Wagner rates -1.9, 288th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--2.0,
+-1.9,
 false
 ],
 [
-292.0,
+288.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--2.0,
+-1.9,
 false
 ],
 [
@@ -13696,7 +13946,7 @@ false
 false
 ],
 [
--3.6,
+-3.5,
 true
 ]
 ]
@@ -13762,9 +14012,9 @@ true
 ]
 },
 "players-moussa-diabate": {
-"day": "2026-12-29",
-"hash": "099771e0ef",
-"head": "Moussa Diabate rates -0.1, 137th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "4438a1f7ee",
+"head": "Moussa Diabate rates -0.1, 134th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -13772,11 +14022,11 @@ true
 false
 ],
 [
-137.0,
+134.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -13788,7 +14038,11 @@ false
 false
 ],
 [
-32.0,
+1.0,
+false
+],
+[
+34.0,
 true
 ]
 ]
@@ -13826,25 +14080,25 @@ true
 ]
 },
 "players-myron-gardner": {
-"day": "2026-12-29",
-"hash": "b492709474",
-"head": "Myron Gardner rates -2.0, 293rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "f82495ddd0",
+"head": "Myron Gardner rates -1.9, 286th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--2.0,
+-1.9,
 false
 ],
 [
-293.0,
+286.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--2.0,
+-1.9,
 false
 ],
 [
@@ -13852,7 +14106,7 @@ false
 false
 ],
 [
-4.8,
+6.3,
 true
 ]
 ]
@@ -13878,25 +14132,25 @@ true
 ]
 },
 "players-naji-marshall": {
-"day": "2026-12-29",
-"hash": "88305f15b7",
-"head": "Naji Marshall rates -0.3, 153rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1ad7379585",
+"head": "Naji Marshall rates -0.4, 156th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.3,
+-0.4,
 false
 ],
 [
-153.0,
+156.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.3,
+-0.4,
 false
 ],
 [
@@ -13904,7 +14158,7 @@ false
 false
 ],
 [
--11.0,
+-12.0,
 true
 ]
 ]
@@ -14022,17 +14276,17 @@ true
 ]
 },
 "players-nic-claxton": {
-"day": "2026-12-27",
-"hash": "7cd5ff5c6e",
-"head": "Nic Claxton rates +0.3, 113th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "d73565f066",
+"head": "Nic Claxton rates 0.0, 123rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.3,
+0.0,
 false
 ],
 [
-113.0,
+123.0,
 false
 ],
 [
@@ -14040,7 +14294,7 @@ false
 false
 ],
 [
-0.3,
+0.0,
 false
 ],
 [
@@ -14048,16 +14302,22 @@ false
 false
 ],
 [
--14.0,
+-15.0,
 true
 ]
 ]
 },
 "players-nick-martinelli": {
-"day": "2026-12-22",
-"hash": "ff1afffe31",
-"head": "Nick Martinelli has played 9 games for the Clippers this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "c140e2aa93",
+"head": "Nick Martinelli has played 11 games for the Clippers this season",
+"layout": 2,
+"nums": [
+[
+11.0,
+false
+]
+]
 },
 "players-nick-richards": {
 "day": "2026-12-27",
@@ -14080,13 +14340,13 @@ true
 ]
 },
 "players-nickeil-alexander-walker": {
-"day": "2026-12-29",
-"hash": "cc01b1c421",
-"head": "Nickeil Alexander-Walker rates +0.9, 70th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1f515c9482",
+"head": "Nickeil Alexander-Walker rates +1.0, 70th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.9,
+1.0,
 false
 ],
 [
@@ -14094,15 +14354,15 @@ false
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-0.9,
+1.0,
 false
 ],
 [
-2.1,
+2.2,
 false
 ],
 [
@@ -14150,25 +14410,25 @@ true
 ]
 },
 "players-nikola-jovic": {
-"day": "2026-12-29",
-"hash": "ebdae5e7e6",
-"head": "Nikola Jovic rates -0.3, 156th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "8fe0106627",
+"head": "Nikola Jovic rates -0.2, 143rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.3,
+-0.2,
 false
 ],
 [
-156.0,
+143.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.3,
+-0.2,
 false
 ],
 [
@@ -14176,7 +14436,7 @@ false
 false
 ],
 [
--12.0,
+-11.0,
 true
 ]
 ]
@@ -14202,17 +14462,17 @@ true
 ]
 },
 "players-nikola-vucevic": {
-"day": "2026-12-28",
-"hash": "7d54388611",
-"head": "Nikola Vu\u010devi\u0107 rates -0.4, 158th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "e7492f13d5",
+"head": "Nikola Vu\u010devi\u0107 rates -0.5, 166th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.4,
+-0.5,
 false
 ],
 [
-158.0,
+166.0,
 false
 ],
 [
@@ -14220,7 +14480,7 @@ false
 false
 ],
 [
--0.4,
+-0.5,
 false
 ],
 [
@@ -14234,9 +14494,9 @@ true
 ]
 },
 "players-nique-clifford": {
-"day": "2026-12-29",
-"hash": "5ec1fc8ab8",
-"head": "Nique Clifford rates -2.7, 321st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "9f7226c9e7",
+"head": "Nique Clifford rates -2.7, 322nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -14244,11 +14504,11 @@ true
 false
 ],
 [
-321.0,
+322.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -14266,33 +14526,33 @@ true
 ]
 },
 "players-noa-essengue": {
-"day": "2026-12-29",
-"hash": "7d8a5baaa2",
-"head": "Noa Essengue rates -0.3, 151st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "0b2e1fba84",
+"head": "Noa Essengue rates -0.7, 196th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.3,
+-0.7,
 false
 ],
 [
-151.0,
+196.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.3,
+-0.7,
 false
 ],
 [
-0.5,
+0.4,
 false
 ],
 [
-34.0,
+28.0,
 true
 ]
 ]
@@ -14362,65 +14622,65 @@ true
 "layout": 2
 },
 "players-norman-powell": {
-"day": "2026-12-29",
-"hash": "24b327b1eb",
-"head": "Norman Powell rates -0.9, 220th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "bac478a9fa",
+"head": "Norman Powell rates -0.8, 214th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.9,
+-0.8,
 false
 ],
 [
-220.0,
+214.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.9,
+-0.8,
 false
 ],
 [
-0.6,
+0.7,
 false
 ],
 [
--3.0,
+-2.0,
 true
 ]
 ]
 },
 "players-obi-toppin": {
-"day": "2026-12-29",
-"hash": "c4e2ab2cd4",
-"head": "Obi Toppin rates -0.4, 161st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e81a290245",
+"head": "Obi Toppin rates -0.5, 175th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.4,
+-0.5,
 false
 ],
 [
-161.0,
+175.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.4,
+-0.5,
 false
 ],
 [
-0.8,
+0.7,
 false
 ],
 [
--8.0,
+-9.0,
 true
 ]
 ]
@@ -14454,17 +14714,17 @@ true
 ]
 },
 "players-olivier-maxence-prosper": {
-"day": "2026-12-27",
-"hash": "a18401ba59",
-"head": "Olivier-Maxence Prosper rates -1.1, 239th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "1f1b94f8b9",
+"head": "Olivier-Maxence Prosper rates -1.0, 227th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.1,
+-1.0,
 false
 ],
 [
-239.0,
+227.0,
 false
 ],
 [
@@ -14472,7 +14732,7 @@ false
 false
 ],
 [
--1.1,
+-1.0,
 false
 ],
 [
@@ -14480,35 +14740,35 @@ false
 false
 ],
 [
-7.5,
+8.5,
 true
 ]
 ]
 },
 "players-onyeka-okongwu": {
-"day": "2026-12-29",
-"hash": "09d1e638f6",
-"head": "Onyeka Okongwu rates +1.5, 39th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "791fdad030",
+"head": "Onyeka Okongwu rates +1.3, 54th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.5,
+1.3,
 false
 ],
 [
-39.0,
+54.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-1.5,
+1.3,
 false
 ],
 [
-2.5,
+2.3,
 false
 ],
 [
@@ -14516,7 +14776,7 @@ false
 false
 ],
 [
-48.0,
+43.0,
 true
 ]
 ]
@@ -14534,33 +14794,33 @@ false
 ]
 },
 "players-oso-ighodaro": {
-"day": "2026-12-29",
-"hash": "e5734adb9b",
-"head": "Oso Ighodaro rates -1.1, 239th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "cfaf06a028",
+"head": "Oso Ighodaro rates -1.2, 245th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.1,
+-1.2,
 false
 ],
 [
-239.0,
+245.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.1,
+-1.2,
 false
 ],
 [
-0.6,
+0.5,
 false
 ],
 [
-72.0,
+68.0,
 true
 ]
 ]
@@ -14598,9 +14858,9 @@ true
 ]
 },
 "players-p-j-washington": {
-"day": "2026-12-27",
-"hash": "be7406ee4f",
-"head": "P.J. Washington rates 0.0, 126th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "9559cc6fa2",
+"head": "P.J. Washington rates 0.0, 128th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -14608,7 +14868,7 @@ true
 false
 ],
 [
-126.0,
+128.0,
 false
 ],
 [
@@ -14624,20 +14884,22 @@ false
 false
 ],
 [
-1.0,
-false
-],
-[
--25.0,
+-26.0,
 true
 ]
 ]
 },
 "players-pacome-dadiet": {
-"day": "2026-12-22",
-"hash": "cc29c9019f",
-"head": "Pacome Dadiet has played 14 games for the Knicks this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "4d24136193",
+"head": "Pacome Dadiet has played 18 games for the Knicks this season",
+"layout": 2,
+"nums": [
+[
+18.0,
+false
+]
+]
 },
 "players-paolo-banchero": {
 "day": "2026-12-27",
@@ -14656,25 +14918,25 @@ true
 ]
 },
 "players-pascal-siakam": {
-"day": "2026-12-29",
-"hash": "5431755df0",
-"head": "Pascal Siakam rates +1.2, 56th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "0303230e15",
+"head": "Pascal Siakam rates +1.3, 53rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.2,
+1.3,
 false
 ],
 [
-56.0,
+53.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-1.2,
+1.3,
 false
 ],
 [
@@ -14682,11 +14944,11 @@ false
 false
 ],
 [
-28.0,
+27.0,
 false
 ],
 [
--35.0,
+-34.0,
 true
 ]
 ]
@@ -14698,15 +14960,21 @@ true
 "layout": 2
 },
 "players-pat-spencer": {
-"day": "2026-12-22",
-"hash": "81e4a1ca48",
-"head": "Pat Spencer has played 8 games for the Suns this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "1014695ab8",
+"head": "Pat Spencer has played 9 games for the Suns this season",
+"layout": 2,
+"nums": [
+[
+9.0,
+false
+]
+]
 },
 "players-patrick-williams": {
-"day": "2026-12-29",
-"hash": "ec2462dfae",
-"head": "Patrick Williams rates -1.0, 234th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "73b7d3a8da",
+"head": "Patrick Williams rates -1.0, 226th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -14714,11 +14982,11 @@ true
 false
 ],
 [
-234.0,
+226.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -14764,17 +15032,17 @@ true
 ]
 },
 "players-paul-reed": {
-"day": "2026-12-28",
-"hash": "f3c7e787c9",
-"head": "Paul Reed rates +1.4, 46th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "e12fdfef73",
+"head": "Paul Reed rates +1.7, 37th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.4,
+1.7,
 false
 ],
 [
-46.0,
+37.0,
 false
 ],
 [
@@ -14782,11 +15050,11 @@ false
 false
 ],
 [
-1.4,
+1.7,
 false
 ],
 [
-1.5,
+1.7,
 false
 ],
 [
@@ -14794,19 +15062,19 @@ false
 false
 ],
 [
-42.0,
+45.0,
 true
 ]
 ]
 },
 "players-payton-pritchard": {
-"day": "2026-12-29",
-"hash": "129bdc8e15",
-"head": "Payton Pritchard has a 16% chance at Sixth Man of the Year, 2nd in the race",
+"day": "2026-12-30",
+"hash": "b5e42802d7",
+"head": "Payton Pritchard has a 33% chance at Sixth Man of the Year, 2nd in the race",
 "layout": 2,
 "nums": [
 [
-16.0,
+33.0,
 false
 ],
 [
@@ -14814,47 +15082,7 @@ false
 false
 ],
 [
--0.7,
-false
-],
-[
-0.9,
-false
-],
-[
-16.0,
-false
-],
-[
-43.0,
-true
-]
-]
-},
-"players-pelle-larsson": {
-"day": "2026-12-29",
-"hash": "a54119ae19",
-"head": "Pelle Larsson rates -0.6, 181st of 336 rotation players",
-"layout": 2,
-"nums": [
-[
 -0.6,
-false
-],
-[
-181.0,
-false
-],
-[
-336.0,
-false
-],
-[
--0.6,
-false
-],
-[
-0.9,
 false
 ],
 [
@@ -14862,7 +15090,47 @@ false
 false
 ],
 [
-47.0,
+33.0,
+false
+],
+[
+44.0,
+true
+]
+]
+},
+"players-pelle-larsson": {
+"day": "2026-12-30",
+"hash": "0ea1bb4c35",
+"head": "Pelle Larsson rates -0.5, 174th of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+-0.5,
+false
+],
+[
+174.0,
+false
+],
+[
+335.0,
+false
+],
+[
+-0.5,
+false
+],
+[
+1.0,
+false
+],
+[
+1.0,
+false
+],
+[
+48.0,
 true
 ]
 ]
@@ -14938,25 +15206,25 @@ true
 "layout": 2
 },
 "players-precious-achiuwa": {
-"day": "2026-12-29",
-"hash": "b39327b66b",
-"head": "Precious Achiuwa rates -1.9, 291st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "6c117202f7",
+"head": "Precious Achiuwa rates -2.0, 296th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.9,
+-2.0,
 false
 ],
 [
-291.0,
+296.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.9,
+-2.0,
 false
 ],
 [
@@ -14976,25 +15244,25 @@ true
 "layout": 2
 },
 "players-quentin-grimes": {
-"day": "2026-12-29",
-"hash": "ccc39a9fc5",
-"head": "Quentin Grimes rates -1.4, 255th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "118a23af57",
+"head": "Quentin Grimes rates -1.3, 249th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.4,
+-1.3,
 false
 ],
 [
-255.0,
+249.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.4,
+-1.3,
 false
 ],
 [
@@ -15006,7 +15274,7 @@ false
 false
 ],
 [
--5.0,
+-4.0,
 true
 ]
 ]
@@ -15088,10 +15356,16 @@ false
 "layout": 2
 },
 "players-rayj-dennis": {
-"day": "2026-12-22",
-"hash": "8c8bf64ca1",
-"head": "RayJ Dennis has played 8 games for the Hawks this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "92514c80dc",
+"head": "RayJ Dennis has played 11 games for the Hawks this season",
+"layout": 2,
+"nums": [
+[
+11.0,
+false
+]
+]
 },
 "players-reece-beekman": {
 "day": "2026-12-15",
@@ -15100,9 +15374,9 @@ false
 "layout": 2
 },
 "players-reed-sheppard": {
-"day": "2026-12-29",
-"hash": "d2ee839451",
-"head": "Reed Sheppard rates +0.6, 94th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "c7ad345989",
+"head": "Reed Sheppard rates +0.6, 92nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -15110,11 +15384,11 @@ false
 false
 ],
 [
-94.0,
+92.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -15126,7 +15400,7 @@ false
 false
 ],
 [
-45.0,
+47.0,
 true
 ]
 ]
@@ -15138,33 +15412,33 @@ true
 "layout": 2
 },
 "players-rj-barrett": {
-"day": "2026-12-29",
-"hash": "abe5adbfbb",
-"head": "RJ Barrett rates -0.2, 145th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "8e3c776091",
+"head": "RJ Barrett rates +0.1, 121st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.2,
+0.1,
 false
 ],
 [
-145.0,
+121.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.2,
+0.1,
 false
 ],
 [
-1.1,
+1.3,
 false
 ],
 [
--6.0,
+-5.0,
 true
 ]
 ]
@@ -15326,17 +15600,17 @@ true
 ]
 },
 "players-rui-hachimura": {
-"day": "2026-12-28",
-"hash": "b2fd59e037",
-"head": "Rui Hachimura rates -1.4, 258th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "26c72dd659",
+"head": "Rui Hachimura rates -1.5, 262nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.4,
+-1.5,
 false
 ],
 [
-258.0,
+262.0,
 false
 ],
 [
@@ -15344,11 +15618,11 @@ false
 false
 ],
 [
--1.4,
+-1.5,
 false
 ],
 [
-0.5,
+0.4,
 false
 ],
 [
@@ -15426,9 +15700,9 @@ true
 ]
 },
 "players-ryan-kalkbrenner": {
-"day": "2026-12-29",
-"hash": "94d84789b2",
-"head": "Ryan Kalkbrenner rates +0.4, 102nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "37d4f8aaf5",
+"head": "Ryan Kalkbrenner rates +0.4, 103rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -15436,11 +15710,11 @@ true
 false
 ],
 [
-102.0,
+103.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -15518,9 +15792,9 @@ true
 ]
 },
 "players-saddiq-bey": {
-"day": "2026-12-29",
-"hash": "ed974786db",
-"head": "Saddiq Bey rates -0.1, 131st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "8c7162453a",
+"head": "Saddiq Bey rates -0.1, 130th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -15528,11 +15802,11 @@ true
 false
 ],
 [
-131.0,
+130.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -15544,7 +15818,7 @@ false
 false
 ],
 [
-25.0,
+24.0,
 true
 ]
 ]
@@ -15582,9 +15856,9 @@ true
 ]
 },
 "players-sam-merrill": {
-"day": "2026-12-29",
-"hash": "d0900cd298",
-"head": "Sam Merrill rates +0.7, 81st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "57c30115b9",
+"head": "Sam Merrill rates +0.7, 82nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -15592,11 +15866,11 @@ true
 false
 ],
 [
-81.0,
+82.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -15614,9 +15888,9 @@ true
 ]
 },
 "players-sandro-mamukelashvili": {
-"day": "2026-12-29",
-"hash": "d7511c4044",
-"head": "Sandro Mamukelashvili rates -0.7, 205th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "7f99e47211",
+"head": "Sandro Mamukelashvili rates -0.7, 202nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -15624,11 +15898,11 @@ true
 false
 ],
 [
-205.0,
+202.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -15646,33 +15920,33 @@ true
 ]
 },
 "players-santi-aldama": {
-"day": "2026-12-29",
-"hash": "aee1eb20b8",
-"head": "Santi Aldama rates +0.4, 103rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "897d643c15",
+"head": "Santi Aldama rates +0.6, 94th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.4,
+0.6,
 false
 ],
 [
-103.0,
+94.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
-0.4,
+0.6,
 false
 ],
 [
-0.7,
+0.8,
 false
 ],
 [
-6.0,
+8.0,
 true
 ]
 ]
@@ -15758,10 +16032,16 @@ true
 ]
 },
 "players-sergio-de-larrea": {
-"day": "2026-12-23",
-"hash": "33876be4ec",
-"head": "Sergio de Larrea has played 5 games for the Mavericks this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "817d25f945",
+"head": "Sergio de Larrea has played 7 games for the Mavericks this season",
+"layout": 2,
+"nums": [
+[
+7.0,
+false
+]
+]
 },
 "players-shaedon-sharpe": {
 "day": "2026-12-27",
@@ -15864,25 +16144,25 @@ true
 ]
 },
 "players-sion-james": {
-"day": "2026-12-29",
-"hash": "4dd7a3efea",
-"head": "Sion James rates -1.3, 253rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "4509d62a49",
+"head": "Sion James rates -1.4, 255th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.3,
+-1.4,
 false
 ],
 [
-253.0,
+255.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.3,
+-1.4,
 false
 ],
 [
@@ -15890,7 +16170,7 @@ false
 false
 ],
 [
-39.0,
+38.0,
 true
 ]
 ]
@@ -15992,9 +16272,9 @@ true
 ]
 },
 "players-svi-mykhailiuk": {
-"day": "2026-12-29",
-"hash": "20ceee1332",
-"head": "Svi Mykhailiuk rates -2.1, 304th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "96d51161b5",
+"head": "Svi Mykhailiuk rates -2.1, 303rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16002,11 +16282,11 @@ true
 false
 ],
 [
-304.0,
+303.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -16018,7 +16298,7 @@ false
 false
 ],
 [
-0.6,
+0.5,
 true
 ]
 ]
@@ -16068,17 +16348,17 @@ true
 "layout": 2
 },
 "players-tari-eason": {
-"day": "2026-12-27",
-"hash": "d57b121c0a",
-"head": "Tari Eason rates +1.3, 55th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "a0463d59aa",
+"head": "Tari Eason rates +1.2, 58th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.3,
+1.2,
 false
 ],
 [
-55.0,
+58.0,
 false
 ],
 [
@@ -16086,28 +16366,34 @@ false
 false
 ],
 [
-1.3,
+1.2,
 false
 ],
 [
-1.8,
+1.7,
 false
 ],
 [
-4.0,
+3.0,
 false
 ],
 [
-79.0,
+75.0,
 true
 ]
 ]
 },
 "players-tarris-reed-jr": {
-"day": "2026-12-22",
-"hash": "0a9ba53a9d",
-"head": "Tarris Reed Jr. has played 20 games for the Spurs this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "e3b0ed90d2",
+"head": "Tarris Reed Jr. has played 22 games for the Spurs this season",
+"layout": 2,
+"nums": [
+[
+22.0,
+false
+]
+]
 },
 "players-taurean-prince": {
 "day": "2026-12-20",
@@ -16116,9 +16402,9 @@ true
 "layout": 2
 },
 "players-taylor-hendricks": {
-"day": "2026-12-29",
-"hash": "1f5b0933ef",
-"head": "Taylor Hendricks rates -0.2, 143rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "9dceccbe80",
+"head": "Taylor Hendricks rates -0.2, 139th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16126,11 +16412,11 @@ true
 false
 ],
 [
-143.0,
+139.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -16138,7 +16424,7 @@ false
 false
 ],
 [
-0.7,
+0.8,
 false
 ],
 [
@@ -16204,17 +16490,17 @@ true
 ]
 },
 "players-thomas-bryant": {
-"day": "2026-12-28",
-"hash": "1f82711280",
-"head": "Thomas Bryant rates +0.3, 111th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "3cb98d533a",
+"head": "Thomas Bryant rates +0.4, 107th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.3,
+0.4,
 false
 ],
 [
-111.0,
+107.0,
 false
 ],
 [
@@ -16222,7 +16508,7 @@ false
 false
 ],
 [
-0.3,
+0.4,
 false
 ],
 [
@@ -16230,31 +16516,31 @@ false
 false
 ],
 [
-11.0,
+12.0,
 true
 ]
 ]
 },
 "players-tidjane-salaun": {
-"day": "2026-12-29",
-"hash": "9cb143cea8",
-"head": "Tidjane Salaun rates -0.4, 157th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "ef050ce61e",
+"head": "Tidjane Salaun rates -0.3, 151st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.4,
+-0.3,
 false
 ],
 [
-157.0,
+151.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.4,
+-0.3,
 false
 ],
 [
@@ -16262,39 +16548,39 @@ false
 false
 ],
 [
-5.8,
+6.8,
 true
 ]
 ]
 },
 "players-tim-hardaway-jr": {
-"day": "2026-12-29",
-"hash": "c2328feb79",
-"head": "Tim Hardaway Jr. rates -1.6, 265th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "dfc636123f",
+"head": "Tim Hardaway Jr. rates -1.5, 259th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.6,
+-1.5,
 false
 ],
 [
-265.0,
+259.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--1.6,
+-1.5,
 false
 ],
 [
-0.1,
+0.2,
 false
 ],
 [
-2.7,
+2.9,
 true
 ]
 ]
@@ -16332,9 +16618,9 @@ true
 ]
 },
 "players-tolu-smith": {
-"day": "2026-12-28",
-"hash": "6b1854265a",
-"head": "Tolu Smith rates -0.4, 157th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "922076005e",
+"head": "Tolu Smith rates -0.4, 162nd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16342,7 +16628,7 @@ true
 false
 ],
 [
-157.0,
+162.0,
 false
 ],
 [
@@ -16358,7 +16644,7 @@ false
 false
 ],
 [
-6.2,
+6.4,
 true
 ]
 ]
@@ -16404,8 +16690,8 @@ true
 ]
 },
 "players-trae-young": {
-"day": "2026-12-29",
-"hash": "6ac7b916da",
+"day": "2026-12-30",
+"hash": "0074ffa881",
 "head": "Trae Young has the 7th costliest contract in the league for what he gives",
 "layout": 2,
 "nums": [
@@ -16422,11 +16708,7 @@ false
 false
 ],
 [
-1.0,
-false
-],
-[
--92.0,
+-94.0,
 true
 ]
 ]
@@ -16490,25 +16772,21 @@ true
 ]
 },
 "players-tre-jones": {
-"day": "2026-12-27",
-"hash": "83961928eb",
-"head": "Tre Jones rates +1.9, 29th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "a7118edacf",
+"head": "Tre Jones rates +1.8, 33rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-1.9,
+1.8,
 false
 ],
 [
-29.0,
+33.0,
 false
 ],
 [
 335.0,
-false
-],
-[
-1.9,
 false
 ],
 [
@@ -16516,61 +16794,47 @@ false
 false
 ],
 [
-56.0,
+1.9,
+false
+],
+[
+55.0,
 true
 ]
 ]
 },
 "players-tre-mann": {
-"day": "2026-12-20",
-"hash": "96f7498bd6",
+"day": "2026-12-30",
+"hash": "ccbe00ef22",
 "head": "Tre Mann is under contract with the Wizards through 2026-27",
-"layout": 2
-},
-"players-trendon-watford": {
-"day": "2026-12-29",
-"hash": "a4f3b0879c",
-"head": "Trendon Watford rates -1.8, 282nd of 336 rotation players",
 "layout": 2,
 "nums": [
 [
--1.8,
+2026.0,
 false
 ],
 [
-282.0,
+-27.0,
 false
 ],
 [
-336.0,
-false
-],
-[
--1.8,
-false
-],
-[
-0.1,
-false
-],
-[
-0.9,
+-5.7,
 true
 ]
 ]
 },
-"players-trevon-brazile": {
-"day": "2026-12-27",
-"hash": "71d9de5ef9",
-"head": "Trevon Brazile rates -1.8, 276th of 335 rotation players",
+"players-trendon-watford": {
+"day": "2026-12-30",
+"hash": "e12bd6d239",
+"head": "Trendon Watford rates -2.0, 291st of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--1.8,
+-2.0,
 false
 ],
 [
-276.0,
+291.0,
 false
 ],
 [
@@ -16578,7 +16842,39 @@ false
 false
 ],
 [
--1.8,
+-2.0,
+false
+],
+[
+0.1,
+false
+],
+[
+0.6,
+true
+]
+]
+},
+"players-trevon-brazile": {
+"day": "2026-12-30",
+"hash": "188b30f435",
+"head": "Trevon Brazile rates -1.7, 278th of 335 rotation players",
+"layout": 2,
+"nums": [
+[
+-1.7,
+false
+],
+[
+278.0,
+false
+],
+[
+335.0,
+false
+],
+[
+-1.7,
 false
 ],
 [
@@ -16586,7 +16882,7 @@ false
 false
 ],
 [
-11.0,
+9.0,
 false
 ],
 [
@@ -16596,9 +16892,9 @@ true
 ]
 },
 "players-trey-lyles": {
-"day": "2026-12-29",
-"hash": "5d171258d3",
-"head": "Trey Lyles rates -0.2, 146th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "22981b1be4",
+"head": "Trey Lyles rates -0.2, 146th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16610,7 +16906,7 @@ false
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -16628,17 +16924,17 @@ true
 ]
 },
 "players-trey-murphy-iii": {
-"day": "2026-12-27",
-"hash": "ec1061ab16",
-"head": "Trey Murphy III rates +0.3, 108th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "fdade7a3b5",
+"head": "Trey Murphy III rates +0.1, 118th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
-0.3,
+0.1,
 false
 ],
 [
-108.0,
+118.0,
 false
 ],
 [
@@ -16646,7 +16942,7 @@ false
 false
 ],
 [
-0.3,
+0.1,
 false
 ],
 [
@@ -16654,15 +16950,15 @@ false
 false
 ],
 [
-1.0,
+-2.0,
 true
 ]
 ]
 },
 "players-tristan-da-silva": {
-"day": "2026-12-29",
-"hash": "1f66631fd9",
-"head": "Tristan da Silva rates -1.0, 237th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e4026e7363",
+"head": "Tristan da Silva rates -1.0, 230th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16670,11 +16966,11 @@ true
 false
 ],
 [
-237.0,
+230.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -16702,10 +16998,24 @@ true
 "layout": 2
 },
 "players-tristan-vukcevic": {
-"day": "2026-12-22",
-"hash": "eaa98f79a5",
+"day": "2026-12-30",
+"hash": "84ffd902be",
 "head": "Tristan Vukcevic is under contract with the Wizards through 2027-28",
-"layout": 2
+"layout": 2,
+"nums": [
+[
+2027.0,
+false
+],
+[
+-28.0,
+false
+],
+[
+2.7,
+true
+]
+]
 },
 "players-ty-jerome": {
 "day": "2026-12-29",
@@ -16752,9 +17062,9 @@ false
 ]
 },
 "players-tyler-herro": {
-"day": "2026-12-29",
-"hash": "2d7ae46dbd",
-"head": "Tyler Herro rates -1.5, 263rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "1cf53704cf",
+"head": "Tyler Herro rates -1.5, 264th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16762,11 +17072,11 @@ false
 false
 ],
 [
-263.0,
+264.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -16784,9 +17094,9 @@ true
 ]
 },
 "players-tyler-kolek": {
-"day": "2026-12-27",
-"hash": "c3b1ee47ea",
-"head": "Tyler Kolek rates +0.8, 77th of 335 rotation players",
+"day": "2026-12-30",
+"hash": "6f18e156ef",
+"head": "Tyler Kolek rates +0.8, 75th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16794,7 +17104,7 @@ true
 false
 ],
 [
-77.0,
+75.0,
 false
 ],
 [
@@ -16822,10 +17132,16 @@ true
 "layout": 2
 },
 "players-tyreke-key": {
-"day": "2026-12-23",
-"hash": "23bd31536d",
-"head": "Tyreke Key has played 1 game for the Raptors this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "bdb408dbef",
+"head": "Tyreke Key has played 2 games for the Raptors this season",
+"layout": 2,
+"nums": [
+[
+2.0,
+false
+]
+]
 },
 "players-tyrese-haliburton": {
 "day": "2026-12-20",
@@ -16834,37 +17150,37 @@ true
 "layout": 2
 },
 "players-tyrese-maxey": {
-"day": "2026-12-28",
-"hash": "86dc1f52fc",
-"head": "Tyrese Maxey is on track for All-NBA (60%)",
+"day": "2026-12-30",
+"hash": "74a88b67a9",
+"head": "Tyrese Maxey is on track for All-NBA (68%)",
 "layout": 2,
 "nums": [
 [
-60.0,
+68.0,
 false
 ],
 [
-1.6,
+1.9,
 false
 ],
 [
-2.8,
+3.1,
 false
 ],
 [
-80.0,
+82.0,
 false
 ],
 [
-41.0,
+49.0,
 true
 ]
 ]
 },
 "players-tyrese-proctor": {
-"day": "2026-12-29",
-"hash": "b959358aa0",
-"head": "Tyrese Proctor rates -2.1, 302nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "ad709b7b91",
+"head": "Tyrese Proctor rates -2.1, 304th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -16872,11 +17188,11 @@ true
 false
 ],
 [
-302.0,
+304.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -16948,10 +17264,24 @@ true
 ]
 },
 "players-vit-krejci": {
-"day": "2026-12-23",
-"hash": "d8338eb469",
+"day": "2026-12-30",
+"hash": "3547d2a105",
 "head": "Vit Krejci is under contract with the Trail Blazers through 2027-28",
-"layout": 2
+"layout": 2,
+"nums": [
+[
+2027.0,
+false
+],
+[
+-28.0,
+false
+],
+[
+3.9,
+true
+]
+]
 },
 "players-vj-edgecombe": {
 "day": "2026-12-27",
@@ -17018,37 +17348,37 @@ true
 ]
 },
 "players-walter-clayton-jr": {
-"day": "2026-12-29",
-"hash": "1b1707f963",
-"head": "Walter Clayton Jr. rates -0.9, 223rd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "e7f9bfcc5e",
+"head": "Walter Clayton Jr. rates -1.0, 233rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.9,
+-1.0,
 false
 ],
 [
-223.0,
+233.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.9,
+-1.0,
 false
 ],
 [
-0.5,
+0.4,
 false
 ]
 ]
 },
 "players-wendell-carter-jr": {
-"day": "2026-12-29",
-"hash": "a1cb9d779c",
-"head": "Wendell Carter Jr. rates +0.6, 91st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "59fe4ed8c7",
+"head": "Wendell Carter Jr. rates +0.6, 89th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -17056,11 +17386,11 @@ false
 false
 ],
 [
-91.0,
+89.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -17072,7 +17402,7 @@ false
 false
 ],
 [
-4.0,
+3.0,
 false
 ],
 [
@@ -17146,10 +17476,16 @@ true
 ]
 },
 "players-yang-hansen": {
-"day": "2026-12-22",
-"hash": "d3ad1e8a3c",
-"head": "Yang Hansen has played 12 games for the Trail Blazers this season",
-"layout": 2
+"day": "2026-12-30",
+"hash": "769478fa0d",
+"head": "Yang Hansen has played 14 games for the Trail Blazers this season",
+"layout": 2,
+"nums": [
+[
+14.0,
+false
+]
+]
 },
 "players-yanic-konan-niederhauser": {
 "day": "2026-12-29",
@@ -17172,13 +17508,13 @@ true
 ]
 },
 "players-yaxel-lendeborg": {
-"day": "2026-12-29",
-"hash": "f8465b5eae",
-"head": "Yaxel Lendeborg has a 30% chance at Rookie of the Year, 2nd in the race",
+"day": "2026-12-30",
+"hash": "a873cd7bb2",
+"head": "Yaxel Lendeborg has a 35% chance at Rookie of the Year, 2nd in the race",
 "layout": 2,
 "nums": [
 [
-30.0,
+35.0,
 false
 ],
 [
@@ -17186,11 +17522,11 @@ false
 false
 ],
 [
--0.6,
+-0.4,
 false
 ],
 [
-1.2,
+1.4,
 false
 ],
 [
@@ -17198,7 +17534,7 @@ false
 false
 ],
 [
-88.0,
+100.0,
 true
 ]
 ]
@@ -17236,65 +17572,65 @@ true
 ]
 },
 "players-zaccharie-risacher": {
-"day": "2026-12-29",
-"hash": "aa0c05d345",
-"head": "Zaccharie Risacher rates -0.2, 142nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "9d8dd23d6d",
+"head": "Zaccharie Risacher rates -0.4, 153rd of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.2,
+-0.4,
 false
 ],
 [
-142.0,
+153.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.2,
+-0.4,
 false
 ],
 [
-1.1,
+1.0,
 false
 ],
 [
-29.0,
+26.0,
 true
 ]
 ]
 },
 "players-zach-collins": {
-"day": "2026-12-29",
-"hash": "59c45228b3",
-"head": "Zach Collins rates -0.5, 167th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "f46e62e4a3",
+"head": "Zach Collins rates -1.0, 229th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.5,
+-1.0,
 false
 ],
 [
-167.0,
+229.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.5,
+-1.0,
 false
 ],
 [
-0.3,
+0.2,
 false
 ],
 [
--3.0,
+-5.0,
 true
 ]
 ]
@@ -17332,29 +17668,29 @@ true
 ]
 },
 "players-zach-lavine": {
-"day": "2026-12-29",
-"hash": "68acc0edcf",
-"head": "Zach LaVine rates -0.8, 217th of 336 rotation players",
+"day": "2026-12-30",
+"hash": "20b2efffa4",
+"head": "Zach LaVine rates -1.0, 225th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
--0.8,
+-1.0,
 false
 ],
 [
-217.0,
+225.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
--0.8,
+-1.0,
 false
 ],
 [
-0.8,
+0.7,
 false
 ],
 [
@@ -17376,9 +17712,9 @@ true
 "layout": 2
 },
 "players-ziaire-williams": {
-"day": "2026-12-29",
-"hash": "f144a9578e",
-"head": "Ziaire Williams rates -1.7, 272nd of 336 rotation players",
+"day": "2026-12-30",
+"hash": "74338ca255",
+"head": "Ziaire Williams rates -1.7, 276th of 335 rotation players",
 "layout": 2,
 "nums": [
 [
@@ -17386,11 +17722,11 @@ true
 false
 ],
 [
-272.0,
+276.0,
 false
 ],
 [
-336.0,
+335.0,
 false
 ],
 [
@@ -17402,55 +17738,51 @@ false
 false
 ],
 [
-4.2,
+4.0,
 true
 ]
 ]
 },
 "players-zion-williamson": {
-"day": "2026-12-27",
-"hash": "389702e350",
-"head": "Zion Williamson is the Clutch Player of the Year favorite at 14%",
+"day": "2026-12-30",
+"hash": "cf8521c544",
+"head": "Zion Williamson is the Clutch Player of the Year favorite at 12%",
 "layout": 2,
 "nums": [
 [
-14.0,
+12.0,
 false
 ],
 [
-1.5,
+0.9,
 false
 ],
 [
-2.4,
+2.2,
 false
 ],
 [
-14.0,
+12.0,
 false
 ],
 [
--19.0,
+-26.0,
 true
 ]
 ]
 },
 "players-zuby-ejiofor": {
-"day": "2026-12-29",
-"hash": "a6dd7af012",
-"head": "Zuby Ejiofor rates +0.9, 71st of 336 rotation players",
+"day": "2026-12-30",
+"hash": "17b76835f0",
+"head": "Zuby Ejiofor has the 25th most valuable contract in the league",
 "layout": 2,
 "nums": [
 [
-0.9,
+25.0,
 false
 ],
 [
-71.0,
-false
-],
-[
-336.0,
+1.0,
 false
 ],
 [
@@ -17458,15 +17790,11 @@ false
 false
 ],
 [
-0.9,
+28.0,
 false
 ],
 [
-27.0,
-false
-],
-[
-96.0,
+101.0,
 true
 ]
 ]
@@ -17500,8 +17828,8 @@ false
 ]
 },
 "raptors": {
-"day": "2026-12-29",
-"hash": "766d9ec3b9",
+"day": "2026-12-30",
+"hash": "503a34c5fd",
 "head": "The Raptors are projected 40\u201342",
 "layout": 2,
 "nums": [
@@ -17514,7 +17842,7 @@ false
 false
 ],
 [
-13.0,
+14.0,
 false
 ],
 [
@@ -17530,27 +17858,27 @@ false
 false
 ],
 [
-53.0,
+59.0,
 false
 ],
 [
-1.0,
+2.0,
 false
 ]
 ]
 },
 "rockets": {
-"day": "2026-12-29",
-"hash": "d661184cad",
-"head": "The Rockets are projected 54\u201328",
+"day": "2026-12-30",
+"hash": "76a00d4790",
+"head": "The Rockets are projected 53\u201329",
 "layout": 2,
 "nums": [
 [
-54.0,
+53.0,
 false
 ],
 [
-28.0,
+29.0,
 false
 ],
 [
@@ -17558,23 +17886,23 @@ false
 false
 ],
 [
-10.0,
+11.0,
 false
 ],
 [
-54.0,
+53.0,
 false
 ],
 [
-28.0,
+29.0,
 false
 ],
 [
-97.0,
+96.0,
 false
 ],
 [
-6.0,
+5.0,
 false
 ]
 ]
@@ -17616,25 +17944,25 @@ false
 ]
 },
 "share-hot-cold": {
-"day": "2026-12-29",
-"hash": "238c50ac01",
-"head": "Who's hot, who's not: Cooper Flagg is scoring 10.1 more a game",
+"day": "2026-12-30",
+"hash": "85b85ec8b5",
+"head": "Who's hot, who's not: Cooper Flagg is scoring 9.8 more a game",
 "layout": 2,
 "nums": [
 [
-10.1,
+9.8,
 false
 ],
 [
-10.1,
+9.8,
 false
 ],
 [
-9.2,
+8.4,
 false
 ],
 [
--5.8,
+-6.2,
 false
 ]
 ]
@@ -17660,10 +17988,11 @@ false
 ]
 },
 "shots": {
-"day": "2026-12-21",
-"hash": "0ef871dae3",
-"head": "The Trail Blazers take the most threes",
-"layout": 2
+"day": "2026-12-30",
+"hash": "d9697ce9ae",
+"head": "The Celtics take the most threes",
+"layout": 2,
+"nums": []
 },
 "skills": {
 "day": "2026-12-17",
@@ -17672,8 +18001,8 @@ false
 "layout": 2
 },
 "skills-catch-and-shoot": {
-"day": "2026-12-29",
-"hash": "f6d2947fb4",
+"day": "2026-12-30",
+"hash": "390dc91358",
 "head": "Curry adds the most points on catch-and-shoot threes this season",
 "layout": 2,
 "nums": [
@@ -17682,11 +18011,11 @@ false
 false
 ],
 [
-0.83,
+0.73,
 false
 ],
 [
-0.58,
+0.57,
 false
 ]
 ]
@@ -17712,8 +18041,8 @@ false
 ]
 },
 "skills-defensive-playmaking": {
-"day": "2026-12-29",
-"hash": "7b307de9df",
+"day": "2026-12-30",
+"hash": "bedd7977c6",
 "head": "Daniels takes the ball away the most this season",
 "layout": 2,
 "nums": [
@@ -17722,43 +18051,43 @@ false
 false
 ],
 [
-0.78,
+0.79,
 false
 ],
 [
-0.56,
+0.55,
 false
 ]
 ]
 },
 "skills-drives": {
-"day": "2026-12-29",
-"hash": "bc3eb91043",
+"day": "2026-12-30",
+"hash": "4cca09bbb9",
 "head": "Mitchell adds the most points on drives this season",
 "layout": 2,
 "nums": [
 [
-1.64,
+1.65,
 false
 ],
 [
-1.58,
+1.59,
 false
 ],
 [
-1.58,
+1.54,
 false
 ]
 ]
 },
 "skills-finishing": {
-"day": "2026-12-29",
-"hash": "12f1877a25",
+"day": "2026-12-30",
+"hash": "533c7b81dc",
 "head": "Antetokounmpo adds the most points finishing at the rim this season",
 "layout": 2,
 "nums": [
 [
-0.82,
+0.83,
 false
 ],
 [
@@ -17766,7 +18095,7 @@ false
 false
 ],
 [
-0.73,
+0.74,
 false
 ]
 ]
@@ -17792,41 +18121,41 @@ false
 ]
 },
 "skills-isolation": {
-"day": "2026-12-29",
-"hash": "72938582e2",
+"day": "2026-12-30",
+"hash": "377674f628",
 "head": "Harden adds the most points in isolation this season",
 "layout": 2,
 "nums": [
 [
-1.17,
+1.16,
 false
 ],
 [
-0.96,
+0.94,
 false
 ],
 [
-0.67,
+0.53,
 false
 ]
 ]
 },
 "skills-mid-range": {
-"day": "2026-12-29",
-"hash": "e91b17d9a9",
+"day": "2026-12-30",
+"hash": "fd25779058",
 "head": "Booker adds the most from mid-range this season",
 "layout": 2,
 "nums": [
-[
-0.58,
-false
-],
 [
 0.51,
 false
 ],
 [
 0.5,
+false
+],
+[
+0.49,
 false
 ]
 ]
@@ -17852,13 +18181,13 @@ false
 ]
 },
 "skills-pick-and-roll": {
-"day": "2026-12-29",
-"hash": "a1d15c2f21",
+"day": "2026-12-30",
+"hash": "8d80c0c3f6",
 "head": "Jerome adds the most points as a pick-and-roll ball handler this season",
 "layout": 2,
 "nums": [
 [
-1.27,
+1.26,
 false
 ],
 [
@@ -17866,19 +18195,19 @@ false
 false
 ],
 [
-1.22,
+1.11,
 false
 ]
 ]
 },
 "skills-post-ups": {
-"day": "2026-12-29",
-"hash": "37f7fef590",
+"day": "2026-12-30",
+"hash": "dea1218daf",
 "head": "Adebayo adds the most points in the post this season",
 "layout": 2,
 "nums": [
 [
-0.58,
+0.56,
 false
 ],
 [
@@ -17892,73 +18221,73 @@ false
 ]
 },
 "skills-pull-up": {
-"day": "2026-12-29",
-"hash": "5a0978d84c",
-"head": "Booker adds the most points on pull-up jumpers this season",
+"day": "2026-12-30",
+"hash": "c41526437e",
+"head": "Murray adds the most points on pull-up jumpers this season",
 "layout": 2,
 "nums": [
 [
-1.01,
+0.99,
 false
 ],
 [
-1.0,
+0.92,
 false
 ],
 [
-0.88,
+0.84,
 false
 ]
 ]
 },
 "skills-rim-protection": {
-"day": "2026-12-29",
-"hash": "77de30a144",
+"day": "2026-12-30",
+"hash": "b5b1cfb8f9",
 "head": "Wembanyama saves the most points per shot at the rim this season",
 "layout": 2,
 "nums": [
 [
-0.27,
+0.26,
+false
+],
+[
+0.25,
 false
 ],
 [
 0.24,
 false
-],
-[
-0.23,
-false
 ]
 ]
 },
 "skills-roll-man": {
-"day": "2026-12-29",
-"hash": "e1a1d1171f",
+"day": "2026-12-30",
+"hash": "e51bb7e54b",
 "head": "Wembanyama adds the most points as a pick-and-roll screener this season",
 "layout": 2,
 "nums": [
 [
-0.72,
+0.67,
 false
 ],
 [
-0.46,
+0.48,
 false
 ],
 [
-0.42,
+0.48,
 false
 ]
 ]
 },
 "skills-shot-making": {
-"day": "2026-12-29",
-"hash": "6224044216",
+"day": "2026-12-30",
+"hash": "a162494c97",
 "head": "Don\u010di\u0107 scores the most above expected on his shots this season",
 "layout": 2,
 "nums": [
 [
-3.65,
+3.62,
 false
 ],
 [
@@ -17972,21 +18301,21 @@ false
 ]
 },
 "skills-transition": {
-"day": "2026-12-29",
-"hash": "fc9cca43ac",
+"day": "2026-12-30",
+"hash": "554fce578a",
 "head": "Gilgeous-Alexander adds the most points in transition this season",
 "layout": 2,
 "nums": [
 [
-0.66,
+0.64,
 false
 ],
 [
-0.62,
+0.61,
 false
 ],
 [
-0.62,
+0.54,
 false
 ]
 ]
@@ -18044,17 +18373,21 @@ false
 "layout": 2
 },
 "suns": {
-"day": "2026-12-29",
-"hash": "ebc784e09c",
-"head": "The Suns are projected 40\u201342",
+"day": "2026-12-30",
+"hash": "beda8e719a",
+"head": "The Suns are projected 41\u201341",
 "layout": 2,
 "nums": [
 [
-40.0,
+41.0,
 false
 ],
 [
-42.0,
+41.0,
+false
+],
+[
+17.0,
 false
 ],
 [
@@ -18062,19 +18395,15 @@ false
 false
 ],
 [
-16.0,
+41.0,
 false
 ],
 [
-40.0,
+41.0,
 false
 ],
 [
-42.0,
-false
-],
-[
-21.0,
+23.0,
 false
 ],
 [
@@ -18090,8 +18419,8 @@ false
 "layout": 2
 },
 "thunder": {
-"day": "2026-12-29",
-"hash": "918471bec6",
+"day": "2026-12-30",
+"hash": "b6c92e1647",
 "head": "The Thunder are projected 48\u201334",
 "layout": 2,
 "nums": [
@@ -18120,7 +18449,7 @@ false
 false
 ],
 [
-82.0,
+81.0,
 false
 ],
 [
@@ -18176,8 +18505,8 @@ false
 "layout": 2
 },
 "trail-blazers": {
-"day": "2026-12-29",
-"hash": "94a10c97e1",
+"day": "2026-12-30",
+"hash": "8ffcc2c4af",
 "head": "The Trail Blazers are projected 46\u201336",
 "layout": 2,
 "nums": [
@@ -18206,7 +18535,7 @@ false
 false
 ],
 [
-63.0,
+61.0,
 false
 ],
 [
@@ -18216,8 +18545,8 @@ false
 ]
 },
 "warriors": {
-"day": "2026-12-29",
-"hash": "dd733b6e84",
+"day": "2026-12-30",
+"hash": "cb1c9c106f",
 "head": "The Warriors are projected 44\u201338",
 "layout": 2,
 "nums": [
@@ -18230,7 +18559,7 @@ false
 false
 ],
 [
-16.0,
+17.0,
 false
 ],
 [
@@ -18246,18 +18575,18 @@ false
 false
 ],
 [
-51.0,
+56.0,
 false
 ],
 [
-1.0,
+2.0,
 false
 ]
 ]
 },
 "wizards": {
-"day": "2026-12-28",
-"hash": "51e7afbbd7",
+"day": "2026-12-30",
+"hash": "1490c34e75",
 "head": "The Wizards are projected 28\u201354",
 "layout": 2,
 "nums": [
@@ -18274,7 +18603,7 @@ false
 false
 ],
 [
-21.0,
+22.0,
 false
 ],
 [
