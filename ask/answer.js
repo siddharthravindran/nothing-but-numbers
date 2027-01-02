@@ -32,6 +32,28 @@
   }
   // how many players the ratings rank: ranks are set over everyone rated, and the file keeps fewer rows (Dec 25: "335th of 330")
   function poolN(all) { var m = all.length; all.forEach(function (r) { if (+r.RANK > m) m = +r.RANK; }); return m; }
+  // build 3 (Jan 2, Muse): the top answers for best player, MVP and best contract get one "Why" sentence from our own
+  // numbers and one honest "Caveat" line, after the verdict
+  async function whyPlayer(name, noWins) {      // noWins: MVP answers, whose "wins added" is the awards measure, not this one      // "Why: he adds 8.9 points per 100 possessions over an average player (3rd on offense, 1st on defense), and 7.5 wins so far, 1st."
+    try {
+      var AP = await get("f/players.json"), P = AP.filter(function (x) { return fold(x.Player) === fold(name); })[0];
+      if (!P || P.RATING == null) return "";
+      var ork = function (k) { return 1 + AP.filter(function (x) { return x[k] > P[k]; }).length; };
+      return " <b>Why:</b> he adds " + P.RATING.toFixed(1) + " points per 100 possessions over an average player (" + ordinal(ork("O_RATING")) + " on offense, "
+        + ordinal(ork("D_RATING")) + " on defense)" + (noWins ? ", " + ordinal(1 + AP.filter(function (x) { return x.RATING > P.RATING; }).length) + " in the league per possession." : ", and " + P.WINS.toFixed(1) + " wins so far" + (P.WINS_RANK ? ", " + ordinal(+P.WINS_RANK) + " in the league" : "") + ".");
+    } catch (e) { return ""; }
+  }
+  async function games65(name) {        // the 65-game rule for MVP (and All-NBA): games left he can miss
+    try {
+      var P = (await get("f/players.json")).filter(function (x) { return fold(x.Player) === fold(name); })[0];
+      var st = P && (await get("f/standings.json")).filter(function (x) { return x.TEAM === P.TEAM; })[0];
+      if (!P || !st || P.GP == null) return "";
+      var tg = st.W + st.L, missed = tg - P.GP, room = 82 - 65 - missed, tn = esc(TEAMS[P.TEAM] || P.TEAM);
+      return room < 0 ? " He’s missed " + missed + " of the " + tn + "’ " + tg + " games, more than the 17 the 65-game rule allows, so he can’t qualify."
+        : " He’s played " + P.GP + " of the " + tn + "’ " + tg + " games; the 65-game rule lets him miss about " + room + " more.";
+    } catch (e) { return ""; }
+  }
+  function caveat(t) { return '<p class="ask-sub"><b>Caveat:</b> ' + t + "</p>"; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function day(iso) { if (!iso) return ""; var p = iso.split("-"); return MONTHS[+p[1] - 1] + " " + (+p[2]); }
   var BLANK = { chart: "fact", last_n: null, last_days: null, leave_out: [], stat: null, stat_y: null, season: null, season_from: null, season_type: "Regular Season", players: [], teams: [],
@@ -791,7 +813,8 @@
       verdict = (spec.teams || []).length === 1
         ? "Ranked by wins added, which counts minutes and games as well as how well he plays: <b>" + esc(list[0].Player) + "</b> " + ((spec.leave_out || []).length ? "leads the rest" : "leads") + " (" + esc(list[0].WINS.toFixed(1)) + ")"
           + (list.length > 1 ? ", then " + list.slice(1, 4).map(function (x) { return esc(x.Player) + " (" + x.WINS.toFixed(1) + ")"; }).join(", ") : "") + "."
-        : "<b>" + esc(list[0].Player) + "</b> is " + ((spec.leave_out || []).length ? "the highest of the rest" : "first") + " on our player ratings.";
+        : "<b>" + esc(list[0].Player) + "</b> is " + ((spec.leave_out || []).length ? "the highest of the rest" : "first") + " on our player ratings." + (await whyPlayer(list[0].Player));
+      if (!(spec.teams || []).length && list[0].GP != null) var cavP = caveat("this season only, " + esc(list[0].GP) + " games in for him, so the order can still change. Ratings come from our model, not a vote.");
       // one team's list is ranked by wins added, which counts minutes: say so when a bench player rates higher per possession
       var top = list.slice(0, 8).slice().sort(function (a, b) { return b.RATING - a.RATING; })[0];
       if ((spec.teams || []).length === 1 && top && top !== list[0] && top.RATING - list[0].RATING >= 0.3)
@@ -818,7 +841,7 @@
         }
       } catch (e) {}
     }
-    return { verdict: verdict, html: missing(spec, list, "Player", "Not in our rankings this season (they cover rotation players with enough minutes)") + unranked + table([(spec.teams || []).length === 1 ? "League rank" : "Rank", "Player", "Team", "Rating", "Wins added", "Games"], body) + '<p class="ask-sub">Rating: points per 100 possessions he adds over an average player, from our model. Ranked by wins added, which counts games played. Of ' + all.length + " ranked.</p>", source: "players.html" };
+    return { verdict: verdict, html: missing(spec, list, "Player", "Not in our rankings this season (they cover rotation players with enough minutes)") + unranked + (typeof cavP === "string" ? cavP : "") + table([(spec.teams || []).length === 1 ? "League rank" : "Rank", "Player", "Team", "Rating", "Wins added", "Games"], body) + '<p class="ask-sub">Rating: points per 100 possessions he adds over an average player, from our model. Ranked by wins added, which counts games played. Of ' + all.length + " ranked.</p>", source: "players.html" };
   };
   FACT.contracts = async function (man, spec, extra) {
     // which way the question leans, so the yes/no opener fits it (Dec 25: "Is JJJ worth his contract?" got "Yes, the worst")
@@ -975,15 +998,26 @@
       for (var i = 0; i < list.length; i++) items.push(byS
         ? { name: list[i].Player, team: list[i].TEAM, sub: "Worth " + money(list[i].WORTH_SEASON_M) + " this season, paid " + money(list[i].SALARY_NOW_M), link: await nameLink(list[i].Player), v: list[i].VALUE_SEASON_M, label: sgn(list[i].VALUE_SEASON_M) }
         : { name: list[i].Player, team: list[i].TEAM, sub: "Through " + list[i].THROUGH, link: await nameLink(list[i].Player), v: list[i].VALUE_M, label: money(list[i].VALUE_M).replace(/^\$/, "+$") });
+      // build 3: why the leader, and the model's typical miss (team/backtest.py: about $6M a season, median)
+      var whyC = "", cavC = "";
+      if (!(spec.teams || []).length && spec.direction !== "bottom" && !bothLead && !allQ && items.length > 1 && hasSeason(list[0])) {
+        var L = list[0];
+        var LP = null; try { LP = (await get("f/players.json")).filter(function (x) { return fold(x.Player) === fold(L.Player); })[0]; } catch (e) {}
+        // "this season", not "a season": a rookie deal is often followed by a bigger extension inside the years counted (Wembanyama)
+        whyC = " <b>Why:</b> he\u2019s paid " + money(L.SALARY_NOW_M) + " this season" + (L.ROOKIE ? " on his rookie deal" : "")
+          + (LP ? " while he plays like " + (+LP.RANK === 1 ? "the best player in the league" : "the " + ordinal(+LP.RANK) + "-best player in the league") + " on our ratings" : "")
+          + ", and we count " + L.YEARS + " season" + (L.YEARS > 1 ? "s" : "") + " of his contract, through " + esc(L.THROUGH) + ".";
+        cavC = caveat("worth is our projection, and injuries are the biggest miss. On past contracts our typical miss is about $6M a season, and it adds up over a long deal.");
+      }
       // the other measure of the leader, in one line, so both are always labeled
       var other = !bothLead && !lowLead && !allQ && items.length && hasSeason(list[0])
         ? (byS ? " Over his whole contract, through " + esc(list[0].THROUGH) + ", " + esc(list[0].Player.split(" ").slice(-1)[0]) + " is " + sgn(list[0].VALUE_M) + "."
                : " This season alone, " + esc(list[0].Player.split(" ").slice(-1)[0]) + " is " + sgn(list[0].VALUE_SEASON_M) + " (worth " + money(list[0].WORTH_SEASON_M) + ", paid " + money(list[0].SALARY_NOW_M) + ").") : "";
       var subLine = byS ? "This season: what his play is worth this season (our estimate) minus this season’s pay, as in the team pages’ Value this season column. The whole-contract number adds up every season left, so long deals total far more."
         : "Value over the whole contract: what his play is worth over every season left on the deal (our estimate) minus what he’s owed, as on the Contracts page. Long cheap deals, like rookie contracts, add up to big totals.";
-      return { html: '<p class="ask-sub">' + subLine + '</p>' + (await bars(items, { fmt: "num" }, false)),
+      return { html: '<p class="ask-sub">' + subLine + '</p>' + cavC + (await bars(items, { fmt: "num" }, false)),
         verdict: allQ + (bothLead ? bothLead : lowLead ? lowLead : items.length ? lead(items, {}, byS ? (spec.direction === "bottom" ? "is the worst value this season" : "is the best value this season")
-          : (spec.direction === "bottom" ? "is the worst value over the whole contract" : "is the best value over the whole contract")) + other : "") + (await teamTotal()), source: "contracts.html" };
+          : (spec.direction === "bottom" ? "is the worst value over the whole contract" : "is the best value over the whole contract")) + other + whyC : "") + (await teamTotal()), source: "contracts.html" };
     }
     var html = "", ranked = all.filter(function (r) { return !r.NOT_VALUED; }).sort(function (a, b) { return b.VALUE_M - a.VALUE_M; });
     var rankOf = function (r) { return ranked.indexOf(r) + 1; }, verdict = "";
@@ -2000,6 +2034,11 @@
     var note = (spec.players || []).length && !list.length ? '<p class="ask-sub">' + esc(spec.players.join(", ")) + " isn’t among the contenders we track for " + esc(spec.award) + ".</p>" : "";
     var verdict = items.length === 1 ? "Our voter model gives <b>" + esc(items[0].name) + "</b>" + (TEAMS[items[0].team] ? " (" + esc(TEAMS[items[0].team]) + ")" : "") + " " + esc(items[0].label) + " to win " + esc(spec.award) + "."
       : items.length ? "Our voter model has <b>" + esc(items[0].name) + "</b> as the " + esc(spec.award) + " favorite at " + esc(items[0].label) + (items[1] ? ", then " + esc(items[1].name) + " at " + esc(items[1].label) : "") + "." : "";
+    var cavA = "";
+    if (spec.award === "MVP" && items.length > 1 && !(spec.players || []).length) {
+      verdict += (await whyPlayer(items[0].name, true));
+      cavA = caveat("odds are from our model of how voters have picked, not a poll of voters." + (await games65(items[0].name)));
+    }
     // the favorite, asked why (Dec 27, Muse: "cam spencer 84% sixth man?? why yall rate him that high" got the 84% again):
     // him beside the nearest challenger, on what the race is decided by
     var q0a = String((extra && extra.question) || "");
@@ -2042,7 +2081,7 @@
       return { verdict: esc(spec.players.join(", ")) + " isn\u2019t among the " + esc(spec.award) + " contenders our model tracks, so his chance is near zero. <b>" + esc(top5[0].name) + "</b> leads at " + esc(top5[0].label) + ".",
         html: '<p class="ask-sub">The ' + esc(spec.award) + " race today, top five.</p>" + (await bars(top5, { fmt: "num" }, false)), source: "index.html", asof: a.date };
     }
-    return { verdict: verdict, html: note + (await bars(items, { fmt: "num" }, false)), source: "index.html", asof: a.date };
+    return { verdict: verdict, html: note + cavA + (await bars(items, { fmt: "num" }, false)), source: "index.html", asof: a.date };
   };
   async function awardGap(award, top, me, asof, intent) {
     var P = await get("f/players.json"), S = await get("f/standings.json"), D = {};
@@ -2174,8 +2213,10 @@
         html: '<p class="ask-sub">Who deserves ' + esc(spec.award) + " on the numbers, not who voters will pick.</p>" + vote + table(head, body.map(function (r) { return r.slice(0, head.length); })), source: "index.html" };
     }
     for (var i = 0; i < list.length; i++) items.push({ name: list[i].name, team: list[i].team, link: await nameLink(list[i].name), v: list[i].value, label: list[i].value.toFixed(2) });
-    return { verdict: items.length ? "<b>" + esc(items[0].name) + "</b> " + ((spec.players || []).length && items.length === 1 ? "scores " + esc(items[0].label) + " on" : "leads") + " the numbers for " + esc(spec.award) + (what ? ", with " + esc(items[0].label) + " " + what : "") + "." : "",
-      html: '<p class="ask-sub">Who deserves ' + esc(spec.award) + " on the numbers, not who voters will pick." + (what ? " The number is " + what + "." : "") + "</p>" + vote + (await bars(items, { fmt: "num" }, false)), source: "index.html" };
+    var topMVP = spec.award === "MVP" && items.length > 1 && !(spec.players || []).length && !ps;
+    var whyD = topMVP ? await whyPlayer(items[0].name, true) : "", cavD = topMVP ? caveat("wins added depends on games played, so a player who misses time falls behind." + (await games65(items[0].name))) : "";
+    return { verdict: items.length ? "<b>" + esc(items[0].name) + "</b> " + ((spec.players || []).length && items.length === 1 ? "scores " + esc(items[0].label) + " on" : "leads") + " the numbers for " + esc(spec.award) + (what ? ", with " + esc(items[0].label) + " " + what : "") + "." + whyD : "",
+      html: '<p class="ask-sub">Who deserves ' + esc(spec.award) + " on the numbers, not who voters will pick." + (what ? " The number is " + what + "." : "") + "</p>" + vote + cavD + (await bars(items, { fmt: "num" }, false)), source: "index.html" };
   };
   var GOALS = { SEED_1: "finish 1st in the conference", TOP_4: "finish top 4 in the conference", TOP_6: "finish top 6 and skip the play-in",
     PLAYOFFS: "make the playoffs", TOP_10: "make the play-in", TITLE: "win the title" };
