@@ -828,6 +828,14 @@
     var plain = function (s) { return s.replace(/^Yes, the worst/, "It’s the worst contract").replace(/^Yes, one of/, "It’s one of").replace(/^Yes, it’s/, "It’s"); };
     // "Is he THE best/worst?" is a narrower question than "good/bad": only first or last is a plain yes (Dec 25, LaMelo)
     var askBest = yn && /\bthe best\b|\bbest (contract|deal|value)\b/i.test(q0), askWorst = yn && /\bthe worst\b|\bworst (contract|deal)\b/i.test(q0);
+    // this season vs the whole contract (Jan 2, Muse build 2): PointForward quotes this season's surplus, we quote the whole
+    // deal, so a big number like Wembanyama's +$663M read as wrong next to their +$85M. Say both, labeled; a question about
+    // this season ("surplus this season", "right now") leads with this season and sorts by it
+    var seasonQ = /\b(this (season|year)|right now|currently|so far this)\b/i.test(q0) && !/\b(whole|entire|full|rest of|over the (deal|contract))\b/i.test(q0);
+    var sgn = function (v) { return (v >= 0 ? "+" : "") + money(v); };
+    var hasSeason = function (r) { return r && r.VALUE_SEASON_M != null && r.WORTH_SEASON_M != null; };
+    var seasonLine = function (r) { return "This season: " + (Math.abs(r.VALUE_SEASON_M) < 0.5 ? "about even" : sgn(r.VALUE_SEASON_M)) + " (worth " + money(r.WORTH_SEASON_M) + ", paid " + money(r.SALARY_NOW_M) + ")."; };
+    var wholeLine = function (r) { return "Over the whole contract" + (r.YEARS > 1 ? ", through " + esc(r.THROUGH) : " (this season is its last)") + ": " + sgn(r.VALUE_M) + "."; };
     var neg = function (s, last) { if (askWorst) return last ? s : "Not the worst, but " + plain(s).replace(/^It’s /, "it’s "); if (askBad) return s; if (askGood || askBest) return /^Yes/.test(s) ? "No. " + plain(s) : s; return plain(s); };
     var pos = function (s, first) { if (askBest) return first ? "Yes. " + s : "No, not the best. " + s; return askBad || askWorst ? "No. " + s : askGood ? "Yes. " + s : s; };
     // teams' contracts added up ("Which team has the best contracts?", "Where do the Grizzlies rank?"), as the
@@ -927,7 +935,10 @@
     };
     if (!named) {
       var valued = list.filter(function (r) { return !r.NOT_VALUED; });
-      valued.sort(function (a, b) { return spec.direction === "bottom" ? a.VALUE_M - b.VALUE_M : b.VALUE_M - a.VALUE_M; });
+      var byS = seasonQ && valued.some(hasSeason);
+      if (byS) valued = valued.filter(hasSeason);
+      var key = byS ? "VALUE_SEASON_M" : "VALUE_M";
+      valued.sort(function (a, b) { return spec.direction === "bottom" ? a[key] - b[key] : b[key] - a[key]; });
       // "but all the other wizards are positive?" / "is anyone on the kings negative?": answer that first (Dec 27, a Wizards fan's run)
       var allQ = "";
       if ((spec.teams || []).length === 1 && /\b(positive|negative|plus|minus|in the (?:green|red)|under ?water|overpaid|underpaid)\b/i.test(q0) && /\b(all|every|everyone|everybody|any|anyone|anybody|rest|others?|whole)\b/i.test(q0)) {
@@ -961,9 +972,18 @@
           : negL.length + " " + tn2 + " contracts are overpaid by our numbers: " + negL.slice(0, 3).map(nmL).join(", ") + (negL.length > 3 ? " and " + (negL.length - 3) + " more" : "") + ". ";
       }
       var items = [];
-      for (var i = 0; i < list.length; i++) items.push({ name: list[i].Player, team: list[i].TEAM, sub: "Through " + list[i].THROUGH, link: await nameLink(list[i].Player), v: list[i].VALUE_M, label: money(list[i].VALUE_M).replace(/^\$/, "+$") });
-      return { html: '<p class="ask-sub">Value: what his play is worth over the rest of the deal (our estimate) minus what he’s owed, as on the Contracts page.</p>' + (await bars(items, { fmt: "num" }, false)),
-        verdict: allQ + (bothLead ? bothLead : lowLead ? lowLead : items.length ? lead(items, {}, spec.direction === "bottom" ? "is the worst value" : "is the best value") : "") + (await teamTotal()), source: "contracts.html" };
+      for (var i = 0; i < list.length; i++) items.push(byS
+        ? { name: list[i].Player, team: list[i].TEAM, sub: "Worth " + money(list[i].WORTH_SEASON_M) + " this season, paid " + money(list[i].SALARY_NOW_M), link: await nameLink(list[i].Player), v: list[i].VALUE_SEASON_M, label: sgn(list[i].VALUE_SEASON_M) }
+        : { name: list[i].Player, team: list[i].TEAM, sub: "Through " + list[i].THROUGH, link: await nameLink(list[i].Player), v: list[i].VALUE_M, label: money(list[i].VALUE_M).replace(/^\$/, "+$") });
+      // the other measure of the leader, in one line, so both are always labeled
+      var other = !bothLead && !lowLead && !allQ && items.length && hasSeason(list[0])
+        ? (byS ? " Over his whole contract, through " + esc(list[0].THROUGH) + ", " + esc(list[0].Player.split(" ").slice(-1)[0]) + " is " + sgn(list[0].VALUE_M) + "."
+               : " This season alone, " + esc(list[0].Player.split(" ").slice(-1)[0]) + " is " + sgn(list[0].VALUE_SEASON_M) + " (worth " + money(list[0].WORTH_SEASON_M) + ", paid " + money(list[0].SALARY_NOW_M) + ").") : "";
+      var subLine = byS ? "This season: what his play is worth this season (our estimate) minus this season’s pay, as in the team pages’ Value this season column. The whole-contract number adds up every season left, so long deals total far more."
+        : "Value over the whole contract: what his play is worth over every season left on the deal (our estimate) minus what he’s owed, as on the Contracts page. Long cheap deals, like rookie contracts, add up to big totals.";
+      return { html: '<p class="ask-sub">' + subLine + '</p>' + (await bars(items, { fmt: "num" }, false)),
+        verdict: allQ + (bothLead ? bothLead : lowLead ? lowLead : items.length ? lead(items, {}, byS ? (spec.direction === "bottom" ? "is the worst value this season" : "is the best value this season")
+          : (spec.direction === "bottom" ? "is the worst value over the whole contract" : "is the best value over the whole contract")) + other : "") + (await teamTotal()), source: "contracts.html" };
     }
     var html = "", ranked = all.filter(function (r) { return !r.NOT_VALUED; }).sort(function (a, b) { return b.VALUE_M - a.VALUE_M; });
     var rankOf = function (r) { return ranked.indexOf(r) + 1; }, verdict = "";
@@ -1001,6 +1021,10 @@
           var rest = verdict.replace(/^(Yes|No)[,.:]?\s*/, ""); verdict = chosen + ". " + rest.charAt(0).toUpperCase() + rest.slice(1);
         }
       }
+    }
+    if (list.length === 1 && !list[0].NOT_VALUED && hasSeason(list[0]) && verdict) {
+      verdict = seasonQ ? seasonLine(list[0]) + " " + wholeLine(list[0]) + " " + verdict
+        : verdict + " " + seasonLine(list[0]);       // the whole contract is already the sentence before it (owed, worth, through)
     }
     var why = "";
     if (list.length === 1 && !list[0].NOT_VALUED) { try {
@@ -1046,7 +1070,8 @@
       html += '<div class="acard"><b>' + (await nameLink(r.Player)) + '</b> <span class="ab-tm">' + esc(TEAMS[r.TEAM] || r.TEAM) + "</span>" + kv([
         ["Paid this season", money(r.SALARY_NOW_M)], ["Through", esc(r.THROUGH) + " (" + r.YEARS + " season" + (r.YEARS > 1 ? "s" : "") + ")"],
         ["Owed", r.NOT_VALUED ? null : money(r.OWED_M)], ["Worth", r.NOT_VALUED ? null : money(r.WORTH_M)],
-        ["Value", r.NOT_VALUED ? '<span class="ask-dim">not valued yet: not enough minutes this season</span>' : (r.VALUE_M >= 0 ? "+" : "") + money(r.VALUE_M) + ' <span class="ask-dim">(' + ordinal(rankOf(r)) + " of " + ranked.length + ")</span>"],["Value per year", r.NOT_VALUED || r.YEARS < 2 ? null : (r.VALUE_M >= 0 ? "+" : "\u2212") + money(Math.abs(r.VALUE_M / r.YEARS))],]) + "</div>";
+        ["This season", r.NOT_VALUED || !hasSeason(r) ? null : sgn(r.VALUE_SEASON_M) + ' <span class="ask-dim">(worth ' + money(r.WORTH_SEASON_M) + ")</span>"],
+        ["Value, whole contract", r.NOT_VALUED ? '<span class="ask-dim">not valued yet: not enough minutes this season</span>' : (r.VALUE_M >= 0 ? "+" : "") + money(r.VALUE_M) + ' <span class="ask-dim">(' + ordinal(rankOf(r)) + " of " + ranked.length + ")</span>"],["Value per year", r.NOT_VALUED || r.YEARS < 2 ? null : (r.VALUE_M >= 0 ? "+" : "\u2212") + money(Math.abs(r.VALUE_M / r.YEARS))],]) + "</div>";
     }
     html = html.replace(/<\/div>$/, "") + (list.length === 1 && list[0].NOTE ? '<p class="ask-sub"><b>Note:</b> ' + esc(list[0].NOTE) + "</p></div>" : "</div>");
     // years left, said out loud (user, Dec 26: a visitor asked why Ausar Thompson is worth more than Luka Dončić): a long
