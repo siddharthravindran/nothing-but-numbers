@@ -98,7 +98,7 @@
     if(!tab.hasAttribute('data-live')){ var w0=start(t); setTimeout(function(){ w0.textContent="Ask isn't open yet. It's coming soon: answers from this site's data, with the date and a link to the page."; show(w0); done(); },600); return; }
     // a bare player name is answered here: one match -> his card, several -> "which one?" (never picked silently).
     // So are the commonest whole questions (NBNAsk.route): two players compared, an award race, a team or player's last N games
-    if(entry==='typed'||entry==='link'){ busy=true; answer().then(function(){ return window.NBNAsk.byName(t).then(function(m){ return m||window.NBNAsk.route(t); }); }).catch(function(){ return null; }).then(function(m){
+    if(entry==='typed'||entry==='link'||entry==='hero'){ busy=true; answer().then(function(){ return window.NBNAsk.byName(t).then(function(m){ return m||window.NBNAsk.route(t); }); }).catch(function(){ return null; }).then(function(m){
       busy=false; if(m) local(t,m.spec,'name',m.choices); else model(t,entry); }); return; }
     model(t,entry);
   }
@@ -149,6 +149,9 @@
       .then(function(){ restoring=false; busy=false; grow(); var last=slots[slots.length-1]; if(last&&last.w.isConnected) show(last.w); else body.scrollTop=body.scrollHeight; });
   }
   document.getElementById('ask-form').onsubmit=function(e){ e.preventDefault(); send('typed'); };
+  // the home page's Ask box (Jan 2, 2027) asks through here: a spec is drawn here, free; typed text is routed like the panel's
+  window.NBNAskUI={ask:function(t,sp,entry){ t=String(t||'').trim(); if(!t) return; set(true); if(sp){ local(t,sp,entry||'hero'); return; } q.value=t; send(entry||'hero'); }};
+  document.dispatchEvent(new Event('nbn-ask-ready'));
   grow();
   if(ss(CK+':open')&&(ss(CK)||[]).length) set(true);
   // a shared link that asks a question for you: nothingbutnumbers.net/?ask=Are+the+Knicks+still+a+playoff+team (Dec 24).
